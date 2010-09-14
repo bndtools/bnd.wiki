@@ -8,10 +8,12 @@ The bnd Build aspect is capable of starting another VM to run a project (launchi
 However, both the launcher and tester are completely replaceable.
 
 h2. Usage
+
 The following properties can be used to specify the launch/test procedures.
 
 |Option                                   |Description                                                    |
-|@-runpath@                         |A list of bundle specifiers. These 'bundles' are placed on the classpath of the to be launched VM|
+|@-runpath@                         |A list of bundle specifiers. These 'bundles' are placed on the classpath of the to be launched VM. The first bundle that specifies the @Launcher-Plugin@ manifest header is picked as the launcher. |
+|@-testpath@                         |A list of bundle specifiers. These 'bundles' are placed on the classpath of the to be launched VM|
 
 
 
