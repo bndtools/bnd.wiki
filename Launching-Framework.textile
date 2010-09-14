@@ -28,7 +28,7 @@ The following properties can be used to specify the launch/test procedures.
 |@-runproperties@                |PROPS| |Can be used to set general properties that are available as system properties in the launched VM|
 |@-runframework@               |none or services|Is either @none@ or @services@.|
 |@-runsystempackages@     |CLAUSE| |Add additional packages|
-|@-runbundles@                   |BUNDLES| |A list of bundles that will be installed/updated in the launched framework.| 
+|@-runbundles@                   |BUNDLES| |A list of bundles that will be installed/updated in the launched framework.|
 |@-runtrace@                        |true or false|false|If set to true will trace the launching process in detail.|
 
 h3. @-runpath@
