@@ -7,6 +7,13 @@ The bnd Build aspect is capable of starting another VM to run a project (launchi
 
 However, both the launcher and tester are completely replaceable.
 
+h2. Usage
+The following properties can be used to specify the launch/test procedures.
+
+|Option                                   |Description                                                    |
+|@-runpath@                         |A list of bundle specifiers. These 'bundles' are placed on the classpath of the to be launched VM|
+
+
 
 
 This is implemented in master now. Project now has getProjectTester and getProjectLauncher. By default they return the handlers for biz.aQute.launcher and biz.aQute.junit. These can be used as examples. You can add your own jars on the -runpath (for the launcher) and -testpath (for the tester). If such a JAR has a manifest header specifying the Tester-Plugin or Launcher-Plugin then an instance of the given class is made. This instance should extend ProjectLauncher or ProjectTester. This instance can then setup the classpath, vm args, etc.
