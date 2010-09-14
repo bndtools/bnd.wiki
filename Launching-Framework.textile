@@ -4,8 +4,9 @@ bc. -runpath: org.apache.felix.main; version=latest
 -runtrace: true
 -runbundles: com.foo.bar;version="[1.2.3,2)", com.foo.baz; version=snapshot
 
-This example will launch a Felix framework and then install two bundles. 
+This example will launch a Felix framework and then install two bundles. If a test is run, this example will use the default tester. This will launch the framework and then search for bundles that have the @Test-Cases@ header set. All class names in this header will be tested and a report can be found in the target directory.
 
+h2. Background
 As always, these facilities must work in ant, Eclipse, and other tools. As the requirements are diverse and numerous, bnd uses an extension mechanisms to allow different needs to be handled by different bundles. It also includes a default launcher and tester that have the following features:
 
 * ee.minimum based. This means they run on minimal VMs.
@@ -21,6 +22,7 @@ The following properties can be used to specify the launch/test procedures.
 
 |Option                                   |Description                                                    |
 |@-runpath@                         |A list of bundle specifiers. These 'bundles' are placed on the classpath of the to be launched VM. The first bundle that specifies the @Launcher-Plugin@ manifest header is picked as the launcher.  Bundles can be specified just like the @-buildpath@ option, that is, with symbolic names and version ranges. If no launcher is specified in this list then the biz.aQute.|auncher is used, which is embedded in the bnd jar. The @-runpath@ option shou|d contain the framework jar that follows the OSGi launching API. Any exports of any of the found bundles are added to the system packages that will be exported from the classpath.|
+
 |@-testpath@                         |A list of bundle specifiers. These 'bundles' are placed on the class path of the to be launched VM when a test runs. The first bundle that has the @Tester-Plugin@ manifest header is picked as the tester. If this header is empty or not specified then the default biz.aQute.tester is used.  Any exports of any of the found bundles are added to the system packages that will be exported from the classpath.|
 |@-runvm@                           |Provides VM arguments for testing. These will go in the command line before |
 |@-runproperties@                           |Can be used to set general properties that are available as system properties in the launched VM|
