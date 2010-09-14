@@ -7,6 +7,7 @@ bc. -runpath: org.apache.felix.main; version=latest
 This example will launch a Felix framework and then install two bundles. If a test is run, this example will use the default tester. This will launch the framework and then search for bundles that have the @Test-Cases@ header set. All class names in this header will be tested and a report can be found in the target directory.
 
 h2. Background
+
 As always, these facilities must work in ant, Eclipse, and other tools. As the requirements are diverse and numerous, bnd uses an extension mechanisms to allow different needs to be handled by different bundles. It also includes a default launcher and tester that have the following features:
 
 * ee.minimum based. This means they run on minimal VMs.
