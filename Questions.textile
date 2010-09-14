@@ -1,1 +1,4 @@
 Enter questions here
+
+[[Are there mailing lists for Bnd?]]
+[[How does Bnd build it's jar files?]]
