@@ -1,0 +1,1 @@
+Yes, bnd and bndtools share the same [mailing list](http://groups.google.com/group/bndtools-users/topics)
