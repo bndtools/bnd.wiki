@@ -4,7 +4,7 @@
 
 Discuss:
  * build fidelity
-   * bndtools must be able to build itself (this is a long standing issue) (the bnd build also fails)
+   * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
  * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
  * [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
  * Release/Development policy (OIOW: 'next is the new master')
