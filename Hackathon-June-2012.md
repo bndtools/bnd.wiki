@@ -3,7 +3,8 @@
 ## Agenda
 
 Discuss:
- * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)  
+ * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
+ * [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
  * Release/Development policy (OIOW: 'next is the new master')
    * development for the next version should happen on master
    * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
