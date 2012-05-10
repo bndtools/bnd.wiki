@@ -5,6 +5,10 @@
 Discuss:
  * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)  
  * Release/Development policy (OIOW: 'next is the new master')
+   * development for the next version should happen on master
+   * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
+   * releases should be tagged with an annotated tag (we probably need a script for this)
+   * do _NOT_ release from a dirty workspace
  * Just Another Package Manager (JPM)
  * ant, and all other build tools
  * maven integration
