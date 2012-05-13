@@ -15,3 +15,4 @@ Discuss:
  * Just Another Package Manager (JPM)
  * ant, and all other build tools
  * maven integration
+ * external tool integration (Apache ACE for example)
