@@ -13,6 +13,7 @@ Discuss:
    * releases should be tagged with an annotated tag (we probably need a script for this)
    * do _NOT_ release from a dirty workspace
    * do _NOT_ create changes with whitespace damage
+   * http://wiki.eclipse.org/EGit/Contributor_Guide#Granularity_of_Changes
  * Just Another Package Manager (JPM)
  * ant, and all other build tools
  * maven integration
