@@ -12,6 +12,7 @@ Discuss:
    * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
    * releases should be tagged with an annotated tag (we probably need a script for this)
    * do _NOT_ release from a dirty workspace
+   * do _NOT_ create changes with whitespace damage
  * Just Another Package Manager (JPM)
  * ant, and all other build tools
  * maven integration
