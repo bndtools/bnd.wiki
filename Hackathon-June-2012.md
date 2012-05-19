@@ -18,4 +18,4 @@ Discuss:
  * ant, and all other build tools
  * maven integration
  * external tool integration (Apache ACE for example)
- * coupling of sources in Eclipse; right now we if you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used.
+ * coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used.
