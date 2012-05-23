@@ -21,3 +21,4 @@ Discuss:
  * coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used.
  * should we have a 'dev' mailing list? being more like other open source projects makes it easier for other to submit patches and makes it easier to review and discuss
  * determine a release/deprecation plan
+ * discuss and design a release procedure when using BndTools to develop open source software
