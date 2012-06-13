@@ -9,13 +9,6 @@ This week:
    * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
    (Marian will look into this, maybe add tests with paths with spaces)
  * PK define source code formatting
- * FH Release/Development policy (OIOW: 'next is the new master')
-   * development for the next version should happen on master
-   * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
-   * releases should be tagged with an annotated tag (we probably need a script for this)
-   * do _NOT_ release from a dirty workspace
-   * do _NOT_ create changes with whitespace damage
-   * http://wiki.eclipse.org/EGit/Contributor_Guide#Granularity_of_Changes
  * PK Demo: Just Another Package Manager (JPM)
  * PK ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
  * PB external tool integration: plugin API/system? (Apache ACE for example).
@@ -30,6 +23,16 @@ This week:
  * PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
  * PB add support for rebuilding a bundle on resource file changes (html files for example). fixed, need to test
  * add delete operation on repositories
+
+
+Generic
+ * FH Release/Development policy (OIOW: 'next is the new master')
+   * development for the next version should happen on master
+   * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
+   * releases should be tagged with an annotated tag (we probably need a script for this)
+   * do _NOT_ release from a dirty workspace
+   * do _NOT_ create changes with whitespace damage
+   * http://wiki.eclipse.org/EGit/Contributor_Guide#Granularity_of_Changes
 
 
 Later
