@@ -28,7 +28,8 @@ This week:
  * MO easy installation of Felix DM annotations (or any other -plugin)
  * PKS Demo: tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
  * PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
-
+ * PB add support for rebuilding a bundle on resource file changes (html files for example). fixed, need to test
+ * add delete operation on repositories
 
 
 Later
@@ -41,13 +42,6 @@ Later
  * PK version control model for cnf
  * PK  make ???
  * FH  bnd findbugs
-
-
-
-List
- * MO bindex tool parameters are broken (order matters!?!)
- * MO add support for rebuilding a bundle on resource file changes (html files for example)
- * PB automatically cleanup old versions of released bundles (Paul explain?!)
- * FH eclipse juno
+ * PB  bindex tool parameters are broken (order matters!?!)
  * Ma R5 resolver
- * Ma configurable policies for adding bundles to a repository
+ * add a repository deploy option
