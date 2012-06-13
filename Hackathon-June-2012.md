@@ -35,3 +35,4 @@ Discuss:
  * MO bindex tool parameters are broken (order matters!?!)
  * MO add support for rebuilding a bundle on resource file changes (html files for example)
  * PB automatically cleanup old versions of released bundles (Paul explain?!)
+ * PK version control model for cnf
