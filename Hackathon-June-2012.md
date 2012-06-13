@@ -50,4 +50,4 @@ List
  * PB automatically cleanup old versions of released bundles (Paul explain?!)
  * FH eclipse juno
  * Ma R5 resolver
-
+ * Ma configurable policies for adding bundles to a repository
