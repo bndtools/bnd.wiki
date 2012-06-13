@@ -17,8 +17,15 @@ Discuss:
  * Just Another Package Manager (JPM)
  * ant, and all other build tools
  * maven integration
- * external tool integration (Apache ACE for example)
+ * external tool integration: plugin API/system? (Apache ACE for example)
  * coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used.
  * should we have a 'dev' mailing list? being more like other open source projects makes it easier for other to submit patches and makes it easier to review and discuss
  * determine a release/deprecation plan
  * discuss and design a release procedure when using BndTools to develop open source software
+ * easy installation of Felix DM annotations (or any other -plugin)
+ * tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
+ * compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
+ * joint development on bindex? what is its official status?
+ * bindex tool parameters are broken (order matters!?!)
+ * add support for rebuilding a bundle on resource file changes (html files for example)
+ * automatically cleanup old versions of released bundles (Paul explain?!)
