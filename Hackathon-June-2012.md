@@ -37,3 +37,4 @@ Discuss:
  * PB automatically cleanup old versions of released bundles (Paul explain?!)
  * PK version control model for cnf
  * FH eclipse juno
+ * Ma R5 resolver
