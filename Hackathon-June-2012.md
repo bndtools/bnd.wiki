@@ -8,7 +8,7 @@ This week:
  * error free init / build
    * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
    (Marian will look into this, maybe add tests with paths with spaces)
- * PK define source code formatting
+ * [DONE] PK define source code formatting
  * PK Demo: Just Another Package Manager (JPM)
  * PK ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
  * PB external tool integration: plugin API/system? (Apache ACE for example).
@@ -17,7 +17,7 @@ This week:
  * OSGi rest services
  * web framework
  * PK  source bundle -> project
- * FH  URL <--> URI
+ * [DONE] FH  URL <--> URI
  * MO easy installation of Felix DM annotations (or any other -plugin)
  * PKS Demo: tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
  * PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
