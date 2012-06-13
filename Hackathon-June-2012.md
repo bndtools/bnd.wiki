@@ -3,9 +3,19 @@
 ## Agenda
 
 Discuss:
- * FH build fidelity
+
+This week:
+ * error free init / build
    * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
- * FH [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
+   (Marian will look into this, maybe add tests with paths with spaces)
+
+
+Later
+ * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
+
+
+
+List
  * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
  * FH Release/Development policy (OIOW: 'next is the new master')
    * development for the next version should happen on master
@@ -38,3 +48,4 @@ Discuss:
  * PK version control model for cnf
  * FH eclipse juno
  * Ma R5 resolver
+
