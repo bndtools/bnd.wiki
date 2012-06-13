@@ -20,20 +20,22 @@ This week:
  * PK ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
  * PB external tool integration: plugin API/system? (Apache ACE for example).
    We need an API that allows plugins handling these things.
-
+ * MO discuss and design a release procedure when using BndTools to develop open source software
+ * OSGi rest services
+ * web framework
 
 Later
  * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
  * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
  * FH coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used. We should at least have javadoc.
  * FH determine a release/deprecation plan
+ * MO marketing
+ * PK  single project distribution/sharing
+ * PK version control model for cnf
 
 
 
 List
- * MO discuss and design a release procedure when using BndTools to develop open source software
- * PK marketing
- * PK  single project distr.
  * PK  source bundle -> project
  * PK  make ???
  * FH  URL <--> URI
@@ -45,7 +47,6 @@ List
  * MO bindex tool parameters are broken (order matters!?!)
  * MO add support for rebuilding a bundle on resource file changes (html files for example)
  * PB automatically cleanup old versions of released bundles (Paul explain?!)
- * PK version control model for cnf
  * FH eclipse juno
  * Ma R5 resolver
 
