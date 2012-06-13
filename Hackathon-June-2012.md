@@ -8,15 +8,7 @@ This week:
  * error free init / build
    * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
    (Marian will look into this, maybe add tests with paths with spaces)
-
-
-Later
- * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
-
-
-
-List
- * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
+ * PK define source code formatting
  * FH Release/Development policy (OIOW: 'next is the new master')
    * development for the next version should happen on master
    * new features should be developed on a feature branch and merged into master when the feature is complete _and_ it has been decided that the feature will be in the next release
@@ -24,6 +16,14 @@ List
    * do _NOT_ release from a dirty workspace
    * do _NOT_ create changes with whitespace damage
    * http://wiki.eclipse.org/EGit/Contributor_Guide#Granularity_of_Changes
+
+Later
+ * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
+ * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
+
+
+
+List
  * PK Just Another Package Manager (JPM)
  * PK ant, and all other build tools
  * PK maven integration
