@@ -16,21 +16,21 @@ This week:
    * do _NOT_ release from a dirty workspace
    * do _NOT_ create changes with whitespace damage
    * http://wiki.eclipse.org/EGit/Contributor_Guide#Granularity_of_Changes
+ * PK Demo: Just Another Package Manager (JPM)
+ * PK ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
+ * PB external tool integration: plugin API/system? (Apache ACE for example).
+   We need an API that allows plugins handling these things.
+
 
 Later
  * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
  * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
+ * FH coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used. We should at least have javadoc.
+ * FH determine a release/deprecation plan
 
 
 
 List
- * PK Just Another Package Manager (JPM)
- * PK ant, and all other build tools
- * PK maven integration
- * PB external tool integration: plugin API/system? (Apache ACE for example)
- * FH coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used.
- * FH should we have a 'dev' mailing list? being more like other open source projects makes it easier for other to submit patches and makes it easier to review and discuss
- * FH determine a release/deprecation plan
  * MO discuss and design a release procedure when using BndTools to develop open source software
  * PK marketing
  * PK  single project distr.
