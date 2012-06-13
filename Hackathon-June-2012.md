@@ -23,6 +23,13 @@ This week:
  * MO discuss and design a release procedure when using BndTools to develop open source software
  * OSGi rest services
  * web framework
+ * PK  source bundle -> project
+ * FH  URL <--> URI
+ * MO easy installation of Felix DM annotations (or any other -plugin)
+ * PKS Demo: tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
+ * PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
+
+
 
 Later
  * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
@@ -32,18 +39,12 @@ Later
  * MO marketing
  * PK  single project distribution/sharing
  * PK version control model for cnf
+ * PK  make ???
+ * FH  bnd findbugs
 
 
 
 List
- * PK  source bundle -> project
- * PK  make ???
- * FH  URL <--> URI
- * FH  bnd findbugs
- * MO easy installation of Felix DM annotations (or any other -plugin)
- * MO tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
- * MO compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
- * MO joint development on bindex? what is its official status?
  * MO bindex tool parameters are broken (order matters!?!)
  * MO add support for rebuilding a bundle on resource file changes (html files for example)
  * PB automatically cleanup old versions of released bundles (Paul explain?!)
