@@ -10,7 +10,7 @@ This week:
    (Marian will look into this, maybe add tests with paths with spaces)
  * [DONE] PK define source code formatting
  * PK Demo: Just Another Package Manager (JPM)
- * PK ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
+ * PK/MO ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
  * PB external tool integration: plugin API/system? (Apache ACE for example).
    We need an API that allows plugins handling these things.
  * MO discuss and design a release procedure when using BndTools to develop open source software
@@ -20,9 +20,11 @@ This week:
  * [DONE] FH  URL <--> URI
  * MO easy installation of Felix DM annotations (or any other -plugin)
  * PKS Demo: tool to determine which projects need to be released (compare file change dates with released jar date or something similar?!)
- * PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
+ * [DONE] PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
  * PB add support for rebuilding a bundle on resource file changes (html files for example). fixed, need to test
  * add delete operation on repositories
+ * MO/FH templates should include timestamp in version
+
 
 
 Generic
