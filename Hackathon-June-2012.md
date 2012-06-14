@@ -8,6 +8,7 @@ This week:
  * error free init / build
    * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
    (Marian will look into this, maybe add tests with paths with spaces)
+ * localOBR builds should work
  * [DONE] PK define source code formatting
  * PK Demo: Just Another Package Manager (JPM)
  * PK/MO ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
@@ -23,7 +24,7 @@ This week:
  * [DONE] PB compare repositories: which bundles are in one repository but not in another (to determine what you need to push for example)
  * PB add support for rebuilding a bundle on resource file changes (html files for example). fixed, need to test
  * add delete operation on repositories
- * MO/FH templates should include timestamp in version
+ * [DONE] MO/FH templates should include timestamp in version
 
 
 
