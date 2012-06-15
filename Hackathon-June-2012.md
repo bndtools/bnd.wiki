@@ -9,10 +9,9 @@ This week:
  * [DONE] FH  bnd findbugs
  * [DONE] PK define source code formatting
  * [DONE] error free init / build
-   * bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
+   bndtools must be able to build itself ([#327: bndtools can't build itself from a clean checkout](https://github.com/bndtools/bndtools/issues/327)) (the bnd build also fails)
    (Marian will look into this, maybe add tests with paths with spaces)
  * [DONE] FH  URL <--> URI
-
  * localOBR builds should work
  * PK Demo: Just Another Package Manager (JPM)
  * PK/MO ant, maven, and all other build tools. MO will talk to Stuart wrt Maven
