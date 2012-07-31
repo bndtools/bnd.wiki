@@ -13,7 +13,7 @@ The first feature comes form the `<bndexpand />` task.
 
 Assuming we have a file called `shared-headers.bnd`, simply including a call to
 
-	<bndexpand propertyfile="**shared-headers.bnd**" />
+	<bndexpand propertyfile="shared-headers.bnd" />
 
 will result in the inclusion of the contained headers or properties to be added to the current ant execution scope.
 
