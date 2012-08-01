@@ -2,5 +2,5 @@ Enter questions here.
 
 People 'in the know' with answers, please add them so we can build a nice FAQ.
 
-"Is there a mailing list for Bnd?":http://github.com/bnd/bnd/wikis/is-there-a-mailing-list-for-bnd
+"Is there a mailing list for Bnd?":http://github.com/bndtools/bnd/wikis/is-there-a-mailing-list-for-bnd
 "How does Bnd build it's jar files?":http://github.com/bnd/bnd/wikis/how-does-bnd-build-its-jar-files
