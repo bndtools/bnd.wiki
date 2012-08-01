@@ -40,7 +40,7 @@ Generic
 
 
 Later
- * [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
+ * [DONE] [#107: cache used bundles under ~/.obr](https://github.com/bndtools/bnd/issues/107)
  * FH [#164: bundle version do not align](https://github.com/bndtools/bnd/issues/164)
  * FH coupling of sources in Eclipse; right now when you drill down into the sources you'll probably land in the OSGi provides j2ee files. This makes it hard to drill down into the actual implementation that is used. We should at least have javadoc.
  * FH determine a release/deprecation plan
