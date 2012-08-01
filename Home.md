@@ -1,3 +1,3 @@
 Welcome to the bnd wiki!
 
-"Questions":http://wiki.github.com/bnd/bnd/questions
+"Questions":http://wiki.github.com/bndtools/bnd/questions
