@@ -1,5 +1,8 @@
 # Agendas & Minutes
+This page contains the agenda and meetings of a biweekly Skype meeting Friday of the active committers if bnd(tools). Feel free to add items to the agenda or ask to be included to Peter.Kriens@aQute.biz.
 
 ## 2013-03-22 
 * Resolver hooks
-* Triage
+* Issues triage
+* See [Improvements]
+* Free discussion
