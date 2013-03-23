@@ -2,7 +2,7 @@
 This wiki is for general bnd issues and information.
 
 ## For users
-* [Questions](Questions)
+* [Questions](wiki/Questions)
 
 ## For developers
 * [Milestones and Issue Triage](Milestones-and-Issue-Triage)
