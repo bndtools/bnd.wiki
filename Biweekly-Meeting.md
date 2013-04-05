@@ -2,10 +2,13 @@
 This page contains the agenda and meetings of a biweekly Skype meeting Friday of the active committers if bnd(tools). Feel free to add items to the agenda or ask to be included to Peter.Kriens@aQute.biz. Make sure you bring a beer/wine and some chips :-)
 
 ## Upcoming
+### Next 2013-04-19 
 
+* Action List
+* Triage
 
 ## Archive
-### Next 2013-04-05 
+### 2013-04-05 
 Work of BJ was approved, looks good.
 
 * Ferry : Report about bndtools usage of Eclipse (versions)
