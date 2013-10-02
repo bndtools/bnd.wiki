@@ -3,22 +3,22 @@ bnd 2.2.0.REL [download][1] This page describes the changes since 2.1.0.REL.
 Updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
 
 * _Baselining_ — Baselining made solid and improved error reporting
-* Resolver — Improvements in the resolver
-* Remote Searchable Repositories — Added remote searchable repositories interface (mainly used for jpm)
-* Errors — Added facilities to the error reporting to add file, location, context, header, etc
-* Time — Improvements in making generated jars less sensitive on time (bnd last modified, etc)
-* Native Capability — Added a macro ${native_capability} that creates the osgi.native capability for the current environment.
-* Metatype — Allow Metatype annotations to be found on parent interfaces.
-* Main Thread — Support for the registration of Callable instead of Runnable to capture the main thread.
-* Launcher — Update launcher and junit runner. Requires Java 5 minimum. 
-* Windows — References URLs are not longer used for installs on windows, the can lock files forever.
-* Scala — Added some special cases for Scala generated classes
+* _Resolver_ — Improvements in the resolver
+* _Remote Searchable Repositories_ — Added remote searchable repositories interface (mainly used for jpm)
+* _Errors_ — Added facilities to the error reporting to add file, location, context, header, etc
+* _Time_ — Improvements in making generated jars less sensitive on time (bnd last modified, etc)
+* _Native Capability_ — Added a macro ${native_capability} that creates the osgi.native capability for the current environment.
+* _Metatype_ — Allow Metatype annotations to be found on parent interfaces.
+* _Main Thread_ — Support for the registration of Callable instead of Runnable to capture the main thread.
+* _Launcher_ — Update launcher and junit runner. Requires Java 5 minimum. 
+* _Windows_ — References URLs are not longer used for installs on windows, the can lock files forever.
+* _Scala_ — Added some special cases for Scala generated classes
 * `-strict` — Added -strict version that does extra error checking. Strict will not be backward compatible; future versions might generate new errors in this mode.
 * `-diffignore` — Added a `-diffignore` option to indicate headers that should be ignored for diffing (this is also used in the baselining).
-* Req/Cap — Added Require-Capability and Provide-Capability verification and help support
+* _Req/Cap_ — Added Require-Capability and Provide-Capability verification and help support
 * `-contract` — Added -contract, for simplifying using OSGi contracts
-* Bndtools — Updated to bndtools 2.1 project layout
-* Package — Improved the packaging to support the same class path setup as during debugging (no flattening).
+* _Bndtools_ — Updated to bndtools 2.1 project layout
+* _Package_ — Improved the packaging to support the same class path setup as during debugging (no flattening).
 * `Repositories` - Added a Repositories bundle header to indicate which repositories were used to build the bundle. The parameters are the SHA of the repository (sort all member shas, remove duplicates, calculate their sha of their concatenation)
 
 Solved bugs: https://github.com/bndtools/bnd/issues?milestone=6&state=closed
