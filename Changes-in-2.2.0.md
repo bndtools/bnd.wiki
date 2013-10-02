@@ -11,7 +11,7 @@ Updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
 * _Metatype_ — Allow Metatype annotations to be found on parent interfaces.
 * _Main Thread_ — Support for the registration of Callable instead of Runnable to capture the main thread.
 * _Launcher_ — Update launcher and junit runner. Requires Java 5 minimum. 
-* _Windows_ — References URLs are not longer used for installs on windows, the can lock files forever.
+* `-runnoreferences` — The `-runnoreferences` command (true or false) can set the use of reference urls for the launcher. By default, reference URLs are not longer used for installs on windows, the can lock files forever.
 * _Scala_ — Added some special cases for Scala generated classes
 * `-strict` — Added -strict version that does extra error checking. Strict will not be backward compatible; future versions might generate new errors in this mode.
 * `-diffignore` — Added a `-diffignore` option to indicate headers that should be ignored for diffing (this is also used in the baselining).
