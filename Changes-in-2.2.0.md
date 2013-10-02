@@ -2,7 +2,7 @@ bnd 2.2.0.REL [download][1] This page describes the changes since 2.1.0.REL.
 
 Updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
 
-* Baselining — Baselining made solid and improved error reporting
+* _Baselining_ — Baselining made solid and improved error reporting
 * Resolver — Improvements in the resolver
 * Remote Searchable Repositories — Added remote searchable repositories interface (mainly used for jpm)
 * Errors — Added facilities to the error reporting to add file, location, context, header, etc
