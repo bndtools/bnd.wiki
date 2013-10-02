@@ -2,6 +2,8 @@ bnd 2.2.0.REL [download][1] This page describes the changes since 2.1.0.REL.
 
 Updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
 
+You can find all the artifacts in this release at http://jpm4j.org/#!/revisions/6D91B08D87F2C8F41E3BF1D5F67B21EBC876D063
+
 * _Baselining_ — Baselining made solid and improved error reporting
 * _Resolver_ — Improvements in the resolver
 * _Remote Searchable Repositories_ — Added remote searchable repositories interface (mainly used for jpm)
