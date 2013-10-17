@@ -3,7 +3,7 @@ This page describes the changes in bnd since the 2.1.0 release. This is the firs
 You can download the binaries from:
 
 * [bundle-hub on Github][2]
-* [Cloudbees continuous integration server][1] (Fixed the build)
+* [Cloudbees continuous integration server][1] (build results are locked)
 * [jpm4j][3] 
 
 This build for the 2.2.0 release was updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
