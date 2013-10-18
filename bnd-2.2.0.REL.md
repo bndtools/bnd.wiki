@@ -6,7 +6,7 @@ You can download the binaries from:
 * [Cloudbees continuous integration server][1] (build results are locked)
 * [jpm4j][3] 
 
-This build for the 2.2.0 release was updated to commit e3dce61619 from  bnd 2.1.0.REL 80b8972cc3
+This build for the 2.2.0 release was updated to commit e3dce61619372a2d7eb57c8c239c17f363cc99f6 from  bnd 2.1.0.REL a84e0445df530e25c4e06da767253cb9e5e0dd4f.
 
 ## Features Added
 
