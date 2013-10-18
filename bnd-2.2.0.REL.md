@@ -2,7 +2,7 @@ This page describes the changes in bnd since the 2.1.0 release. This is the firs
 
 You can download the binaries from:
 
-* [bundle-hub on Github][2]
+* [Github][2]
 * [Cloudbees continuous integration server][1] (build results are locked)
 * [jpm4j][3] 
 
@@ -32,6 +32,6 @@ This build for the 2.2.0 release was updated to commit e3dce61619 from  bnd 2.1.
 ## Fixes
 Solved bugs: https://github.com/bndtools/bnd/issues?milestone=6&state=closed
 
-[1]: https://bndtools.ci.cloudbees.com/job/bndtools.master/592/artifact/build/generated/p2/plugins/biz.aQute.bndlib_2.2.0.20130927-173417.jar
-[2]: https://github.com/bndtools/bundle-hub
+[1]: https://bndtools.ci.cloudbees.com/job/bnd.master/87/
+[2]: https://github.com/bndtools/bnd/releases/tag/2.2.0.REL
 [3]: http://jpm4j.org/#!/revisions/6D91B08D87F2C8F41E3BF1D5F67B21EBC876D063
