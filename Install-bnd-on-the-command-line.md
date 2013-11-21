@@ -1,4 +1,4 @@
-This page describes how to use bnd from the command line. If you run on MacOS or a *nix then you can use [jpm] to install the latest released version:
+This page describes how to use bnd from the command line. If you run on MacOS or a *nix then you can use [jpm][1] to install the latest released version:
 
     $ sudo jpm install bnd
 
