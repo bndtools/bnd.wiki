@@ -1,5 +1,5 @@
 ## Description
-The bnddistribute ant task copies bundles to a single output directory. This can be used to distribute a bundle and all of its runtime dependencies.
+The bnddistribute ant task copies bundles listed in -runbundles to a single output directory. This can be used to distribute a bundle and all of its runtime dependencies.
 
 It is implemented by the aQute.bnd.ant.RunconfigToDistributionTask java class found in the biz.aQute.bnd.jar.
 
