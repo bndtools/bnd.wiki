@@ -1,4 +1,3 @@
-# bnddistribute
 ## Description
 The bnddistribute ant task copies bundles to a single output directory. This can be used to distribute a bundle and all of its runtime dependencies.
 
