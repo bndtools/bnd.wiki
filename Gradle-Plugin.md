@@ -57,7 +57,7 @@ The `export.`_name_ tasks, one per bndrun file in the project, exports the _name
 
 The `export` task will export all the bndrun files to executable jars.
 
-The `runbundles.`_name_ tasks, one per bndrun file in the project, creates a distribution of the [runbundles][7] of the _name_`.bndrun` file.
+The `runbundles.`_name_ tasks, one per bndrun file in the project, creates a distribution of the [-runbundles][7] of the _name_`.bndrun` file.
 
 The `runbundles` task will create distributions of the runbundles for all the bndrun files.
 
@@ -72,9 +72,9 @@ If you do need to write a `build.gradle` file for a bnd project, there are some 
 * The `bndWorkspace` property of the `rootProject` contains the [Workspace][8] object.
 * The `bnd.project` property of the project contains the [Project][9] object.
 
-Bnd properties for a project can be accessed in several ways. Given the example property name `foo`, you can use the `bnd` function, `bnd('foo', 'defaultValue')`, or directly from the bnd extension, `bnd.foo`. To access bnd properties without any macro processing you can use the `bndUnprocessed` function, `bndUnprocessed('foo', 'defaultValue')`.
+Bnd properties for a project can be accessed in several ways. Given the example property name `foo`, you can use the [`bnd` function][15], `bnd('foo', 'defaultValue')`, or directly from the [bnd extension][16], `bnd.foo`. To access bnd properties without any macro processing you can use the [`bndUnprocessed` function][15], `bndUnprocessed('foo', 'defaultValue')`.
 
-For full details on what the bnd Gradle plugin does, checkout the [source code][10].
+For full details on what the bnd Gradle plugin does, check out the [source code][10].
 
 [1]: http://gradle.org/
 [2]: https://github.com/bndtools/bnd/tree/master/biz.aQute.bnd.gradle
@@ -90,3 +90,5 @@ For full details on what the bnd Gradle plugin does, checkout the [source code][
 [12]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/settings.gradle
 [13]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/build.gradle
 [14]: http://gradle.org/docs/current/userguide/plugins.html#sec:plugins_block
+[15]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd.gradle/src/aQute/bnd/gradle/BndPluginConvention.groovy
+[16]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd.gradle/src/aQute/bnd/gradle/BndProperties.groovy
