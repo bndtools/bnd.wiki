@@ -1,4 +1,4 @@
-Bnd includes a plugin for [Gradle][1] users to build bnd projects. The [`biz.aQute.bnd.gradle`][2] jar contains the bnd Gradle plugin. This plugin requires at least Gradle 2.0.
+Bnd includes a [bnd Gradle plugin][17] for [Gradle][1] users to build bnd projects. The [`biz.aQute.bnd.gradle`][2] jar contains the bnd Gradle plugin. This plugin requires at least Gradle 2.0.
 
 The bnd Gradle plugin builds a project based upon the information specified in the project's `bnd.bnd` file and the workspace's `cnf/build.bnd` file.
 
@@ -18,18 +18,28 @@ Also, `cnf/gradle/biz.aQute.bnd.gradle.jar` is installed which is referenced by 
 
 # Using Bnd Gradle Plugin
 
-If you are using the Gradle build added by bndtools when creating the cnf project in your workspace, you don't need to do anything else. If you want to use the bnd Gradle plugin in your existing Gradle build, you need to add the bnd Gradle plugin jar to your buildscript classpath and then apply the plugin to your project. For example:
+If you are using the Gradle build added by bndtools when creating the cnf project in your workspace, you don't need to do anything else. If you want to use the bnd Gradle plugin in your existing Gradle build, you need to add the bnd Gradle plugin to your buildscript classpath and then apply the plugin to your project. For example:
 
 ```groovy
 buildscript {
+  repositories {
+    jcenter()
+  }
   dependencies {
-    classpath files('path/to/biz.aQute.bnd.gradle.jar')
+    classpath 'biz.aQute.bnd:biz.aQute.bnd.gradle:2.4.0'
   }
 }
+
 apply plugin: 'biz.aQute.bnd'
 ```
 
-We plan to make the bnd Gradle plugin available for use by the new [Gradle plugins DSL][14] soon.
+If you are using Gradle 2.1 or later, you can also use the new [Gradle plugins DSL][14].
+
+```groovy
+plugins {
+  id 'biz.aQute.bnd' version '2.4.0'
+}
+```
 
 # Gradle Tasks
 
@@ -92,3 +102,4 @@ For full details on what the bnd Gradle plugin does, check out the [source code]
 [14]: http://gradle.org/docs/current/userguide/plugins.html#sec:plugins_block
 [15]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd.gradle/src/aQute/bnd/gradle/BndPluginConvention.groovy
 [16]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd.gradle/src/aQute/bnd/gradle/BndProperties.groovy
+[17]: http://plugins.gradle.org/plugin/biz.aQute.bnd
