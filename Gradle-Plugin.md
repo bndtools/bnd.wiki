@@ -61,7 +61,7 @@ The `releaseNeeded` task releases the project and all projects it depends on.
 
 The `checkNeeded` task runs the `check` task on the project and all projects it depends on.
 
-The `cleadNeeded` task cleans the project and all projects it depends on.
+The `cleanNeeded` task cleans the project and all projects it depends on.
 
 The `export.`_name_ tasks, one per bndrun file in the project, exports the _name_`.bndrun` file to an executable jar.
 
