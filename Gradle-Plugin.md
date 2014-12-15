@@ -6,7 +6,7 @@ The bnd Gradle plugin has the Gradle plugin name `biz.aQute.bnd`.
 
 # Workspace
 
-When creating the cnf project for a new workspace with bndtools, by default, the files for a gradle build will be installed the workspace. This includes the following files in the root of the workspace:
+When creating the cnf project for a new workspace with bndtools, by default, the files for a gradle build will be installed in the workspace. This includes the following files in the root of the workspace:
 
 * [`gradle.properties`][11] - Some initial properties to configure the Gradle build for the workspace.
 * [`settings.gradle`][12] - Initializes the projects to be included in the Gradle build for the workspace.
