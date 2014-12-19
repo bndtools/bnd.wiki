@@ -1,5 +1,3 @@
-##Baseline Light
-
 With regards to discussions about baselining here:
 
 https://github.com/bndtools/bnd/issues/633
