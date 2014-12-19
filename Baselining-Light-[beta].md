@@ -1,7 +1,7 @@
 With regards to discussions about baselining here:
 
-https://github.com/bndtools/bnd/issues/633
-https://github.com/bndtools/bnd/issues/632
+https://github.com/bndtools/bnd/issues/633  
+https://github.com/bndtools/bnd/issues/632  
 https://github.com/bndtools/bndtools/issues/908
 
 A proposal has been made to simplify baseline operations such that it could be easily applied to any toolchain. However, in order to provide significant value it's important that the report be useful for developers so they realize where and how they should react to reported issues.
