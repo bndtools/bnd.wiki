@@ -1,4 +1,4 @@
-==Baseline Light
+##Baseline Light
 
 With regards to discussions about baselining here:
 
@@ -105,7 +105,7 @@ The report above reproduces what is provided by the default bnd baseline report 
 
 However, it would be better if it could produce a much richer output.
 
-==Advanced Reporting
+##Advanced Reporting
 
 A report which clearly indicated where issues come from would help developers to learn the types of changes which affect semantic versioning.  
 It would also be great if changes were automatically applied (to the source) in cases where there is an obvious resolution.
