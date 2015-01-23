@@ -26,7 +26,7 @@ buildscript {
     jcenter()
   }
   dependencies {
-    classpath 'biz.aQute.bnd:biz.aQute.bnd.gradle:2.4.0'
+    classpath 'biz.aQute.bnd:biz.aQute.bnd.gradle:2.4.1'
   }
 }
 
@@ -37,7 +37,7 @@ If you are using Gradle 2.1 or later, you can also use the new [Gradle plugins D
 
 ```groovy
 plugins {
-  id 'biz.aQute.bnd' version '2.4.0'
+  id 'biz.aQute.bnd' version '2.4.1'
 }
 ```
 
