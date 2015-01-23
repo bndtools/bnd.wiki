@@ -1,3 +1,5 @@
+Buildpath versions can have several variations. This page describes them.
+
 reference to .jar (possibly bundle) directly, rather than through a bnd project. (normally this is not a bnd project, because then you would one of the other forms)
 
 `-buildpath: path/to/file.jar;version=file`
