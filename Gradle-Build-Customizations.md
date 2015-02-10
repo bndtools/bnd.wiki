@@ -4,7 +4,7 @@ The following snippets show various ways to customize the default Gradle build.
 
 The built-in 'javadoc' task in Gradle works fine and generates documentation under the `generated/docs` directory. However by default it generates javadocs for *all* packages, including private packages which are not API. The following snippet allows us to generate javadocs only for exported packages, which are assumed to be public API.
 
-Note that this script assumes the `Export-Package` statement does not use wildcards. If wildcards are used (by the way this is a bad idea...) then the processing of the statement will have to be more complicated.
+Note that this script assumes the `Export-Package` statement only contains a simple list of package names. If wildcards, directives or other features are used then the processing of the statement will have to be more complicated.
 
 To use, first insert the following into `build.gradle` at the project root:
 
@@ -33,19 +33,20 @@ Now create the file `cnf/gradle/javadoc.gradle` as follows:
 			include it.replace('.','/')+'/*.java'
 		}
 		configure(options) {
+                        docTitle = javadocTitle
+                        windowTitle = javadocTitle
+                        memberLevel = JavadocMemberLevel.PROTECTED
 			charSet = 'UTF-8'
 			encoding = 'UTF-8'
 			docEncoding = 'UTF-8'
 			use = true
 			splitIndex = true
-			author = false
 			noDeprecated = false
 			noDeprecatedList = false
 			noIndex = false
 			noNavBar = false
 			noTree = false
-			classpath bnd.project.bootclasspath*.file
-			links('http://docs.oracle.com/javase/6/docs/api/')
+			links('http://docs.oracle.com/javase/8/docs/api/')
 		}
 		/* Turn off javadoc 8 overly pedantic lint checking */
 		if (JavaVersion.current().isJava8Compatible()) {
