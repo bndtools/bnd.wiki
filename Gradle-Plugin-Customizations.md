@@ -2,9 +2,9 @@ The following snippets show various ways to customize the default Gradle build.
 
 ## JavaDoc Generation for API (Exported) Packages
 
-The built-in 'javadoc' task in Gradle works fine and generated documentation under the `generated/docs` directory. However by default it generates javadocs for all packages, including private packages which are not API. The following snippet allows us to generate javadocs only for exported packages, which are assumed to be API.
+The built-in 'javadoc' task in Gradle works fine and generates documentation under the `generated/docs` directory. However by default it generates javadocs for *all* packages, including private packages which are not API. The following snippet allows us to generate javadocs only for exported packages, which are assumed to be public API.
 
-Note that this script assumes the `Export-Package` statement does not use wildcards. Even wildcards are used (by the way this is a bad idea...) then the processing of the statement will have to be more complicated.
+Note that this script assumes the `Export-Package` statement does not use wildcards. If wildcards are used (by the way this is a bad idea...) then the processing of the statement will have to be more complicated.
 
 To use, first insert the following into `build.gradle` at the project root:
 
