@@ -33,9 +33,9 @@ Now create the file `cnf/gradle/javadoc.gradle` as follows:
 			include it.replace('.','/')+'/*.java'
 		}
 		configure(options) {
-                        docTitle = javadocTitle
-                        windowTitle = javadocTitle
-                        memberLevel = JavadocMemberLevel.PROTECTED
+			docTitle = javadocTitle
+			windowTitle = javadocTitle
+			memberLevel = JavadocMemberLevel.PROTECTED
 			charSet = 'UTF-8'
 			encoding = 'UTF-8'
 			docEncoding = 'UTF-8'
