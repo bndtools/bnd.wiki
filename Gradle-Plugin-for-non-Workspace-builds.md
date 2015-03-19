@@ -86,6 +86,8 @@ task bundle(type: Bundle) {
 The normal way to instruct Bnd on how to build the bundle is to use a bnd file. This file will include the Bnd instructions like `Export-Package`, etc. However, you can also use the `manifest` property to instruct Bnd. For example:
 
 ```groovy
+apply plugin: 'biz.aQute.bnd.builder'
+
 jar {
     manifest {
         attributes('Export-Package': 'com.acme.api.*',
