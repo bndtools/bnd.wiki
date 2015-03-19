@@ -52,15 +52,15 @@ In either usage mode, there are three new properties which can be configured.
 
 ## bndfile
 
-This is the File for the bnd file to use to create the bundle. The default value is `project.file('bundle.bnd')`. If the bnd file does not exist, this is ok. But without some instructions to Bnd, your bundle will not be very interesting.
+This is the File object to use for the bnd file to use to create the bundle. The default value is `project.file('bnd.bnd')`. If the bnd file does not exist, this is ok. But without some instructions to Bnd, your bundle will not be very interesting.
 
 ## configuration
 
-This is the Configuration to use as the classpath for the Bnd builder. The default value is `project.configurations.compile`. You will only need to specify this property if you want to use a different Configuration for the classpath.
+This is the Configuration object to use as the classpath for the Bnd builder. The default value is `project.configurations.compile`. You will only need to specify this property if you want to use a different Configuration for the classpath.
 
 ## sourceSet
 
-This is the SourceSet to use as the sourcepath for the Bnd builder. The default value is `project.sourceSets.main`. You will only need to specify this property if you want to use a different SourceSet for the sourcepath and you use `-sources: true` in your bnd file.
+This is the SourceSet object to use as the sourcepath for the Bnd builder. The default value is `project.sourceSets.main`. You will only need to specify this property if you want to use a different SourceSet for the sourcepath and you use `-sources: true` in your bnd file.
 
 ## Example
 
