@@ -29,7 +29,7 @@ buildscript {
 You can apply the `biz.aQute.bnd.builder` plugin to your project. This plugin extends the normal `java` [plugin][2] by extending the `jar` task. Some new properties are added to the `jar` task and the task actions are extended to use Bnd to generate a bundle. The bundle will contain all the content configured into the `jar` task plus whatever additional material is included via the Bnd instructions.
 
 ```groovy
-apply plugin: 'biz.aQute.bnd'
+apply plugin: 'biz.aQute.bnd.builder'
 ```
 
 # Create a task of the `Bundle` type
