@@ -60,8 +60,8 @@ The hard part is the placement of the attribute. I'd like to use XPath for this 
 
 For the remaining use cases we need to escape to code. One trick I've used is using a constant in the annotation:
 
-    public interface XMLAttributeHandler {
-         void process( Document doc, Member member, Annotation ann );
+    public interface XMLAttributeHandler<T extends Annotation> {
+         void process( Document doc, Node member, T ann );
     }
 
     @interface FieldInjection {
