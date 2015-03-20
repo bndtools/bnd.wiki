@@ -34,7 +34,7 @@ apply plugin: 'biz.aQute.bnd.builder'
 
 # Create a task of the `Bundle` type
 
-You can also create a new task of the `Bundle` type. This task type is an extension of the `Jar` task type, which assumes you have applied the `java` plugin to your project, that adds new properties and uses Bnd to generate a bundle. The bundle will contain all the content configured into the task plus whatever additional content is included via the Bnd instructions. For example:
+You can also create a new task of the `Bundle` type. This task type is an extension of the `Jar` task type that adds new properties and uses Bnd to generate a bundle. The bundle will contain all the content configured into the task plus whatever additional content is included via the Bnd instructions. For example:
 
 ```groovy
 import aQute.bnd.gradle.Bundle
@@ -56,11 +56,11 @@ This is the File object to use for the bnd file to use to create the bundle. The
 
 ## configuration
 
-This is the Configuration object to use as the classpath for the Bnd builder. The default value is `project.configurations.compile`. You will only need to specify this property if you want to use a different Configuration for the classpath.
+This is the Configuration object to use as the classpath for the Bnd builder. The default value is `project.configurations.compile`. You will only need to specify this property if you want to use a different Configuration for the classpath or the `compile` configuration does not exist.
 
 ## sourceSet
 
-This is the SourceSet object to use as the sourcepath for the Bnd builder. The default value is `project.sourceSets.main`. You will only need to specify this property if you want to use a different SourceSet for the sourcepath and you use `-sources: true` in your bnd file.
+This is the SourceSet object to use as the sourcepath for the Bnd builder. The default value is `project.sourceSets.main`. You will only need to specify this property if you want to use a different SourceSet for the sourcepath and you use `-sources: true` in your bnd file or if the `main` SourceSet does not exist.
 
 ## Example
 
