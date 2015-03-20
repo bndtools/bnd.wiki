@@ -61,11 +61,11 @@ The hard part is the placement of the attribute. I'd like to use XPath for this 
 For the remaining use cases we need to escape to code. One trick I've used is using a constant in the annotation:
 
     public interface XMLAttributeHandler {
-         void process( Document doc, Member member, T ann );
+         void process( Document doc, Member member, Annotation ann );
     }
 
     @interface FieldInjection {
-        FieldInjectionHandler HANDLER;
+        FieldInjectionHandler HANDLER=null;
         boolean dynamic() default false;
         boolean eager() default false;
     }
