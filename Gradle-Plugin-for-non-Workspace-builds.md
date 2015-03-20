@@ -56,11 +56,11 @@ This is the File object to use for the bnd file to use to create the bundle. The
 
 ## configuration
 
-This is the Configuration object to use as the classpath for the Bnd builder. The default value is `project.configurations.compile`. You will only need to specify this property if you want to use a different Configuration for the classpath or the `compile` configuration does not exist.
+This is the Configuration object to use as the classpath for the Bnd builder. The default value is the `project.configurations.compile` Configuration. You will only need to specify this property if you want to use a different Configuration for the classpath or the default Configuration does not exist.
 
 ## sourceSet
 
-This is the SourceSet object to use as the sourcepath for the Bnd builder. The default value is `project.sourceSets.main`. You will only need to specify this property if you use `-sources: true` in your Bnd instructions and you want to use a different SourceSet for the sourcepath or the `main` SourceSet does not exist.
+This is the SourceSet object to use as the sourcepath for the Bnd builder. The default value is the `project.sourceSets.main` SourceSet. You will only need to specify this property if you use `-sources: true` in your Bnd instructions and you want to use a different SourceSet for the sourcepath or the default SourceSet does not exist.
 
 ## Example
 
