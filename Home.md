@@ -1,7 +1,7 @@
 # Welcome to the bnd wiki!
 This wiki is for general bnd issues and information.
 
-Currently, the bnd user manual is at http://www.aqute.biz/Bnd
+Currently, the bnd user manual is at http://bnd.bndtools.org
 
 ## For users
 * [Questions](wiki/Questions)
