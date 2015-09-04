@@ -31,14 +31,6 @@ buildscript {
 apply plugin: 'biz.aQute.bnd'
 ```
 
-If you are using Gradle 2.1 or later, you can also use the new [Gradle plugins DSL][14].
-
-```groovy
-plugins {
-  id 'biz.aQute.bnd' version '2.4.1'
-}
-```
-
 # Gradle Tasks
 
 The bnd Gradle plugin extends the standard [Gradle Java plugin][3]. It modifies some of the standard Java plugin tasks as necessary and also adds some additional tasks. Running `gradle tasks --all` in a project will provide a complete list of the tasks available within the project.
