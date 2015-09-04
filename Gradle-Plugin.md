@@ -1,4 +1,4 @@
-Bnd includes a [bnd Gradle plugin][17] for [Gradle][1] users to build bnd projects. The [`biz.aQute.bnd.gradle`][2] jar contains the bnd Gradle plugin. This plugin requires at least Gradle 2.0.
+Bnd includes a [bnd Gradle plugin][17] for [Gradle][1] users to build bnd projects in Workspace builds. The [`biz.aQute.bnd.gradle`][2] jar contains the bnd Gradle plugin. This plugin requires at least Gradle 2.0.
 
 The bnd Gradle plugin builds a project based upon the information specified in the project's `bnd.bnd` file and the workspace's `cnf/build.bnd` file.
 
