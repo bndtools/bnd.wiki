@@ -14,8 +14,6 @@ When creating the cnf project for a new workspace with bndtools, by default, the
 
 These files can be modified to customize the overall Gradle build for the workspace. If special Gradle build behavior is needed, beyond changes to the project's `bnd.bnd` file, then you should place a `build.gradle` file in the root of the project and place your customizations in there.
 
-Also, `cnf/gradle/biz.aQute.bnd.gradle.jar` is installed which is referenced by the `gradle.properties` file as the location of the bnd Gradle plugin.
-
 # Using Bnd Gradle Plugin
 
 If you are using the Gradle build added by bndtools when creating the cnf project in your workspace, you don't need to do anything else. If you want to use the bnd Gradle plugin in your existing Gradle build, you need to add the bnd Gradle plugin to your buildscript classpath and then apply the plugin to your project. For example:
