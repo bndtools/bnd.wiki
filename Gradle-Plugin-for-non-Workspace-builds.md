@@ -4,19 +4,14 @@ So now Bnd 3.0 offers [Gradle][1] support for building bundles in _typical_ Grad
 
 At least Gradle 2.0 is required.
 
-# Under Development
+# Using Bnd Gradle Plugin
 
-Note: Since Bnd 3.0 is still under development and not released to JCenter or Maven Central, the latest Bnd builds from Cloudbees need to be used. To get the Bnd Gradle code on your `buildscript`, use the following:
+To get the Bnd Gradle plugin on your `buildscript`, use the following:
 
 ```groovy
 buildscript {
   repositories {
-    ivy {
-      url 'https://bndtools.ci.cloudbees.com/job/bnd.master/lastSuccessfulBuild/artifact/dist/bundles'
-      layout 'pattern', {
-            artifact '[module]/[artifact]-[revision].[ext]' /* OSGi repo pattern */
-      }
-    }
+    jcenter()
   }
   dependencies {
     classpath 'biz.aQute.bnd:biz.aQute.bnd.gradle:3.0.0'
