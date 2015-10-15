@@ -24,3 +24,7 @@ These use cases all evolved at different times and the API interfaces to support
 * No unified approach to progress reporting for downloads.
 * Views -- the ability to define local subsets of a large repository, in order to restrict visibility and make resolutions sane. Supported by JPM but this should be generalised.
 * Common operations – such as delete, refresh – are not consistently available, but rely on the arbitrary actions that may have been contributed via `Actionable`. This makes tooling and documentation harder than necessary ("How do I delete a resource?" – answer: "Well it depends on the type of repo...").
+
+# Proposal
+
+In bnd/Bndtools 3.2 we should redesign the repository APIs and the implementations we ship with bnd. However since this is 3.2 and not 4.0, we must retain backwards compatibility for workspaces developed with 3.0-3.1. This means all existing repo implementation classes (e.g. `FixedIndexedRepo`, `FileRepo` etc) must continue to exist, though they may simply delegate to a new, unified repository implementation.
