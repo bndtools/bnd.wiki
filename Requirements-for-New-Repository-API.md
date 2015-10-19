@@ -25,7 +25,7 @@ These use cases all evolved at different times and the API interfaces to support
 * Views -- the ability to define local subsets of a large repository, in order to restrict visibility and make resolutions sane. Supported by JPM but this should be generalised.
 * Common operations – such as delete, refresh – are not consistently available, but rely on the arbitrary actions that may have been contributed via `Actionable`. This makes tooling and documentation harder than necessary ("How do I delete a resource?" – answer: "Well it depends on the type of repo...").
 
-# Proposal
+# Requirements
 
 In bnd/Bndtools 3.2 we should redesign the repository APIs and the implementations we ship with bnd. However since this is 3.2 and not 4.0, we must retain backwards compatibility for workspaces developed with 3.0-3.1. This means all existing repo implementation classes (e.g. `FixedIndexedRepo`, `FileRepo` etc) must continue to exist, though they may simply delegate to a new, unified repository implementation.
 
@@ -38,3 +38,15 @@ All repos have the ability to search for bundles by BSN and version, but the ver
 When version is either "project", "snapshot" or "file", bnd should not even consult the repository, so we can ignore these. That leaves "latest", "hash" and actual version ranges.
 
 Bnd defines a strategy for selecting a single version when multiple matches are possible. The strategies are: Lowest, Exact and Highest. Strictly, the repository does not need to know the strategy (it can just return all the versions it knows about within the required range, and bnd will make the selection). However there are useful optimisations if the repository knows the strategy.
+
+Suggestion: the input to the repository search should be a single `Search` object, with all of the context of the search such as BSN, version, strategy and other properties attached.
+
+## Maven Coordinates
+
+Resource identities in Maven are split into group and artifact. We need to have a consistent scheme for addressing these, not just a hacky scheme around our single identity field.
+
+## Content Listing
+
+`RepositoryPlugin` supports listing available BSNs and, for each BSN, available versions. This information is used in the Repositories View and various dialogs/wizards in Bndtools.
+
+Some external repositories do not support listing contents at all (e.g. Maven Central, Nexus) but still support searches and getting specific resources by identity and version. Should we have explicit support for these kinds of repos? Not providing a list of all content is actually sensible in large repos, but the visual feedback in Bndtools is inadequate, we just present an empty repo. 
