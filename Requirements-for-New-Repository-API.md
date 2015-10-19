@@ -28,3 +28,13 @@ These use cases all evolved at different times and the API interfaces to support
 # Proposal
 
 In bnd/Bndtools 3.2 we should redesign the repository APIs and the implementations we ship with bnd. However since this is 3.2 and not 4.0, we must retain backwards compatibility for workspaces developed with 3.0-3.1. This means all existing repo implementation classes (e.g. `FixedIndexedRepo`, `FileRepo` etc) must continue to exist, though they may simply delegate to a new, unified repository implementation.
+
+The new API may still consist of multiple interfaces, since extended functionality will not be relevant within every type of repository.
+
+## Resource Searches
+
+All repos have the ability to search for bundles by BSN and version, but the version may be a special string.
+
+When version is either "project", "snapshot" or "file", bnd should not even consult the repository, so we can ignore these. That leaves "latest", "hash" and actual version ranges.
+
+Bnd defines a strategy for selecting a single version when multiple matches are possible. The strategies are: Lowest, Exact and Highest. Strictly, the repository does not need to know the strategy (it can just return all the versions it knows about within the required range, and bnd will make the selection). However there are useful optimisations if the repository knows the strategy.
