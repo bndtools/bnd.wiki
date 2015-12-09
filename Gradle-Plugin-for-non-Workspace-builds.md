@@ -41,9 +41,7 @@ task bundle(type: Bundle) {
 }
 ```
 
-## New properties
-
-In either usage mode, there are three new properties which can be configured.
+In either usage mode, there are three properties which can be configured.
 
 ### bndfile
 
@@ -86,7 +84,8 @@ apply plugin: 'biz.aQute.bnd.builder'
 jar {
     manifest {
         attributes('Export-Package': 'com.acme.api.*',
-                   '-sources': 'true')
+                   '-sources': 'true',
+                   '-include': 'other.bnd')
     }
 }
 ```
