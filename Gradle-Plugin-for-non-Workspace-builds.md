@@ -1,6 +1,6 @@
 Sometimes developers want to build bundles but they don't use a full Bnd Workspace based build environment! Go figure?!
 
-So now Bnd 3.1 offers [Gradle][1] support for building bundles in _typical_ Gradle build environments. There are two ways this support can be used. You can apply the `biz.aQute.bnd.builder` plugin to your project or use the new `Bundle` or `Baseline' task types.
+So now Bnd 3.1 offers [Gradle][1] support for building bundles in _typical_ Gradle build environments. There are two ways this support can be used. You can apply the `biz.aQute.bnd.builder` plugin to your project or use the new `Bundle` or `Baseline` task types.
 
 At least Gradle 2.0 is required.
 
