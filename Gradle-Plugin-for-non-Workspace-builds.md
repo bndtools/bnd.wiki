@@ -41,7 +41,7 @@ task bundle(type: Bundle) {
 }
 ```
 
-In either usage mode, there are three properties which can be configured.
+In either usage mode, there are three properties, in addition to the `Jar` task properties, which can be configured.
 
 ### bndfile
 
@@ -62,10 +62,12 @@ import aQute.bnd.gradle.Bundle
 
 apply plugin: 'java'
 
+configurations {
+  bundleCompile
+}
 sourceSets {
   bundle
 }
-
 task bundle(type: Bundle) {
   from sourceSets.bundle.output
   bndfile = project.file('bundle.bnd')
