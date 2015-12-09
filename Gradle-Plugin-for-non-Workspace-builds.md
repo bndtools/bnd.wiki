@@ -107,7 +107,7 @@ configurations {
   baseline
 }
 dependencies {
-    baseline('group': group, 'name': archivesBaseName, 'version': '(,)') {
+    baseline('group': group, 'name': archivesBaseName, 'version': "(,${version})") {
       transitive false
     }
   }
