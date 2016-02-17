@@ -20,6 +20,7 @@ See <https://github.com/bndtools/bndtools/wiki/Changes-in-3.2.0> for Bndtools 3.
 ## Backwards compatibility
 
 * The bnd-maven-plugin changed how `SNAPSHOT` is replaced with `${tstamp}` in the `Bundle-Version` header value. See above for details.
+* The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 
 ## Known Issues
 
