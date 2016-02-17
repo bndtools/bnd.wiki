@@ -1,6 +1,6 @@
 # Bnd 3.2.0
 
-See <https://github.com/bndtools/bndtools/wiki/Changes-in-3.2.0> for Bndtools 3.2.0 changes.
+For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-3.2.0>.
 
 ## Bnd Maven Plugin Changes
 
