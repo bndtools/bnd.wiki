@@ -8,6 +8,8 @@ For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 * When generating the `Bundle-Version` manifest header, previous versions of this plugin always replaced the string `SNAPSHOT` in the version qualifier with the value of the Bnd `${tstamp}` macro. The plugin now instead sets the Bnd instruction `-snapshot: ${tstamp}`. If the qualifier equals `SNAPSHOT` or ends with `-SNAPSHOT`, the value `SNAPSHOT` is replaced with the the value of the Bnd `${tstamp}` macro. Using the [`-snapshot` instruction](http://bnd.bndtools.org/instructions/snapshot.html) allows the user to override the plugin behavior in the `bnd.bnd` file. For example, to retain the string `SNAPSHOT` in the version qualifier, set `-snapshot: SNAPSHOT` in the `bnd.bnd` file.
 * The plugin will avoid building and writing output if none of the input files to the bundle are changed. This helps with incremental builds in M2E.
+* A `<bndfile>` configuration element is defined to allow the specification of an alternate path for the project's bnd file. This path can be absolute or relative to the base directory of the project.
+* A `<bnd>` configuration element is defined to allow the bnd instructions to be specified in the pom file. This will generally be done via a `<![CDATA[]]>` section in the `<bnd>` element. The `<bnd>` element will not be used if the project has a bnd file.
 
 ## Bnd Gradle Plugin Changes
 
