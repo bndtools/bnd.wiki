@@ -26,7 +26,7 @@ For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * The bnd-maven-plugin changed how `SNAPSHOT` is replaced with `${tstamp}` in the `Bundle-Version` header value. See above for details.
 * The bnd-maven-plugin changed the default value of the `Bundle-SymbolicName` header from the name of the project's base directory to the project's artifactId.
 * Bnd 4.0, planned for Spring 2017, will move to Java 8 as the base runtime. 
-* The Bnd annotations will be deprecated in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
+* The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 
 ## Known Issues
 
