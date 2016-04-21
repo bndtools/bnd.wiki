@@ -2,6 +2,22 @@
 
 For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-3.2.0>.
 
+## Bnd Maven Repository
+
+In bnd 3.2 we've added a new plugin for Maven repositories that deprecates the Aether repo. This plugin provides full support for Maven repositories. It can handle the following use cases:
+
+* Local m2 repository in your home directory – bnd can push builds directly in the local m2 directory.
+* Remote repository – Publish snapshots and releases to the repository. Snapshot are properly managed.
+* File based repositories – Publish to local file repositories in the correct format
+* Support for proxies and credentials
+
+There is a tutorial on the [OSGi enRoute website][1] and an [example][2]. These are the further links:
+
+* [Maven Bnd Repository][6] – Overview of the plugin
+* [-connection-settings][3] – Explains how to set credentials and proxies
+* [-maven-release][4] – Specifies how to set options on the release process
+* [-buildrepo][5] – Shows how to publish builds directly into the local m2 repo
+
 ## Bnd Maven Plugin Changes
 
 ### bnd-maven-plugin
@@ -31,3 +47,10 @@ For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 ## Known Issues
 
 * None at this time.
+
+[1]: http://enroute.osgi.org/tutorial_maven/050-start.html
+[2]: https://github.com/osgi/osgi.enroute.examples.maven
+[3]: http://bnd.bndtools.org/instructions/connection-settings.html
+[4]: http://bnd.bndtools.org/instructions/maven-release.html
+[5]: http://bnd.bndtools.org/instructions/buildrepo.html
+[6]: http://bnd.bndtools.org/plugins/maven.html
