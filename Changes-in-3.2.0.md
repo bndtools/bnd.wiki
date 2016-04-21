@@ -4,19 +4,18 @@ For Bndtools 3.2.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd Maven Repository
 
-In bnd 3.2 we've added a new plugin for Maven repositories that deprecates the Aether repo. This plugin provides full support for Maven repositories. It can handle the following use cases:
+We've added a new repository plugin for Maven repositories, `aQute.bnd.repository.maven.provider.MavenBndRepository`, that replaces the Aether repository plugin. This repository plugin provides full support for Maven repositories. It can handle the following use cases:
 
-* Local m2 repository in your home directory – bnd can push builds directly in the local m2 directory.
-* Remote repository – Publish snapshots and releases to the repository. Snapshot are properly managed.
-* File based repositories – Publish to local file repositories in the correct format
-* Support for proxies and credentials
+* Local repository – Bnd can put built bundles directly in the local repository. This defaults to `~/.m2/repository` but can be specified by the `maven.repo.local` system property.
+* Remote repository – Publish snapshots and releases to the repository. Snapshot are properly managed. The remote repository URL can also be a `file:` URL to publish to a file system.
+* Support for proxies and credentials.
 
 There is a tutorial on the [OSGi enRoute website][1] and an [example][2]. These are the further links:
 
-* [Maven Bnd Repository][6] – Overview of the plugin
-* [-connection-settings][3] – Explains how to set credentials and proxies
-* [-maven-release][4] – Specifies how to set options on the release process
-* [-buildrepo][5] – Shows how to publish builds directly into the local m2 repo
+* [Maven Bnd Repository][6] – Overview of the plugin.
+* [`-connection-settings`][3] – Explains how to set credentials and proxies.
+* [`-maven-release`][4] – Specifies how to set options on the release process.
+* [`-buildrepo`][5] – Shows how to built bundles can be placed directly into the local repository.
 
 ## Bnd Maven Plugin Changes
 
