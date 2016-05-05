@@ -37,6 +37,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 ## Other Notable Changes
 
 * `ProjectBuilder`, used for Workspace model builds, is changed to use the source output folder, _e.g._ `bin` folder, as the default contents of the bundle if the project does not specify any of the following instructions: `Private-Package`, `Export-Package`, `Include-Resource`, `-includeresource`, or `-resourceonly`. If the project specifies any of these instructions, then they will fully control the contents of the bundle. This change will make the default behavior more like maven or gradle builds where the source built in the project is included in the resulting bundle without having to specify that it should be included.
+* Bnd now use common communications logic to support proxies. See [`-connection-settings`][3] for information on how to set credentials and proxies.
 
 ## Backwards compatibility
 
