@@ -40,6 +40,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 * Bnd now use common communications logic to support proxies. See [`-connection-settings`][3] for information on how to set credentials and proxies.
 * A [`${fileuri;path}` macro][8] is added to convert a file path into a file URI.
 * A `${glob;expr}` macro is added which converts a glob expression into a regular expression.
+* A new VERSIONED option is added for the [`${packages}` macro][9]. This returns the packages in the bundle which are versioned.
 
 ## Backwards compatibility
 
@@ -61,3 +62,4 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 [6]: http://bnd.bndtools.org/plugins/maven.html
 [7]: https://docs.gradle.org/2.12/release-notes#java-plugin-%27compile%27-configuration-no-longer-represents-all-compile-time-dependencies
 [8]: http://bnd.bndtools.org/macros/fileuri.html
+[9]: http://bnd.bndtools.org/macros/packages.html
