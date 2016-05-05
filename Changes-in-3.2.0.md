@@ -32,7 +32,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 
 ## Bnd Gradle Plugin Changes
 
-* The [`compileClasspath` configuration][7] is supported on Gradle 2.12 and later.
+* When using Gradle 2.12 and later, the [`compileClasspath` configuration][7] is used in preference to the `compile` configuration.
 
 ## Other Notable Changes
 
