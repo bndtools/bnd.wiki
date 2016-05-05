@@ -38,6 +38,8 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 
 * `ProjectBuilder`, used for Workspace model builds, is changed to use the source output folder, _e.g._ `bin` folder, as the default contents of the bundle if the project does not specify any of the following instructions: `Private-Package`, `Export-Package`, `Include-Resource`, `-includeresource`, or `-resourceonly`. If the project specifies any of these instructions, then they will fully control the contents of the bundle. This change will make the default behavior more like maven or gradle builds where the source built in the project is included in the resulting bundle without having to specify that it should be included.
 * Bnd now use common communications logic to support proxies. See [`-connection-settings`][3] for information on how to set credentials and proxies.
+* A [`${fileuri;path}` macro][8] is added to convert a file path into a file URI.
+* A `${glob;expr}` macro is added which converts a glob expression into a regular expression.
 
 ## Backwards compatibility
 
@@ -58,3 +60,4 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 [5]: http://bnd.bndtools.org/instructions/buildrepo.html
 [6]: http://bnd.bndtools.org/plugins/maven.html
 [7]: https://docs.gradle.org/2.12/release-notes#java-plugin-%27compile%27-configuration-no-longer-represents-all-compile-time-dependencies
+[8]: http://bnd.bndtools.org/macros/fileuri.html
