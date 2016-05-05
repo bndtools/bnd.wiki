@@ -32,7 +32,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 
 ## Bnd Gradle Plugin Changes
 
-* TBD
+* The [`compileClasspath` configuration][7] is supported on Gradle 2.12 and later.
 
 ## Other Notable Changes
 
@@ -56,3 +56,4 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 [4]: http://bnd.bndtools.org/instructions/maven-release.html
 [5]: http://bnd.bndtools.org/instructions/buildrepo.html
 [6]: http://bnd.bndtools.org/plugins/maven.html
+[7]: https://docs.gradle.org/2.12/release-notes#java-plugin-%27compile%27-configuration-no-longer-represents-all-compile-time-dependencies
