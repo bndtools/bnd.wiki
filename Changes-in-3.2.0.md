@@ -41,6 +41,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 * A [`${fileuri;path}` macro][8] is added to convert a file path into a file URI.
 * A `${glob;expr}` macro is added which converts a glob expression into a regular expression.
 * A new VERSIONED option is added for the [`${packages}` macro][9]. This returns the packages in the bundle which are versioned.
+* Bnd tracing is now directed to slf4j. This will be INFO level if `setTrace(true)` was called or DEBUG level otherwise.
 
 ## Backwards compatibility
 
