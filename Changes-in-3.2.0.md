@@ -53,7 +53,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 
 ## Known Issues
 
-* None at this time.
+* The Bnd Gradle plugin for non-workspace builds does not properly handle plain files in the configuration of the `Bundle` task type. This is fixed by [#1490](https://github.com/bndtools/bnd/pull/1490) for the next release.
 
 [1]: http://enroute.osgi.org/tutorial_maven/050-start.html
 [2]: https://github.com/osgi/osgi.enroute.examples.maven
