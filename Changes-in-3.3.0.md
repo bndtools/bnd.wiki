@@ -8,7 +8,7 @@ A new repository plugin, `aQute.bnd.repository.osgi.OSGiRepository` has been add
 
 ## Other Notable Changes
 
-* A download progress plugin has been added to log `Downloading` messages when downloading files from repositories.
+* A download progress plugin has been added to log `Download` messages when downloading files from repositories.
 * `-testpath` will now use Strategy.LOWEST which is what `-buildpath` uses to find the lowest version of a bundle to satisfy the dependency.
 
 ## Backwards compatibility
