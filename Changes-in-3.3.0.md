@@ -10,6 +10,7 @@ A new repository plugin, `aQute.bnd.repository.osgi.OSGiRepository` has been add
 
 * A download progress plugin has been added to log `Download` messages when downloading files from repositories.
 * `-testpath` will now use Strategy.LOWEST which is what `-buildpath` uses to find the lowest version of a bundle to satisfy the dependency.
+* Exception reporting was improved to provide more information when an exception occurs. The exception will be logged to SLF4J at the DEBUG level, the exception type will be added to the Processor in addition to the exception message and InvocationTargetExceptions will be unwrapped before being added to the Processor.
 
 ## Backwards compatibility
 
