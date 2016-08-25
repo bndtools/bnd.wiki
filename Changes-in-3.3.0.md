@@ -11,10 +11,10 @@ A new repository plugin, `aQute.bnd.repository.osgi.OSGiRepository`, has been ad
 A new repository plugin, `aQute.bnd.repository.maven.pom.provider.BndPomRepository`, has been added which creates a repository around a POM file and its transitive dependencies. For example:
 
     -plugin.enroute-distro: aQute.bnd.repository.maven.pom.provider.BndPomRepository; \
-      snapshotUrls=https://oss.sonatype.org/content/repositories/osgi/; \
-      releaseUrls=https://repo1.maven.org/maven2/; \
+      name="enRoute Distro"; \
       pom=org.osgi:osgi.enroute.distro.pom:2.0.0-SNAPSHOT; \
-      name="enRoute Distro"
+      snapshotUrls=https://oss.sonatype.org/content/repositories/osgi/; \
+      releaseUrls=https://repo1.maven.org/maven2/
 
 ## P2Repository
 
