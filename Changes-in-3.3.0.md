@@ -4,7 +4,25 @@ For Bndtools 3.3.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## OSGiRepository
 
-A new repository plugin, `aQute.bnd.repository.osgi.OSGiRepository` has been added to replace `FixedIndexRepo`. It serves the same role as `FixedIndexRepo` but uses the new HttpClient support from Bnd 3.2. Please migrate your use of `FixedIndexRepo` to `aQute.bnd.repository.osgi.OSGiRepository`.
+A new repository plugin, `aQute.bnd.repository.osgi.OSGiRepository`, has been added to replace `FixedIndexRepo`. It serves the same role as `FixedIndexRepo` but uses the new HttpClient support introduced in Bnd 3.2. Please migrate your use of `FixedIndexRepo` to `aQute.bnd.repository.osgi.OSGiRepository`.
+
+## BndPomRepository
+
+A new repository plugin, `aQute.bnd.repository.maven.pom.provider.BndPomRepository`, has been added which creates a repository around a POM file and its transitive dependencies. For example:
+
+    -plugin.enroute-distro: aQute.bnd.repository.maven.pom.provider.BndPomRepository; \
+      snapshotUrls=https://oss.sonatype.org/content/repositories/osgi/; \
+      releaseUrls=https://repo1.maven.org/maven2/; \
+      pom=org.osgi:osgi.enroute.distro.pom:2.0.0-SNAPSHOT; \
+      name="enRoute Distro"
+
+## P2Repository
+
+A new repository plugin, `aQute.bnd.repository.p2.provider.P2Repository`, has been added so that Eclipse p2 repositories can be used. For example:
+
+    -plugin.orbit-neon: aQute.bnd.repository.p2.provider.P2Repository; \
+        name = "Orbit (Neon)"; \
+        url = "http://download.eclipse.org/tools/orbit/downloads/drops/R20160520211859/repository/"
 
 ## Other Notable Changes
 
