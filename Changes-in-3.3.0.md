@@ -33,7 +33,6 @@ A new `bnd-export-maven-plugin` Maven plugin is added which can export `bndrun` 
 ## Other Notable Changes
 
 * A download progress plugin has been added to log `Download` messages when downloading files from repositories.
-* `-testpath` will now use Strategy.LOWEST which is what `-buildpath` uses to find the lowest version of a bundle to satisfy the dependency.
 * Exception reporting was improved to provide more information when an exception occurs. The exception will be logged to SLF4J at the DEBUG level, the exception type will be added to the Processor in addition to the exception message and InvocationTargetExceptions will be unwrapped before being added to the Processor.
 * Added `-runprovidedcapabilties` instruction. These capabilities are added to the resolve system context but are not added the the `org.osgi.framework.system.capabilities.extra` system property for the runtime.
 * The `${env}` macro has been enhanced to allow the specification of a default value if the specified environment variable is not set.
