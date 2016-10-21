@@ -26,10 +26,18 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 * Bnd now uses slf4j throughout to log. The replaces internal trace methods which could be configured to write to stdout.
 * Bnd now used version 1.10 of the Apache Felix Resolver.
+* Bnd supports a new DS annotations processing option `version` whose `minimum` attribute sets the default version of DS support. If unspecified, the minimum version of DS supported is now 1.3.
+
+ ```-dsannotations-options: version;minimum=1.0.0```
 
 ## Backwards compatibility
 
 * In the Bnd Gradle Plugin for Workspace builds, the actions to run OSGi JUnit tests have been moved from the `check` task to the new `testOSGi` task. This should mostly be transparent unless your build scripts configure the `check` task for the OSGi JUnit test execution. That configuration will now need to be made to the `testOSGi` task.
+* When Bnd processes OSGi DS annotations, it now defaults to 1.3 as the base DS version. To work with older DS versions, for example, Eclipse Equinox DS currently does not support DS 1.3, use
+
+ ```-dsannotations-options: version;minimum=1.0.0```
+
+ to select a lower base DS version.
 * Bnd 4.0, planned for 2017, will move to Java 8 as the base runtime. 
 * The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
