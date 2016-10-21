@@ -14,12 +14,18 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd Maven Plugin Changes
 
-### TBD
+### bnd-maven-plugin
 
+* You can now use `Bundle-Version` in the bnd configuration to set the version of the bundle. The default bundle version is the project version.
+
+### bnd-testing-maven-plugin
+
+* TBD
 
 ## Other Notable Changes
 
-* TBD
+* Bnd now uses slf4j throughout to log. The replaces internal trace methods which could be configured to write to stdout.
+* Bnd now used version 1.10 of the Apache Felix Resolver.
 
 ## Backwards compatibility
 
