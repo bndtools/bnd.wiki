@@ -29,7 +29,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Backwards compatibility
 
-* In the Bnd Gradle Plugin for Workspace builds, the actions to run OSGi JUnit tests have been moved from the `check` task to the new `testOSGi` task. This should most be transparent unless your build scripts configure the `check` task for the OSGi JUnit test execution. That configuration will now need to be made to the `testOSGi` task.
+* In the Bnd Gradle Plugin for Workspace builds, the actions to run OSGi JUnit tests have been moved from the `check` task to the new `testOSGi` task. This should mostly be transparent unless your build scripts configure the `check` task for the OSGi JUnit test execution. That configuration will now need to be made to the `testOSGi` task.
 * Bnd 4.0, planned for 2017, will move to Java 8 as the base runtime. 
 * The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
