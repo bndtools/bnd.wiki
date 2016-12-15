@@ -42,6 +42,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
 * The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.AetherRepository` repository plugin which is now deprecated. Please migrate to the `MavenBndRepository` repository plugin.
+* All bundles now use Java 7 as the compile target. In the prior release, some bundles had used Java 6 as the compile target.
 
 ## Known Issues
 
