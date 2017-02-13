@@ -32,7 +32,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Backwards compatibility
 
-* A comment line ending in `\` was incorrectly continued onto the next line in starting in Bnd 3.1. This is incorrect and has been fixed.
+* Starting in Bnd 3.1, a comment line ending in `\` was incorrectly continued onto the next line. This is incorrect and has been fixed.
 * In the Bnd Gradle Plugin for Workspace builds, the actions to run OSGi JUnit tests have been moved from the `check` task to the new `testOSGi` task. This should mostly be transparent unless your build scripts configure the `check` task for the OSGi JUnit test execution. That configuration will now need to be made to the `testOSGi` task.
 * When Bnd processes OSGi DS annotations, it now defaults to 1.3 as the base DS version. To work with older DS versions, for example, Eclipse Equinox DS currently does not support DS 1.3, use
 
