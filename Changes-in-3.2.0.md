@@ -55,7 +55,7 @@ The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.Aeth
 
 * The Bnd Gradle plugin for non-workspace builds does not properly handle plain files in the configuration of the `Bundle` task type. This is fixed by [#1490](https://github.com/bndtools/bnd/pull/1490) for the next release.
 * The Bnd Gradle plugin for workspace builds does not work in Gradle 2.14 due to a change Gradle made to how extra properties are looked up. This is fixed by [#1496](https://github.com/bndtools/bnd/pull/1496) for the next release.
-* A comment line ending in `\` is incorrectly continued onto the next line.
+* A comment line in a `bnd` file ending in `\` is incorrectly continued onto the next line.
 
 [1]: http://enroute.osgi.org/tutorial_maven/050-start.html
 [2]: https://github.com/osgi/osgi.enroute.examples.maven
