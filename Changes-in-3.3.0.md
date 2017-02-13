@@ -48,5 +48,5 @@ A new `bnd-export-maven-plugin` Maven plugin is added which can export `bndrun` 
 
 ## Known Issues
 
-* None at this time.
+* A comment line ending in `\` is incorrectly continued onto the next line.
 
