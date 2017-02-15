@@ -44,6 +44,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
 * The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.AetherRepository` repository plugin which is now deprecated. Please migrate to the `MavenBndRepository` repository plugin.
 * All artifacts now use Java 7 as the compile target. In the prior release, some artifacts had used Java 6 as the compile target.
+* Starting in 3.4, the `resolve` configuration property of `bnd-export-maven-plugin` and `bnd-testing-maven-plugin` will no longer mutate the `-runbundles` value of the bndrun files. This can be accomplished using the new `bnd-resolver-maven-plugin`.
 
 ## Known Issues
 
