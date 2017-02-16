@@ -4,13 +4,13 @@ However, what is not often not evident is the set of high level, OSGi related de
 
 |Feature            | Bnd gradle  | Bnd gradle (NW*) | Bnd maven | Bndtools | Apache Bundle Plugin(s) |
 | ---               | ---         | ---                | ---       | ---      | ---                     |
-| create bundle     | Yes         | Yes                | Yes       | Yes      | Yes                     |
-| baseline          | Yes         | Yes                | Yes       | Yes      | Yes                     |
-| integration test  | Yes         | No                 | Yes       | Yes      | No                      |
-| resolve           | Yes         | No                 | Yes       | Yes      | No                      |
-| run               | Yes         | No                 | No        | Yes      | No                      |
-| create index      | No          | No                 | Yes       | No       | No                      |
-| export executable | Yes         | No                 | Yes       | Yes      | No                      |
-| export runbundles | Yes         | No                 | No        | No       | No                      |
+| create bundle     | Y           | Y                  | Y         | Y        | Y                       |
+| baseline          | Y           | Y                  | Y         | Y        | Y                       |
+| integration test  | Y           | -                  | Y         | Y        | -                       |
+| resolve           | Y           | -                  | Y         | Y        | -                       |
+| run               | Y           | -                  | -         | Y        | -                       |
+| create index      | -           | -                  | Y         | -        | -                       |
+| export executable | Y           | -                  | Y         | Y        | -                       |
+| export runbundles | Y           | -                  | -         | -        | -                       |
 
 \* Non-workspace
