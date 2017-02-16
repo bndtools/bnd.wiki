@@ -9,7 +9,7 @@ However, what is not often not evident is the set of high level, OSGi related de
 | integration test  | Y           | -              | Y         | Y        | -                       |
 | resolve           | Y           | -              | Y         | Y        | -                       |
 | run               | Y           | -              | -         | Y        | -                       |
-| create index      | -           | -              | Y         | -        | -                       |
+| create index      | -           | -              | Y         | Y        | -                       |
 | export executable | Y           | -              | Y         | Y        | -                       |
 | export runbundles | Y           | -              | -         | -        | -                       |
 
