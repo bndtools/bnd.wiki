@@ -13,4 +13,4 @@ However, what is not often not evident is the set of high level, OSGi related de
 | export executable | Yes         | No                 | Yes       | Yes      | No                      |
 | export runbundles | Yes         | No                 | No        | No       | No                      |
 
-* Non-workspace
+\* Non-workspace
