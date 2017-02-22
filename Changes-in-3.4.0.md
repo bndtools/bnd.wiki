@@ -39,6 +39,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
  ```-dsannotations-options: version;minimum=1.0.0```
 
  to select a lower base DS version.
+* `Project.getBuildpath()` no longer returns a `Container` of `Project.getOutput()` as the first element of the collection. `Builder`s will need to explicitly add `Project.getOutput()` to their classpath rather than assuming it is part of `Project.getBuildpath()`. `ProjectBuilder` has been updated.
 * Bnd 4.0, planned for 2017, will move to Java 8 as the base runtime. 
 * The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
