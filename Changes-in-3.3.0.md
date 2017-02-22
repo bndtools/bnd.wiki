@@ -49,5 +49,13 @@ A new `bnd-export-maven-plugin` Maven plugin is added which can export `bndrun` 
 ## Known Issues
 
 * A comment line in a `bnd` file ending in `\` is incorrectly continued onto the next line.
-* In Gradle 3.4, Gradle will [remove source set output directories](https://docs.gradle.org/3.4/release-notes.html#gradle-removes-source-set-output-directories-on-upgrade) when up upgrade the version of Gradle used to build or if your `.gradle` folder is remove such as doing `git clean -dfx` to make a clean build. If you use the Workspace build and have a project with no java source code, then the `jar` task can fail because the source output folder created by Bnd during Gradle project evaluation has been deleted by Gradle before the `jar` task executes. The Bnd code called by the `jar` task assumes the source output folder created earlier still exists. This issue has been fixed for Bnd 3.4.
+* In Gradle 3.4, Gradle will [remove source set output directories](https://docs.gradle.org/3.4/release-notes.html#gradle-removes-source-set-output-directories-on-upgrade) when up upgrade the version of Gradle used to build or if your `.gradle` folder is remove such as doing `git clean -dfx` to make a clean build. If you use the Workspace build and have a project with no java source code, then the `jar` task can fail because the source output folder created by Bnd during Gradle project evaluation has been deleted by Gradle before the `jar` task executes. The Bnd code called by the `jar` task assumes the source output folder created earlier still exists. This issue has been fixed for Bnd 3.4. To workaround this issue, add the following to your `build.gradle` for the `jar` task:
+
+```groovy
+jar {
+  doFirst {
+    project.mkdir(compileJava.destinationDir)
+  }
+}
+```
 
