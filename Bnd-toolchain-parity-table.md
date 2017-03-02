@@ -11,6 +11,6 @@ However, what is not often not evident is the set of high level, OSGi related de
 | run               | Y           | -              | -         | Y        | -                       |
 | create index      | -           | -              | Y         | Y        | -                       |
 | export executable | Y           | -              | Y         | Y        | -                       |
-| export runbundles | Y           | -              | -         | -        | -                       |
+| export runbundles | Y           | -              | Y         | -        | -                       |
 
 \* Non-workspace
