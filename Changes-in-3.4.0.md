@@ -6,6 +6,14 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd Gradle Plugin Changes
 
+### New `bnd.aQute.bnd.workspace` Gradle Plugin for Workspace builds
+
+This new plugin can be applied in the `settings.gradle` file to replace the remainder of the `settings.gradle` file and `build.gradle` file in the root of the workspace.
+
+### Support for other JVM language Gradle plugins
+
+The `biz.aQute.bnd` Gradle Plugin will now look for source directory sets added to the `main` source set and configure them for the Bnd Workspace build to use the `src` and `testsrc` folders. It will also configure the compile task to depend upon the Bnd project dependencies.
+
 ### New tasks in the Bnd Gradle Plugin for Workspace builds
 
 * The `check` task used to hold the actions to run the OSGi JUnit tests. It was not a good idea to put those actions directly on the `check` task as other plugins also add tasks which `check` will depend upon. So a new `testOSGi` task is added which holds the actions to run OSGi JUnit tests and the `check` task depends on `testOSGi`. So executing the `check` task will still run OSGi JUnit test.
@@ -30,6 +38,8 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
  ```-dsannotations-options: version;minimum=1.0.0```
 
+* The output for baselining has been made more detailed and consistent across the Gradle and Maven plugins.
+
 ## Backwards compatibility
 
 * Starting in Bnd 3.1, a comment line ending in `\` was incorrectly continued onto the next line. This is incorrect and has been fixed.
@@ -42,6 +52,7 @@ For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * `Project.getBuildpath()` no longer returns a `Container` of `Project.getOutput()` as the first element of the collection. `Builder`s will need to explicitly add `Project.getOutput()` to their classpath rather than assuming it is part of `Project.getBuildpath()`. `ProjectBuilder`, Bndtools, and the Bnd Gradle plugin for Workspace builds have been updated to account for this.
 * Bnd 4.0, planned for 2017, will move to Java 8 as the base runtime. 
 * The Bnd DS, metatype and versioning annotations are deprecated and support for them will be removed in Bnd 4.0. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
+* The `JPMRepository` is deprecated and will place a warning on the workspace if used. Please make plans to move to another repository type. The `jpm4j.org` server has been decommissioned.
 * The `OSGiRepository` replaces the `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin which will be deprecated in the future. Please migrate to the `OSGiRepository` repository plugin.
 * The `MavenBndRepository` replaces the `aQute.bnd.deployer.repository.aether.AetherRepository` repository plugin which is now deprecated. Please migrate to the `MavenBndRepository` repository plugin.
 * All artifacts now use Java 7 as the compile target. In the prior release, some artifacts had used Java 6 as the compile target.
