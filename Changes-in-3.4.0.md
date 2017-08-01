@@ -2,8 +2,6 @@
 
 For Bndtools 3.4.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-3.4.0>.
 
-## TBD
-
 ## Bnd Gradle Plugin Changes
 
 ### New `bnd.aQute.bnd.workspace` Gradle Plugin for Workspace builds
