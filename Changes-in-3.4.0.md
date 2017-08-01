@@ -37,6 +37,7 @@ The `biz.aQute.bnd` Gradle Plugin will now look for source directory sets added 
  ```-dsannotations-options: version;minimum=1.0.0```
 
 * The output for baselining has been made more detailed and consistent across the Gradle and Maven plugins.
+* The `-runrequires` instruction for bndrun files now supports [requirement aliases](http://bnd.bndtools.org/instructions/runrequires.html). These make it the requirement list less verbose, and easier to write in plain editors.
 
 ## Backwards compatibility
 
