@@ -7,7 +7,7 @@ After this, you can run bnd from the command line
     $ bnd version
     3.4.0.201707252008
 
-Otherwise you then have to download bnd and start it with Java. You should download bnd from [Maven Central][1] (select the latest version) or from [Cloudbees][2]. 
+Otherwise you then have to download bnd and start it with Java. You should download bnd from [Maven Central][1] (select the jar artifact for the latest version) or from [Cloudbees][2]. 
 
 Once you've downloaded, you can run this file from the command line:
 
