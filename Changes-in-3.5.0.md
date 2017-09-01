@@ -2,7 +2,19 @@
 
 For Bndtools 3.5.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-3.5.0>.
 
-## 
+## Bnd
+
+* Make sure output folders exist even after Gradle deletes them when it detects a version change.
+* Fix thread safety issue where CharsetDecoders where used by multiple threads.
+* Ignore empty property values when merging properties.
+* Fix support for `-runstorage` instruction.
+* Remote agent was updated to work with older OSGi Core 4.2 based runtimes.
+* Support for `-runkeep` was improved to avoid reinstalling unchanged bundles.
+* Support for https proxies was added.
+
+## Bnd Maven Plugins
+
+* Ensure consistent ordering on traversal of repositories.
 
 ## Backwards compatibility
 
