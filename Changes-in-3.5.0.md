@@ -11,6 +11,8 @@ For Bndtools 3.5.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * Remote agent was updated to work with older OSGi Core 4.2 based runtimes.
 * Support for `-runkeep` was improved to avoid reinstalling unchanged bundles.
 * Support for https proxies was added.
+* Fix JavaSE 9 support to use the proper `JavaSE-9` execution environment name.
+* Handle HTTP/1.1 redirect codes 307 and 308.
 
 ## Bnd Maven Plugins
 
