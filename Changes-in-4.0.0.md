@@ -8,7 +8,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * The `org.osgi.impl.bundle.repoindex.*` jars have been removed. The indexing of repositories is now built-in to Bnd. From the command line, you can use the new `bnd index` command.
 * Bnd 4.0 includes initial support for OSGi R7 annotations. A lot of the support is in place, but there may still be some gaps and bugs. Please use it and report any issues. We plan to complete support for the OSGi R7 annotations in 4.1 in the coming months.
 * Some more file locking issues on Windows were fixed. At this point, we believe we have addressed all the file locking issues in Bnd.
-* Support for reproducible builds was added with the `-reproducible: true` instruction.
+* Support for [reproducible builds](https://reproducible-builds.org/docs/definition/) was added with the `-reproducible: true` instruction.
 * Java 10 class files are supported.
 * Add `CONDITIONAL` option to `${packages}` macro.
 * Add `INDIRECTLY_ANNOTATED` option to `${classes}` macro.
