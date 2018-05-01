@@ -36,7 +36,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * BndPlugin now supports dependencies and dependents. So the `buildDependents` task is now supported.
 * A Bnd Workspace can now be in a subproject of a Gradle build. This means the root project of a Gradle build does not have to the Bnd Workspace.
 * A new `Index` task type is added to index a set of bundles.
-* Added support for `--tests` command line option for `TestOSGi` task type. This allows the names of test classes to be specified and only those test classes will be executed.
+* Added support for `--tests=f.q.n.TestClass` command line option for `TestOSGi` task type. This allows the names of test classes to be specified and only those test classes will be executed.
 
 ## Backwards compatibility
 
