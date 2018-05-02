@@ -4,7 +4,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd
 
-* Bnd now requires Java 8.
+* Bnd now requires Java 8 or higher.
 * The `org.osgi.impl.bundle.repoindex.*` jars have been removed. The indexing of repositories is now built-in to Bnd. From the command line, you can use the new `bnd index` command.
 * Bnd 4.0 includes initial support for OSGi R7 annotations. A lot of the support is in place, but there may still be some gaps and bugs. Please use it and report any issues. We plan to complete support for the OSGi R7 annotations in 4.1 in the coming months.
 * Some more file locking issues on Windows were fixed. At this point, we believe we have addressed all the file locking issues in Bnd.
@@ -21,7 +21,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd Maven Plugins
 
-* Bnd Maven plugins now require Java 8.
+* Bnd Maven plugins now require Java 8 or higher.
 * Maven 3.1.1 is the minimum version of Maven supported.
 * bnd-maven-plugin configuration in `<pluginManagement>` is better supported.
 * Maven version ordering rules are now properly supported.
@@ -31,7 +31,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ##  Bnd Gradle Plugins
 
-* Bnd Gradle plugins now require Java 8.
+* Bnd Gradle plugins now require Java 8 or higher.
 * Gradle 4.0 is the minimum version of Gradle supported.
 * BndPlugin now supports dependencies and dependents. So the `buildDependents` task is now supported.
 * A Bnd Workspace can now be in a subproject of a Gradle build. This means the root project of a Gradle build does not have to the Bnd Workspace.
@@ -40,7 +40,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Backwards compatibility
 
-* Bnd 4.0 requires Java 8 as the base runtime. 
+* Bnd 4.0 requires Java 8 or higher as the base runtime. 
 * The Bnd DS, metatype and versioning annotations support is removed in Bnd 4.0.
 * The `org.osgi.impl.bundle.repoindex.*` jars have been removed. The indexing of repositories is now built-in to Bnd. From the command line, you can use the new `bnd index` command. Gradle users can use the `Index` task type.
 
