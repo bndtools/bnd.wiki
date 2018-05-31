@@ -16,7 +16,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
     request header to be sent to servers matching the glob `https://*.server.com`.
 
     See https://github.github.com/maven-plugins/site-plugin/authentication.html for an example of a `<server>` configuration for OAuth2.
-* Baselining will no longer report version mismatches when either side of the baseline has a major version of 0. See https://semver.org/#spec-item-4.
+* Baselining will no longer report version mismatches when either side of the baselining has a major version of 0. See https://semver.org/#spec-item-4.
 
 ## Bnd Maven Plugins
 
