@@ -29,7 +29,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 ##  Bnd Gradle Plugins
 
 * Tasks of type `TestOSGi` no longer add themselves as a dependency of the `check` task. This is to allow for multiple such tasks which should not be executed for the `check` task.
-* A new task type `Run` is added which can be used to run bndrun files.
+* A new task type `Bndrun` is added which can be used to run bndrun files.
 
 ## Backwards compatibility
 
