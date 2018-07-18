@@ -41,8 +41,12 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 ## Backwards compatibility
 
 * Bnd 4.0 requires Java 8 or higher as the base runtime. 
-* The Bnd DS, metatype and versioning annotations support is removed in Bnd 4.0.
-* The `org.osgi.impl.bundle.repoindex.*` jars have been removed. The indexing of repositories is now built-in to Bnd. From the command line, you can use the new `bnd index` command. Gradle users can use the `Index` task type.
+* The Bnd DS, metatype and versioning annotations support is removed in Bnd 4.0. They have been replaced by the OSGi DS, metatype and versioning annotations.
+* The `org.osgi.impl.bundle.repoindex.*` jars have been removed. The indexing of repositories is now built-in to Bnd. From the command line, you can use the new `bnd index` command. Gradle users can use the `Index` task type. Maven users can use the `bnd-indexer-maven-plugin` maven plugin.
+* The Bnd Gradle plugins require at least Gradle 4.0.
+* The `JPMRepository` repository plugin is removed. The `jpm4j.org` server has been decommissioned. There is no replacement.
+* The `aQute.bnd.deployer.repository.FixedIndexRepo` repository plugin is removed. It has been replaced  by the `aQute.bnd.repository.osgi.OSGiRepository` repository plugin.
+* The `aQute.bnd.deployer.repository.aether.AetherRepository` repository plugin is removed.  It has been replaced  by the `aQute.bnd.repository.maven.provider.MavenBndRepository` repository plugin.
 
 ## Known Issues
 
