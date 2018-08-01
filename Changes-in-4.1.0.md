@@ -21,7 +21,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Bnd Maven Plugins
 
-* The Bnd maven plugins now supports Maven property references using array subscripts such as
+* The Bnd maven plugins now support Maven property references using array subscripts such as
 
     `Bundle-License: ${project.licenses\\[0\\].name}`
 
