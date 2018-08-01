@@ -35,6 +35,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 ## Backwards compatibility
 
 * Tasks of type `TestOSGi` no longer add themselves as a dependency of the `check` task. This is to allow for multiple such tasks which should not be executed for the `check` task. So if you need your tasks of type `TestOSGi` to be dependencies of `check`, you must modify the `check` task to add them as dependencies.
+* The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages but some characters may now require escaping. For example `[` and `]` will need to be escaped as `\\[` and `\\]` since the `[` and `]` characters are now used for regular expression character classes.
 
 ## Known Issues
 
