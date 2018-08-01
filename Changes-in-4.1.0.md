@@ -17,12 +17,13 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
     See https://github.github.com/maven-plugins/site-plugin/authentication.html for an example of a `<server>` configuration for OAuth2.
 * Baselining will no longer report version mismatches when either side of the baselining has a major version of 0. See https://semver.org/#spec-item-4.
+* The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages.
 
 ## Bnd Maven Plugins
 
-* bnd-maven-plugin now supports Maven property references using array subscripts such as
+* The Bnd maven plugins now supports Maven property references using array subscripts such as
 
-    `Project-License: ${project.licenses[0].name}`
+    `Bundle-License: ${project.licenses\\[0]\\.name}`
 
 * bnd-baseline-maven-plugin now ignores projects with `pom` packaging type.
 
