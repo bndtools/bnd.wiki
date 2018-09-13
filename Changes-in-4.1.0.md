@@ -18,6 +18,8 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
     See https://github.github.com/maven-plugins/site-plugin/authentication.html for an example of a `<server>` configuration for OAuth2.
 * Baselining will no longer report version mismatches when either side of the baselining has a major version of 0. See https://semver.org/#spec-item-4.
 * The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages.
+* The new DS 1.4 annotations support is now implemented.
+* The type inferencing for DS annotations support has been completely rewritten using a new Java generic signature parsing API.
 
 ## Bnd Maven Plugins
 
@@ -36,6 +38,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 * Tasks of type `TestOSGi` no longer add themselves as a dependency of the `check` task. This is to allow for multiple such tasks which should not be executed for the `check` task. So if you need your tasks of type `TestOSGi` to be dependencies of `check`, you must modify the `check` task to add them as dependencies.
 * The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages but some characters may now require escaping. For example `[` and `]` will need to be escaped as `\\[` and `\\]` since the `[` and `]` characters are now used for regular expression character classes.
+* The type inferencing for DS annotations support has been completely rewritten using a new Java generic signature parsing API. So it is possible that some corner cases may no longer be supported.
 
 ## Known Issues
 
