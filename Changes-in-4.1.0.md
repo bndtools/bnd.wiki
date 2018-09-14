@@ -20,6 +20,40 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages.
 * The new DS 1.4 annotations support is now implemented.
 * The type inferencing for DS annotations support has been completely rewritten using a new Java generic signature parsing API.
+* Internal plugin class loader in bnd now closes any open files within 5-10 seconds on Windows.
+* On Windows, you can override the default Java home directory with the HOME env variable. This one is now * supposed to expand macros recursively
+* CDI R7 annotation support in bnd
+* `OSGiRepository` handles refreshing correctly now
+* Accept Groovy test case method names with spaces.
+* Contracts are now default on for all packages
+* Added server certificate verification to the built in Http Client. That is, you can now set `<verify>true</verify>` and `<trust>relative-path-to-cert</trust>`. 
+* Being able to set the `-compression` level to deflate or store, see https://bnd.bndtools.org/instructions/compression.html
+* Options for an `-executable` instructions that can remove resources from the dependency JARs that are packaged in the über JAR. It is also possible to change their compression level. See https://bnd.bndtools.org/instructions/executable.html
+* Support for Java 10 & 11
+* Maven Bnd Repository can now support resources that contain aggrgate artifacts like ZIP files that contain bundles. See https://bnd.bndtools.org/plugins/maven.html
+* Bnd plugins can now also access any package exported by the framework when bnd runs on an OSGi Framework.
+* Added an `-includepackage` instruction that includes a package from the `-buildpath` but does not generate any headers from it. Might be required when you need to override `@Export` annotations.
+* An OSGi sub system exporter
+* Returned Fixed Indexed Repository as a sub class of `OSGiRepository` to not break builds. In this light also a more relaxed interpretation of Service-Component header
+* Using Felix resolver 2.0
+* Support of Photon test folders
+* Launcher now uses reference: urls when possible, significantly minimizing memory consumption. 
+* Protection against [zip-slip](https://snyk.io/research/zip-slip-vulnerability) attack
+* `@ProviderType` can now be added to the package to apply to all classes
+* Added support for the PDE target platform in the `P2Repository`
+* Update of the Maven Bnd Repository that allows redeploy and more options on the put
+
+## Bnd Command Line
+
+* Additional possibilities for the bnd command line
+  * xref : provides cross reference information  over a very large set of bundles
+  * repo : copy, sync, index commands
+  * com  : see the communication settings and test them. Also see https://bnd.bndtools.org/instructions/connection-settings.html
+* bnd command line can now have a -d option to set default logging level to debug
+
+## Documentation
+
+* There is now finally, thanks to Jan Hendriks from Qivicon, some documentation for the oh so powerful -includeresource instruction. (And the accompanying -preprocessmatchers instruction.) See https://bnd.bndtools.org/instructions/includeresource.html
 
 ## Bnd Maven Plugins
 
@@ -34,7 +68,7 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * Tasks of type `TestOSGi` no longer add themselves as a dependency of the `check` task. This is to allow for multiple such tasks which should not be executed for the `check` task.
 * A new task type `Bndrun` is added which can be used to run bndrun files.
 
-## Backwards compatibility
+## Backward compatibility
 
 * Tasks of type `TestOSGi` no longer add themselves as a dependency of the `check` task. This is to allow for multiple such tasks which should not be executed for the `check` task. So if you need your tasks of type `TestOSGi` to be dependencies of `check`, you must modify the `check` task to add them as dependencies.
 * The pattern support for globbing things like package names has been updated to support some regular expression features. This should be backwards compatible for most normal usages but some characters may now require escaping. For example `[` and `]` will need to be escaped as `\\[` and `\\]` since the `[` and `]` characters are now used for regular expression character classes.
@@ -42,5 +76,5 @@ For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 
 ## Known Issues
 
-* None at this time.
+* The fix to verify the server certificate can generate an error if the trusted certificate is not found or invalid. This was not reported before. See the `bnd com` command how to diagnose communication issues.
 
