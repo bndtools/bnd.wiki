@@ -1,6 +1,6 @@
 # Bnd 4.1.0
 
-For Bndtools 4.0.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-4.1.0>.
+For Bndtools 4.1.0 changes, see <https://github.com/bndtools/bndtools/wiki/Changes-in-4.1.0>.
 
 ## Bnd
 
