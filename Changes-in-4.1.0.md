@@ -49,6 +49,8 @@ For Bndtools 4.1.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
   * xref : provides cross reference information  over a very large set of bundles
   * repo : copy, sync, index commands
   * com  : see the communication settings and test them. Also see https://bnd.bndtools.org/instructions/connection-settings.html
+  * shell: opens a shell against the current workspace (the default workspace if not inside an existing workspace)
+  * graph: roots command
 * bnd command line can now have a -d option to set default logging level to debug
 
 ## Documentation
@@ -62,6 +64,11 @@ For Bndtools 4.1.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
     `Bundle-License: ${project.licenses\\[0\\].name}`
 
 * bnd-baseline-maven-plugin now ignores projects with `pom` packaging type.
+* bnd-maven-plugin:
+  * seamlessly supports WARs (enabled with packaging type `war`)
+    * transparently handles `Bundle-ClassPath` following `maven-war-plugin` heuristics for included lib jars
+  * now explicitly supports only `jar` and `war` packaging
+  * optionally `includeClassesDir` (a.k.a. `${project.build.outputDirectory}`)
 
 ##  Bnd Gradle Plugins
 
