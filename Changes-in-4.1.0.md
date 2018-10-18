@@ -30,7 +30,7 @@ For Bndtools 4.1.0 changes, see <https://github.com/bndtools/bndtools/wiki/Chang
 * Being able to set the `-compression` level to deflate or store, see https://bnd.bndtools.org/instructions/compression.html
 * Options for an `-executable` instructions that can remove resources from the dependency JARs that are packaged in the über JAR. It is also possible to change their compression level. See https://bnd.bndtools.org/instructions/executable.html
 * Support for Java 10 & 11
-* Maven Bnd Repository can now support resources that contain aggrgate artifacts like ZIP files that contain bundles. See https://bnd.bndtools.org/plugins/maven.html
+* Maven Bnd Repository can now support resources that contain aggregate artifacts like ZIP files that contain bundles. See https://bnd.bndtools.org/plugins/maven.html
 * Bnd plugins can now also access any package exported by the framework when bnd runs on an OSGi Framework.
 * Added an `-includepackage` instruction that includes a package from the `-buildpath` but does not generate any headers from it. Might be required when you need to override `@Export` annotations.
 * An OSGi sub system exporter
