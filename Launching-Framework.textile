@@ -43,7 +43,7 @@ h3. @-runframework@
 
 Specifies if the framework instance should be found with the launching API using META-INF/services or if it should not start a framework. No framework means no BundleContext availability! The no framework mode is required for certain kinds of tests.
 
-h3. @-runpackages@
+h3. @-runsystempackages@
 
 Packages that will be added to the org.osgi.framework.system.packages.extra property. These packages will be exported by the framework and should be available by any of the system class loader or any of the included bundles in @-runpath@ or, if applicable, @-testpath@.
 
