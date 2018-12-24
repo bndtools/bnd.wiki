@@ -1,6 +1,6 @@
 If you have a high resolution display – such as a MacBook with Retina screen – you may see some ugly, scaled text in the Form controls used by Bndtools. For example:
 
-[[images/Screen Shot 2015-09-23 at 13.25.45.png]]
+![](https://raw.githubusercontent.com/wiki/bndtools/bndtools/images/Screen%20Shot%202015-09-23%20at%2013.25.45.png)
 
 This is a general Eclipse problem with scaling on high DPI displays, and is also visible in text editor line numbers, and help panels. There is nothing we can do about it in Bndtools, sorry.
 
