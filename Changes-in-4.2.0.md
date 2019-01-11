@@ -3,6 +3,8 @@
 ## Bndtools
 
 * Bndtools is now built to run on Eclipse Oxygen or later.
+* The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and single build which
+builds Bnd and Bndtools.
 
 ## Bnd
 
@@ -12,6 +14,8 @@ especially in macro processing.
 * A brand new [class file object model and parser](https://github.com/bndtools/bnd/tree/master/biz.aQute.bndlib/src/aQute/bnd/classfile) was added and class file processing was improved which should realize some performance improvements. A side effect of this is that Bnd is much more thorough at locating `Class.forName` references in processed byte code and can then generate `Import-Package` clauses for those referenced packages that Bnd 4.1 did not see. So you may see additional packages in the generated `Import-Package` manifest header.
 * The `-pom` instruction will now add `-buildpath` dependency information to the generated pom's `<dependencies>` section for each `-buildpath` entry that contains a pom.properties resource. You can use the `maven-scope` attribute on `-buildpath` entries to use a different scope than `compile`.
 * Built-in project path properties such as `project.buildpath` and `project.sourcepath` now use `File.pathSeparator` to separate entries in the path. Previously `:` was always used as the path separator.
+* Added macro support to reference environment variables by prefixing the environment variable name with `env.`. For example: `${env.HOME}`. This is consistent with Maven's support for accessing environment variables.
+* Connections settings file processing now supports using macro values to access system properties and environment variables.
 
 ## Bnd Command Line
 
