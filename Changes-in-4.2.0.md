@@ -33,7 +33,7 @@ especially in macro processing.
 
 * The `bnd-maven-plugin` will now generate more [bundle headers values](https://github.com/bndtools/bnd/blob/master/maven/bnd-maven-plugin/README.md#default-bundle-headers) from pom information.
 * The `bnd-export-maven-plugin`, `bnd-resolver-maven-plugin`, and `bnd-testing-maven-plugin` plugins have new `scopes` configuration properties to allows the resolver scope to be configured.
-* The `bnd-export-maven-plugin` and `bnd-resolver-maven-plugin` plugins have new `skip` configuration properties to allows the plugin to be skipped for the project.
+* The `bnd-export-maven-plugin` and `bnd-resolver-maven-plugin` plugins have new `skip` configuration properties to allow the plugin to be skipped for the project.
 
 ##  Bnd Gradle Plugins
 
