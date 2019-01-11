@@ -23,7 +23,7 @@ especially in macro processing.
 
 ## Bnd Command Line
 
-* A new `exportreport` command is added to the command line. See <https://bnd.bndtools.org/commands/exportreport.html>.
+* A [new `exportreport` command](https://bnd.bndtools.org/commands/exportreport.html) is added.
 
 ## Documentation
 
@@ -31,7 +31,7 @@ especially in macro processing.
 
 ## Bnd Maven Plugins
 
-* The `bnd-maven-plugin` will now generate more bundle headers values from pom information. See <https://github.com/bndtools/bnd/blob/master/maven/bnd-maven-plugin/README.md#default-bundle-headers>.
+* The `bnd-maven-plugin` will now generate more [bundle headers values](https://github.com/bndtools/bnd/blob/master/maven/bnd-maven-plugin/README.md#default-bundle-headers) from pom information.
 * The `bnd-export-maven-plugin`, `bnd-resolver-maven-plugin`, and `bnd-testing-maven-plugin` plugins have new `scopes` configuration properties to allows the resolver scope to be configured.
 * The `bnd-export-maven-plugin` and `bnd-resolver-maven-plugin` plugins have new `skip` configuration properties to allows the plugin to be skipped for the project.
 
