@@ -16,7 +16,7 @@ especially in macro processing.
 * Built-in project path properties such as `project.buildpath` and `project.sourcepath` now use `File.pathSeparator` to separate entries in the path. Previously `:` was always used as the path separator.
 * Added macro support to reference environment variables by prefixing the environment variable name with `env.`. For example: `${env.HOME}`. This is consistent with Maven's support for accessing environment variables.
 * Connections settings file processing now supports using macro values to access system properties and environment variables.
-* The `OSGiRepository` repository type can now use an index.xml or index.gz.xml file inside a jar or zip file. This allows one to package an index in a jar file which can then be placed in a remote repository such as Maven Central. When the `locations` property refers to a jar or zip file, the index will be looked for in the root of the jar or zip file.
+* The `OSGiRepository` repository type can now use an index.xml or index.xml.gz file inside a jar or zip file. This allows one to package an index in a jar file which can then be placed in a remote repository such as Maven Central. When the `locations` property refers to a jar or zip file, the index will be looked for in the root of the jar or zip file.
 * Bnd now supports use of bundle annotations which meta annotated repeated annotations.
 * DS annotation processing will now better handle when the type of a field annotated with `@Reference` cannot be located during processing.
 * Added support for a `bnd.home.dir` system property which can be used to override the default Bnd home directory of `~/.bnd`.
