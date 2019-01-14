@@ -20,6 +20,7 @@ especially in macro processing.
 * Bnd now supports use of bundle annotations which meta annotated repeated annotations.
 * DS annotation processing will now better handle when the type of a field annotated with `@Reference` cannot be located during processing.
 * Added support for a `bnd.home.dir` system property which can be used to override the default Bnd home directory of `~/.bnd`.
+* Enhanced error checking when using the DS Reference annotation on fields.
 
 ## Bnd Command Line
 
