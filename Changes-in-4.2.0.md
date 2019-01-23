@@ -22,7 +22,7 @@ especially in macro processing.
 * Added support for a `bnd.home.dir` system property which can be used to override the default Bnd home directory of `~/.bnd`.
 * Enhanced error checking when using the DS Reference annotation on fields.
 * Added special `@bundlesymbolicname` and `@bundleversion` properties which are usable in the [Import-Package](https://bnd.bndtools.org/heads/import_package.html) header. You can reference the Bundle-SymbolicName and Bundle-Version of the exporter on the classpath by using the `${@bundlesymbolicname}` and `${@bundleversion}` values.
-* Added `${list}` macro which can be use to escape semicolons in a property value so it can be used as a list in another macro.
+* Added `${list}` macro which can be used to escape semicolons in a property value so it can be used as a list in another macro.
 * Updated macro list parsing to better handle quoted strings such that commas in a quoted string portion of a property value will not be used as a list item separator.
 
 ## Bnd Command Line
