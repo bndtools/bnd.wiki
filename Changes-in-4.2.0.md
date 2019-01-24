@@ -6,6 +6,11 @@
 * The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and single build which
 builds Bnd and Bndtools.
 
+## Bndtools M2e
+
+* Settings defined in a `bnd-resolver-maven-plugin` execution are reflected in the editor, such as `<bundles>`, `<scopes>` and `<includeDependencyManagement>` (the link is defined by the first execution found listing the `bndrun` file in the `<bndruns>` configuration element. *Note* that any bndrun file should only be listed in one `bnd-resolver-maven-plugin` execution.)
+* Multiple `maven-jar-plugin` executions per project are supported and result in built jars from Eclipse.
+
 ## Bnd
 
 * Changed use of reflection in many places to use MethodHandles. This should provide some performance improvements
