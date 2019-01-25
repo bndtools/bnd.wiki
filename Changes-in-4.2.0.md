@@ -5,6 +5,7 @@
 * Bndtools is now built to run on Eclipse Oxygen or later.
 * The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and single build which
 builds Bnd and Bndtools.
+* New project wizard follows any workspace settings like src folder path, etc. 
 
 ## Bndtools M2e
 
@@ -33,6 +34,18 @@ especially in macro processing.
 * The new `-diffpackages` instruction names of exported packages to baseline. (*Bnd workspace only.*)
 * Documented the `-diffignore` instruction which specifies manifest header names and resource paths to ignore during baseline comparison. (*Bnd workspace only.*)
 * Documented the `-dependson` instruction which adds dependencies from the current project to other projects, before this project is built, any project this project depends on will be built first. (*Bnd workspace only.*)
+* New framework to test OSGi bundles against an actual OSGi framework in standard off the shelf JUnit tests that run in any build tool. This tool is highly integrated with the workspace model of bnd. It provides a builder API to setup the framework from bndrun files or bnd bundle specs which have full access to the Workspace. The JUnit Framework is highly optimized for JUnit testing. The framework adds minimal classes to the testpath of the JUnit test.
+* Snapshot bundle that captures the state of the framework when the framework is stopped. Also provides a gogo command.
+* A bnd gogo command that updates the very old command bundle from Apache Felix. Adds a lot of information and a generic output format that is easy to combine with SQL like joins and filters.
+* Added an RPC interface to the Workspace, activated when -remote-workspace=true. This is used in the JUnit Framework.
+
+## aQute.libg
+
+* A class for injection objects from some domain source via a customisable annotation: Injector
+* Updates to Converter: better null handling for primitives, support Optional
+* A simple Aspects class that is very useful if you need to do something before, around, or after a method call.
+* Added many functional interfaces that throw exceptions in aQute.lib.exceptions
+
 
 ## Bnd Command Line
 
