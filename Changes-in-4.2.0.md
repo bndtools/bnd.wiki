@@ -29,7 +29,9 @@ especially in macro processing.
 * Enhanced error checking when using the DS Reference annotation on fields.
 * Added special `@bundlesymbolicname` and `@bundleversion` properties which are usable in the [Import-Package](https://bnd.bndtools.org/heads/import_package.html) header. You can reference the Bundle-SymbolicName and Bundle-Version of the exporter on the classpath by using the `${@bundlesymbolicname}` and `${@bundleversion}` values.
 * Added `${list}` macro which can be used to escape semicolons in a property value so it can be used as a list in another macro.
-* Updated macro list parsing to better handle quoted strings such that commas in a quoted string portion of a property value will not be used as a list item separator.
+* Added `${replacelist}` macro to better handle parsing a list containing quoted strings such that commas in a quoted string portion of a property value will not be used as a list item separator.
+* Added `${replacestring}` macro which treats the argument as a string rather than a comma separated list of items.
+* Most macro implementations in `Macro` class were updated to share common code.
 * The new `-bundleannotations` instruction tells **bnd** which bundle classes, if any, to search for [OSGi Bundle annotations](https://osgi.org/specification/osgi.core/7.0.0/framework.api.html#org.osgi.annotation.bundle). **bnd** will then process those annotations into manifest headers. Defaults to all (`*`).
 * The new `-diffpackages` instruction names of exported packages to baseline. (*Bnd workspace only.*)
 * Documented the `-diffignore` instruction which specifies manifest header names and resource paths to ignore during baseline comparison. (*Bnd workspace only.*)
