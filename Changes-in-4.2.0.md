@@ -11,6 +11,9 @@ builds Bnd and Bndtools.
 
 * Settings defined in a `bnd-resolver-maven-plugin` execution are reflected in the editor, such as `<bundles>`, `<scopes>` and `<includeDependencyManagement>` (the link is defined by the first execution found listing the `bndrun` file in the `<bndruns>` configuration element. *Note* that any bndrun file should only be listed in one `bnd-resolver-maven-plugin` execution.)
 * Multiple `maven-jar-plugin` executions per project are supported and result in built jars from Eclipse.
+* Integrate `bnd-resolver-maven-plugin` configuration into `Bnd OSGi Run Launch` launcher so that maven projects can be launched with ease.
+* Integrate `bnd-testing-maven-plugin` executions into `Bnd OSGi Test Launch (JUnit)` launcher such that tests can be executed at the project, package, class or method level from the Eclipse workspace.
+
 
 ## Bnd
 
