@@ -5,7 +5,8 @@
 * Bndtools is now built to run on Eclipse Oxygen or later.
 * The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and single build which
 builds Bnd and Bndtools.
-* New project wizard follows any workspace settings like src folder path, etc. 
+* New project wizard follows any workspace settings like src folder path, etc.
+* Bndtools builder now understands the new [-builderignore](https://bnd.bndtools.org/instructions/builderignore.html) instruction.
 
 ## Bndtools M2e
 
@@ -73,6 +74,8 @@ especially in macro processing.
 * The Bnd Gradle Plugins have been updated to support [Task Configuration Avoidance](https://docs.gradle.org/current/userguide/task_configuration_avoidance.html) when using Gradle 5.0 or later. This should provide a reduction in build time for large builds especially when only building a subset of the complete build. To take complete advantage of this, you will likely need to make modifications to your build scripts to also avoid task configuration. See how Bnd's own build scripts were [updated](https://github.com/bndtools/bnd/pull/2846/commits/1a1a9108b880290801fa2d348fde733e0c6a2af5) for this.
 * A `base` property has been added to the `Index` task type. This can be used to specify a different URI base for the generated index.
 * Properties `diffpackages` and `diffignore` have been added to the `Baseline` task type.
+* The `jar` task for workspace model builds now understands the new [-builderignore](https://bnd.bndtools.org/instructions/builderignore.html) instruction.
+
 
 ## Backward compatibility
 
