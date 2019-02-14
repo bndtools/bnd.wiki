@@ -7,7 +7,7 @@
 builds Bnd and Bndtools.
 * New project wizard follows any workspace settings like src folder path, etc.
 * Bndtools builder now understands the new [-builderignore](https://bnd.bndtools.org/instructions/builderignore.html) instruction.
-* Added `BndContainerRuntimeClasspathEntryResolver` to provider better runtime classpath fidelity in Eclipse with Gradle builds for Bnd Workspsace model builds. This change removes undesired transitive project dependencies which can cause improper shadowing during runtime (such as JUnit test execution). 
+* Added `BndContainerRuntimeClasspathEntryResolver` to provider better runtime classpath fidelity in Eclipse with Gradle builds for Bnd Workspace model builds. This change removes undesired transitive project dependencies which can cause improper shadowing during runtime (such as JUnit test execution). 
 
 ## Bndtools M2e
 
