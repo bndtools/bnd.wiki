@@ -3,11 +3,11 @@
 ## Bndtools
 
 * Bndtools is now built to run on Eclipse Oxygen or later.
-* The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and single build which
+* The Bndtools repo has been merged into the Bnd repo. So there is now a single repo and a single build which
 builds Bnd and Bndtools.
 * New project wizard follows any workspace settings like src folder path, etc.
 * Bndtools builder now understands the new [-builderignore](https://bnd.bndtools.org/instructions/builderignore.html) instruction.
-* Added `BndContainerRuntimeClasspathEntryResolver` to provider better runtime classpath fidelity in Eclipse with Gradle builds for Bnd Workspace model builds. This change removes undesired transitive project dependencies which can cause improper shadowing during runtime (such as JUnit test execution). 
+* Added `BndContainerRuntimeClasspathEntryResolver` to provide better runtime class path fidelity in Eclipse with Gradle builds for Bnd Workspace model builds. This change removes undesired transitive project dependencies which can cause improper shadowing during runtime (such as JUnit test execution). 
 
 ## Bndtools M2e
 
@@ -23,7 +23,7 @@ builds Bnd and Bndtools.
 especially in macro processing.
 * Bnd CI builds now also build and test on Java 11.
 * A brand new [class file object model and parser](https://github.com/bndtools/bnd/tree/master/biz.aQute.bndlib/src/aQute/bnd/classfile) was added and class file processing was improved which should realize some performance improvements. A side effect of this is that Bnd is much more thorough at locating `Class.forName` references in processed byte code and can then generate `Import-Package` clauses for those referenced packages that Bnd 4.1 did not see. So you may see additional packages in the generated `Import-Package` manifest header.
-* The `-pom` instruction will now add `-buildpath` dependency information to the generated pom's `<dependencies>` section for each `-buildpath` entry that contains a pom.properties resource. You can use the `maven-scope` attribute on `-buildpath` entries to use a different scope than `compile`.
+* The `-pom` instruction will now add `-buildpath` dependency information to the generated pom's `<dependencies>` section for each `-buildpath` entry that contains a `pom.properties` resource. You can use the `maven-scope` attribute on a `-buildpath` entry to use a different scope than `compile` for the generated `<dependency>`.
 * Built-in project path properties such as `project.buildpath` and `project.sourcepath` now use `File.pathSeparator` to separate entries in the path. Previously `:` was always used as the path separator.
 * Added macro support to reference environment variables by prefixing the environment variable name with `env.`. For example: `${env.HOME}`. This is consistent with Maven's support for accessing environment variables.
 * Connections settings file processing now supports using macro values to access system properties and environment variables.
@@ -32,7 +32,7 @@ especially in macro processing.
 * DS annotation processing will now better handle when the type of a field annotated with `@Reference` cannot be located during processing.
 * Added support for a `bnd.home.dir` system property which can be used to override the default Bnd home directory of `~/.bnd`.
 * Enhanced error checking when using the DS Reference annotation on fields.
-* Added special `@bundlesymbolicname` and `@bundleversion` properties which are usable in the [Import-Package](https://bnd.bndtools.org/heads/import_package.html) header. You can reference the Bundle-SymbolicName and Bundle-Version of the exporter on the classpath by using the `${@bundlesymbolicname}` and `${@bundleversion}` values.
+* Added special `@bundlesymbolicname` and `@bundleversion` properties which are usable in the [Import-Package](https://bnd.bndtools.org/heads/import_package.html) header. You can reference the Bundle-SymbolicName and Bundle-Version of the exporter on the class path by using the `${@bundlesymbolicname}` and `${@bundleversion}` values.
 * Added `${list}` macro which can be used to escape semicolons in a property value so it can be used as a list in another macro.
 * Added `${replacelist}` macro to better handle parsing a list containing quoted strings such that commas in a quoted string portion of a property value will not be used as a list item separator.
 * Added `${replacestring}` macro which treats the argument as a string rather than a comma separated list of items.
@@ -41,17 +41,17 @@ especially in macro processing.
 * The new `-diffpackages` instruction names of exported packages to baseline. (*Bnd workspace only.*)
 * Documented the `-diffignore` instruction which specifies manifest header names and resource paths to ignore during baseline comparison. (*Bnd workspace only.*)
 * Documented the `-dependson` instruction which adds dependencies from the current project to other projects, before this project is built, any project this project depends on will be built first. (*Bnd workspace only.*)
-* New framework to test OSGi bundles against an actual OSGi framework in standard off the shelf JUnit tests that run in any build tool. This tool is highly integrated with the workspace model of bnd. It provides a builder API to setup the framework from bndrun files or bnd bundle specs which have full access to the Workspace. The JUnit Framework is highly optimized for JUnit testing. The framework adds minimal classes to the testpath of the JUnit test.
+* New framework to test OSGi bundles against an actual OSGi framework in standard off the shelf JUnit tests that run in any build tool. This tool, Launchpad, is highly integrated with the Bnd Workspace model. It provides a builder API to setup the framework from bndrun files or bnd bundle specs which have full access to the Workspace. Launchpad is highly optimized for JUnit testing. Launchpad adds minimal classes to the testpath of the JUnit test.
 * Snapshot bundle that captures the state of the framework when the framework is stopped. Also provides a gogo command.
 * A bnd gogo command that updates the very old command bundle from Apache Felix. Adds a lot of information and a generic output format that is easy to combine with SQL like joins and filters.
-* Added an RPC interface to the Workspace, activated when -remote-workspace=true. This is used in the JUnit Framework.
+* Added an RPC interface to the Workspace, activated when `-remote-workspace=true`. This is used in Launchpad.
 
 ## aQute.libg
 
-* A class for injection objects from some domain source via a customisable annotation: Injector
-* Updates to Converter: better null handling for primitives, support Optional
+* A class for injection objects from some domain source via a customizable annotation: Injector.
+* Updates to Converter: better null handling for primitives, support Optional.
 * A simple Aspects class that is very useful if you need to do something before, around, or after a method call.
-* Added many functional interfaces that throw exceptions in aQute.lib.exceptions
+* Added many functional interfaces that throw exceptions in the `aQute.lib.exceptions` package.
 
 
 ## Bnd Command Line
