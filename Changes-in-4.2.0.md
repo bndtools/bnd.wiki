@@ -68,7 +68,7 @@ especially in macro processing.
 * The `bnd-export-maven-plugin`, `bnd-resolver-maven-plugin`, and `bnd-testing-maven-plugin` plugins have new `scopes` configuration properties to allow the resolver scope to be configured.
 * The `bnd-export-maven-plugin` and `bnd-resolver-maven-plugin` plugins have new `skip` configuration properties to allow the plugin to be skipped for the project.
 * The `bnd-export-maven-plugin`, `bnd-resolver-maven-plugin`, and `bnd-testing-maven-plugin` plugins have new `includeDependencyManagement` configuration properties to allow the resolver to search the `<dependencyManagement>` for bundles (honoring the `scope` configuration).
-* The `bnd-indexer-maven-plugin` plugins have new `absolute` configuration property to allow the generated index to use absolute paths for local files.
+* The `bnd-indexer-maven-plugin` plugin has a new `absolute` configuration property to allow the generated index to use absolute paths for local files.
 * **New** `bnd-run-maven-plugin` for running a `bndrun` file from the command line.
 
 
