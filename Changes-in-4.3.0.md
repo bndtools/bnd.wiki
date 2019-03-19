@@ -10,7 +10,7 @@
 
 ## Bnd
 
-* HttpClient has been updated to support retry for connection timeouts and 5xx response codes. The default retry count is 3. HttpClient will delay between retry attempts. The default delay for the first retry is 1 second with the delay doubling for each subsequent retry.
+* HttpClient has been significantly updated to support retrying failed connections including connection timeouts, read timeouts, hung connections, 5xx response codes, read-into-cache failures, and other exceptions in establishing the connection. The default retry count is 3; the retry count can be set via the `retries` method on `HttpRequest`. HttpClient will delay between retry attempts. The default delay for the first retry is 1 second with the delay doubling for each subsequent retry up to a maximum of 10 minutes; the retry delay, in seconds, can be set via the `retryDelay` method on `HttpRequest`.
 * The MavenBndRepository got a bit of an overhaul:
   * The index file can now use Workspace macros and properties. This allows values set in the workspace to be used 
     in the index files and evaluated before processing by MavenBndRepository. Macros are applied per line so
@@ -24,6 +24,7 @@
   The features have been [documented](https://bnd.bndtools.org/plugins/maven.html).
 * Launchpad is a new comprehensive testing framework integrated with the Workspace model of Bndtools. It
   has been [documented](https://bnd.bndtools.org/chapters/315-launchpad-testing.html).
+* P2Repository has been updated to support checking MD5 checksum on downloads and retrying if the MD5 does not match. Two retries will be made for failed MD5 checksums. 
 
 
 ## Bnd Command Line
