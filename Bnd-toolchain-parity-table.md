@@ -8,7 +8,7 @@ However, what is not often not evident is the set of high level, OSGi related de
 | baseline          | Y           | Y              | Y         | Y        | Y       | Y                       |
 | integration test  | Y           | Y              | Y         | Y        | Y       | -                       |
 | resolve           | Y           | Y              | Y         | Y        | Y       | -                       |
-| run               | Y           | -              | -         | Y        | Y       | -                       |
+| run               | Y           | -              | Y         | Y        | Y       | -                       |
 | create index      | -           | -              | Y         | Y        | Y       | -                       |
 | export executable | Y           | Y              | Y         | Y        | Y       | -                       |
 | export runbundles | Y           | Y              | Y         | Y        | Y       | -                       |
