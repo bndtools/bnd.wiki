@@ -24,7 +24,8 @@
   The features have been [documented](https://bnd.bndtools.org/plugins/maven.html).
 * Launchpad is a new comprehensive testing framework integrated with the Workspace model of Bndtools. It
   has been [documented](https://bnd.bndtools.org/chapters/315-launchpad-testing.html).
-* P2Repository has been updated to support checking MD5 checksum on downloads and retrying if the MD5 does not match. Two retries will be made for failed MD5 checksums. 
+* P2Repository has been updated to support checking MD5 checksum on downloads and retrying if the MD5 does not match. Two retries will be made for failed MD5 checksums.
+* OSGiRepository has been updated to support checking SHA256 checksum on downloads and retrying if the SHA256 does not match. Two retries will be made for failed SHA256 checksums.
 
 
 ## Bnd Command Line
