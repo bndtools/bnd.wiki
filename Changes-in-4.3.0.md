@@ -26,7 +26,9 @@
   has been [documented](https://bnd.bndtools.org/chapters/315-launchpad-testing.html).
 * P2Repository has been updated to support checking MD5 checksum on downloads and retrying if the MD5 does not match. Two retries will be made for failed MD5 checksums.
 * OSGiRepository has been updated to support checking SHA256 checksum on downloads and retrying if the SHA256 does not match. Two retries will be made for failed SHA256 checksums.
-
+* CDI Annotation processing can detect the appropriate discovery mode from a `beans.xml` file in the bundle when the discovery mode is not already selected in the `-cdiannotations` instruction. This helps existing projects  having a `beans.xml` from having to duplicate the mode of choice.
+* *NEW* Java SPI Annotations `@ServiceProvider` and `@ServiceConsumer` to help developers to generate requirements and capabilities for the [Service Loader Mediator Specification](https://osgi.org/specification/osgi.cmpn/7.0.0/service.loader.html).
+  * The `@ServiceProvider` annotation also results in generation of service descriptor files (a.k.a. `META-INF/services`).
 
 ## Bnd Command Line
 
