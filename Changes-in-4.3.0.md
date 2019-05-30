@@ -29,6 +29,7 @@
 * CDI Annotation processing can detect the appropriate discovery mode from a `beans.xml` file in the bundle when the discovery mode is not already selected in the `-cdiannotations` instruction. This helps existing projects  having a `beans.xml` from having to duplicate the mode of choice.
 * *NEW* Java SPI Annotations `@ServiceProvider` and `@ServiceConsumer` to help developers to generate requirements and capabilities for the [Service Loader Mediator Specification](https://osgi.org/specification/osgi.cmpn/7.0.0/service.loader.html).
   * The `@ServiceProvider` annotation also results in generation of service descriptor files (a.k.a. `META-INF/services`).
+* Maven Version support has been improved to offer better fidelity to the latest maven version "rules". Any code using Bnd's `MavenVersion.parseString(String)` method should change to use the `MavenVersion.parseMavenString(String)` method or `new MavenVersion(String)` instead. The `parseString` method is probably not what you want since it parses OSGi version strings into a `MavenVersion` object. The Bnd code base has been corrected to avoid the `parseString` method.
 
 ## Bnd Command Line
 
