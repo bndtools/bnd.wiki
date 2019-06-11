@@ -43,6 +43,9 @@
 ## Bnd Maven Plugins
 
 * `bnd-run-maven-plugin` will now actively react to changes on the bndrun file as well as runbundles and update the running instance. This enables the live coding model.
+* **NEW** Bnd maven plugins operating with `bndrun` files can infer `-runee` and `-runrequires` from the maven project.
+  * `-runee`, if omitted, will be inferred from the `target` configuration of `maven-compiler-plugin`
+  * `-runrequires`, if omitted, will be inferred from the project's `artifactId` (as `osgi.identity;filter:='(osgi.identity=<artifactId>)'` if a) the project packaging is `jar` or `war` and b) the project has the `bnd-maven-plugin`
 
 ##  Bnd Gradle Plugins
 
