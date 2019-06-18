@@ -2,7 +2,7 @@
 
 ## Bndtools
 
-* TDB
+* Updated support for ordering the runbundles, see [startlevels](https://bnd.bndtools.org/chapters/305-startlevels.html)
 
 ## Bndtools M2e
 
@@ -33,15 +33,14 @@
 * **NEW** Bnd can produce [JPMS libraries](https://bnd.bndtools.org/chapters/330-jpms.html) driven by Bundle Annotations using the `-jpms-module-info` instruction.
 * OSGiRepository no longer deletes the cache at start up
 * Launcher is moved to OSGi R6
-* Launchpad got a JUnit Runner mode
-* Start levels added to -runbundles
-* Resolver can calculate startlevels based on dependencies
+* [Launchpad got a JUnit Runner mode](https://bnd.bndtools.org/chapters/315-launchpad-testing.html)
+* [Start levels added to -runbundles](https://bnd.bndtools.org/instructions/runbundles.html)
+* [Resolver can calculate startlevels based on dependencies](https://bnd.bndtools.org/chapters/305-startlevels.html)
 * Decoration facility to add attributes to path instructions: -runpath, -runbundles, etc. Create a header that ends with + and the same name. This is interpreted as a selector, any matching keys will get any of the attributes on the selector. Using the ! will remove the entry.
-
 
 ## Bnd Command Line
 
-* Updated resolve command
+* Updated resolve command to have a few more options
 * Added a bnd resolve dot command to output a graphviz dot file.
 
 ## Documentation
