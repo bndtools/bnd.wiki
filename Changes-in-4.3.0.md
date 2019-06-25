@@ -58,7 +58,7 @@
 
 ##  Bnd Gradle Plugins
 
-* TBD
+* The Bnd Gradle plugins now sets the time of the bundle jars to the current time when the jars are written out. See https://github.com/bndtools/bnd/issues/3118.
 
 ## Backward compatibility
 
