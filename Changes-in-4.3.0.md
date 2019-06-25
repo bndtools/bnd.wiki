@@ -31,12 +31,13 @@
   * The `@ServiceProvider` annotation also results in generation of service descriptor files (a.k.a. `META-INF/services`).
 * Maven Version support has been improved to offer better fidelity to the latest maven version "rules". Any code using Bnd's `MavenVersion.parseString(String)` method should change to use the `MavenVersion.parseMavenString(String)` method or `new MavenVersion(String)` instead. The `parseString` method is probably not what you want since it parses OSGi version strings into a `MavenVersion` object. The Bnd code base has been corrected to avoid the `parseString` method.
 * **NEW** Bnd can produce [JPMS libraries](https://bnd.bndtools.org/chapters/330-jpms.html) driven by Bundle Annotations using the `-jpms-module-info` instruction.
-* OSGiRepository no longer deletes the cache at start up
-* Launcher is moved to OSGi R6
-* [Launchpad got a JUnit Runner mode](https://bnd.bndtools.org/chapters/315-launchpad-testing.html)
-* [Start levels added to -runbundles](https://bnd.bndtools.org/instructions/runbundles.html)
-* [Resolver can calculate startlevels based on dependencies](https://bnd.bndtools.org/chapters/305-startlevels.html)
-* Decoration facility to add attributes to path instructions: -runpath, -runbundles, etc. Create a header that ends with + and the same name. This is interpreted as a selector, any matching keys will get any of the attributes on the selector. Using the ! will remove the entry.
+* OSGiRepository no longer deletes the cache at start up.
+* Launcher is moved to require OSGi Release 6.
+* [Launchpad got a JUnit Runner mode](https://bnd.bndtools.org/chapters/315-launchpad-testing.html).
+* [Start levels added to -runbundles](https://bnd.bndtools.org/instructions/runbundles.html).
+* [Resolver can calculate startlevels based on dependencies](https://bnd.bndtools.org/chapters/305-startlevels.html).
+* Decoration facility to add attributes to path instructions: `-runpath`, `-runbundles`, etc. Create a header that ends with + and the same name. This is interpreted as a selector, any matching keys will get any of the attributes on the selector. Using the ! will remove the entry.
+* Baselining has been updated to support the `BaselineIgnore` annotation. When an element (type or member) is annotated with the `BaselineIgnore` annotation and is baselined against a package whose version is less then the version specified in the `BaselineIgnore` annotation, the element is ignored for baselining mismatch purposes and will not result in a baselining failure.
 
 ## Bnd Command Line
 
