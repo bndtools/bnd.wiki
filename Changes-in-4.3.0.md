@@ -38,6 +38,9 @@
 * [Resolver can calculate startlevels based on dependencies](https://bnd.bndtools.org/chapters/305-startlevels.html).
 * Decoration facility to add attributes to path instructions: `-runpath`, `-runbundles`, etc. Create a header that ends with + and the same name. This is interpreted as a selector, any matching keys will get any of the attributes on the selector. Using the ! will remove the entry.
 * Baselining has been updated to support the `BaselineIgnore` annotation. When an element (type or member) is annotated with the `BaselineIgnore` annotation and is baselined against a package whose version is less then the version specified in the `BaselineIgnore` annotation, the element is ignored for baselining mismatch purposes and will not result in a baselining failure.
+* A number of performance enhancements were added which enables Bnd to parse manifest and bnd file information much more quickly. This is especially noticeable on large items such as distros with many bundles.
+* Bnd now tries to execute java commands from the `JAVA_HOME` environment variable or `java.home` system property rather than the path of the shell. This means Bnd will generally use the same java installation used to run Bnd to locate and execute java commands.
+* Bnd will generate `uses:` directives on any `osgi.service` capabilities for DS components.
 
 ## Bnd Command Line
 
@@ -55,10 +58,12 @@
 * **NEW** Bnd maven plugins operating with `bndrun` files can infer `-runee` and `-runrequires` from the maven project.
   * `-runee`, if omitted, will be inferred from the `target` configuration of `maven-compiler-plugin`
   * `-runrequires`, if omitted, will be inferred from the project's `artifactId` (as `osgi.identity;filter:='(osgi.identity=<artifactId>)'` if a) the project packaging is `jar` or `war` and b) the project has the `bnd-maven-plugin`
+* The Bnd Maven plugins are now marked thread safe and can be used with `-T`.
 
 ##  Bnd Gradle Plugins
 
 * The Bnd Gradle plugins now sets the time of the bundle jars to the current time when the jars are written out. See https://github.com/bndtools/bnd/issues/3118.
+* The Bnd Gradle plugins now support `--parallel` operation in Gradle. This is being used in the Bnd build itself.
 
 ## Backward compatibility
 
