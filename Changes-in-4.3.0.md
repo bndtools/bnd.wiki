@@ -40,7 +40,7 @@
 * Baselining has been updated to support the `BaselineIgnore` annotation. When an element (type or member) is annotated with the `BaselineIgnore` annotation and is baselined against a package whose version is less then the version specified in the `BaselineIgnore` annotation, the element is ignored for baselining mismatch purposes and will not result in a baselining failure.
 * A number of performance enhancements were added which enables Bnd to parse manifest and bnd file information much more quickly. This is especially noticeable on large items such as distros with many bundles.
 * Bnd now tries to execute java commands from the `JAVA_HOME` environment variable or `java.home` system property rather than the path of the shell. This means Bnd will generally use the same java installation used to run Bnd to locate and execute java commands.
-* Bnd will generate `uses` directives on any `osgi.service` capabilities for DS components.
+* Bnd will generate `uses` directives on `osgi.service` capabilities generated for DS components.
 
 ## Bnd Command Line
 
