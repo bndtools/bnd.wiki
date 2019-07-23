@@ -12,7 +12,7 @@ However, what is not often not evident is the set of high level, OSGi related de
 | create index      | -           | -              | Y         | Y        | Y       | -                       |
 | export executable | Y           | Y              | Y         | Y        | Y       | -                       |
 | export runbundles | Y           | Y              | Y         | Y        | Y       | -                       |
-| reporter export   | -           | -              | -         | -        | Y       | -                       |
+| export report     | -           | -              | Y         | -        | Y       | -                       |
 
 
 \* Non-workspace
