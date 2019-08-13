@@ -6,7 +6,7 @@
 
 ## Bndtools M2e
 
-* TBD
+* Now avoids doing a full maven build when only the indexes need to be updated.
 
 ## Bnd
 
@@ -46,6 +46,7 @@
 
 * Updated resolve command to have a few more options
 * Added a bnd resolve dot command to output a graphviz dot file.
+* The `run` command will now actively react to changes on the bndrun file as well as runbundles and update the running instance. This enables the live coding model.
 
 ## Documentation
 
@@ -63,7 +64,9 @@
 ##  Bnd Gradle Plugins
 
 * The Bnd Gradle plugins now sets the time of the bundle jars to the current time when the jars are written out. See https://github.com/bndtools/bnd/issues/3118.
-* The Bnd Gradle plugins now support `--parallel` operation in Gradle. This is being used in the Bnd build itself.
+* The Bnd Gradle plugins now support `--parallel` operation in Gradle.
+* The `Export` and `Resolve` task types now extend the `Bndrun` task type and thus inherit new properties: `ignoreFailures` and `workingDir`.
+* The `Bndrun` task type will now actively react to changes on the bndrun file as well as runbundles and update the running instance. This enables the live coding model.
 
 ## Backward compatibility
 
