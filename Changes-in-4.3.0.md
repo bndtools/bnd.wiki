@@ -1,5 +1,7 @@
 # Bnd/Bndtools 4.3.0
 
+* All projects are now dual licensed under Apache-2.0 OR EPL-2.0. 
+
 ## Bndtools
 
 * Updated support for ordering the runbundles, see [startlevels](https://bnd.bndtools.org/chapters/305-startlevels.html)
