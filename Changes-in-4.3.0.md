@@ -72,7 +72,8 @@
 
 ## Backward compatibility
 
-* TBD
+* Bndtools is built to run on Eclipse Oxygen or later. So Bndtools 4.3 may not run on older versions of Eclipse.
+* Launchpad, which previewed in Bnd 4.2, has had API changes which may not be backwards compatible.
 
 ## Known Issues
 
