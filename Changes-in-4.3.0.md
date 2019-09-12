@@ -43,6 +43,7 @@
 * A number of performance enhancements were added which enables Bnd to parse manifest and bnd file information much more quickly. This is especially noticeable on large items such as distros with many bundles.
 * Bnd now tries to execute java commands from the `JAVA_HOME` environment variable or `java.home` system property rather than the path of the shell. This means Bnd will generally use the same java installation used to run Bnd to locate and execute java commands.
 * Bnd will generate `uses` directives on `osgi.service` capabilities generated for DS components.
+* Added [`-noclassforname`](https://bnd.bndtools.org/instructions/noclassforname.html) instruction which can be used to tell Bnd not to look for `Class.forName("some.Class")` instruction sequences in method bodies.
 
 ## Bnd Command Line
 
