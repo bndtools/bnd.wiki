@@ -50,11 +50,13 @@
 * Updated resolve command to have a few more options
 * Added a bnd resolve dot command to output a graphviz dot file.
 * The `run` command will now actively react to changes on the bndrun file as well as runbundles and update the running instance. This enables the live coding model.
+* **NEW** Bnd can generate README files with the new `exportreport readme` [subcommand](https://bnd.bndtools.org/commands/exportreport.html#readme). 
 
 ## Documentation
 
 * Updated documentation for Launchpad, Launcher, and startlevels
 * Added a page about resolving
+* Added a page about [generating documentation](https://bnd.bndtools.org/chapters/395-generating-documentation.html)
 
 ## Bnd Maven Plugins
 
@@ -63,6 +65,7 @@
   * `-runee`, if omitted, will be inferred from the `target` configuration of `maven-compiler-plugin`
   * `-runrequires`, if omitted, will be inferred from the project's `artifactId` (as `osgi.identity;filter:='(osgi.identity=<artifactId>)'` if a) the project packaging is `jar` or `war` and b) the project has the `bnd-maven-plugin`
 * The Bnd Maven plugins are now marked thread safe and can be used with `-T`.
+* **NEW** `bnd-reporter-maven-plugin` is a new bnd based maven plugin that generates and exports reports of projects.
 
 ##  Bnd Gradle Plugins
 
