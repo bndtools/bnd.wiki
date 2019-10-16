@@ -78,7 +78,8 @@
 
 * Bndtools is built to run on Eclipse Oxygen or later. So Bndtools 4.3 may not run on older versions of Eclipse.
 * Launchpad, which previewed in Bnd 4.2, has had API changes which may not be backwards compatible.
+* When processing annotation types annotated with `ObjectClassDefinition`, for elements of type `char` or `char[]` having a default value, Bnd 4.3 will emit the default value in the generated metatype XML resource as a single character string. Previously, the default value was emitted as a string of the unicode value of the character. This updated behavior brings Bnd inline with the expectations of the OSGi Metatype Specification reference implementation.
 
 ## Known Issues
 
-* None at this time.
+* `Embedded-Activator` support in the Launcher is broken. See <https://github.com/bndtools/bnd/issues/3481>. This means `biz.aQute.junit` cannot be used as the `-tester` value for OSGi JUnit test since `biz.aQute.junit` relies on the Launcher to invoke `biz.aQute.junit`'s `Embedded-Activator` to start executing the tests.
