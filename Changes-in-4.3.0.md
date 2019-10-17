@@ -84,3 +84,4 @@
 
 * `Embedded-Activator` support in the Launcher is broken. See <https://github.com/bndtools/bnd/issues/3481>. This means `biz.aQute.junit` cannot be used as the `-tester` value for OSGi JUnit test since `biz.aQute.junit` relies on the Launcher to invoke `biz.aQute.junit`'s `Embedded-Activator` to start executing the tests.
 * While using the `bnd-resolver-maven-plugin` to resolve more than one `bndrun` file the resolution may fail. See <https://github.com/bndtools/bnd/issues/3465>. The workaround is to separate resolution of individual `bndrun` files into distinct executions of the `bnd-resolver-maven-plugin`.
+* `-runframework: none` support in the Launcher is broken. See <https://github.com/bndtools/bnd/issues/3489>. This support is not commonly used. It was added to support certain OSGi compliance test cases where the test case would be launching OSGi frameworks. There is no workaround.
