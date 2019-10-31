@@ -79,6 +79,7 @@
 * Bndtools is built to run on Eclipse Oxygen or later. So Bndtools 4.3 may not run on older versions of Eclipse.
 * Launchpad, which previewed in Bnd 4.2, has had API changes which may not be backwards compatible.
 * When processing annotation types annotated with `ObjectClassDefinition`, for elements of type `char` or `char[]` having a default value, Bnd 4.3 will emit the default value in the generated metatype XML resource as a single character string. Previously, the default value was emitted as a string of the unicode value of the character. This updated behavior brings Bnd inline with the expectations of the OSGi Metatype Specification reference implementation.
+* The Bnd Maven and Gradle plugins no longer include a copy of the embedded-repo.jar resource and instead now have a dependency on the new `biz.aQute.bnd.embedded-repo` artifact which contains the embedded-repo.jar resource. See https://github.com/bndtools/bnd/commit/18411917632f96c5b9aadc5229be09b965762c3c. For most users of the Bnd Maven and Gradle plugins, Maven and Gradle will properly handle this new dependency and this will work correctly. But if you are directly managing the dependencies, then you will need to include the new `biz.aQute.bnd.embedded-repo` artifact.
 
 ## Known Issues
 
