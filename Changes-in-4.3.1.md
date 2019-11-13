@@ -5,11 +5,11 @@
 
 ## Fixes since 4.3.0
 
-* [#3481](https://github.com/bndtools/bnd/issues/3481): `Embedded-Activator` support in the Launcher is broken. 
-* [#3465](https://github.com/bndtools/bnd/issues/3465): While using the `bnd-resolver-maven-plugin` to resolve more than one `bndrun` file the resolution may fail.
-* [#3489](https://github.com/bndtools/bnd/issues/3489): `-runframework: none` support in the Launcher is broken.
-* [#3458](https://github.com/bndtools/bnd/issues/3458): Bndtools does not show bundles in dependencyManagement.
 * [#3415](https://github.com/bndtools/bnd/issues/3415): Eclipse maven workspace is too slow with bnd plugin.
+* [#3458](https://github.com/bndtools/bnd/issues/3458): Bndtools does not show bundles in dependencyManagement.
+* [#3465](https://github.com/bndtools/bnd/issues/3465): While using the `bnd-resolver-maven-plugin` to resolve more than one `bndrun` file the resolution may fail.
+* [#3481](https://github.com/bndtools/bnd/issues/3481): `Embedded-Activator` support in the Launcher is broken. 
+* [#3489](https://github.com/bndtools/bnd/issues/3489): `-runframework: none` support in the Launcher is broken.
 
 ## Bndtools
 
