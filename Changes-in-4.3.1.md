@@ -92,4 +92,4 @@
 
 ## Known Issues
 
-* None.
+* [#3672](https://github.com/bndtools/bnd/issues/3672): When using BundleTaskCovention with the Bnd Gradle plugin for non-Bnd workspace builds, either `project.version` must be set or the `archiveVersion` properties of the JarTask must be set.
