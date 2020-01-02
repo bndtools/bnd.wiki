@@ -4,7 +4,7 @@
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
 * [Windows tips page](https://bnd.bndtools.org/chapters/650-windows.html)
-* Added a Bndtools package explorer with search bar
+* Added a Bndtools Explorer view with a search bar. This can be used to show projects whose name matches the search bar value.
 
 ## Bndtools m2e
 
@@ -19,6 +19,7 @@
 * Added [-resolve (beforelaunch|manual|auto)](https://bnd.bndtools.org/instructions/resolve.html) option for resolving: 
 well as do an automatic update to latest version.
 * Embedded activators are now started in a started framework, in 4.3 they unfortunately got started in an inited framework
+* New [MapStream](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/stream/MapStream.java) API for streaming operations on Maps.
 
 ## Bnd Command Line
 
@@ -27,16 +28,18 @@ well as do an automatic update to latest version.
 
 ## Documentation
 
+* All macros now have a doc page.
+
 ## Bnd Maven Plugins
 
-* Bump slf4j-simple from 1.7.29 to 1.7.30 in /maven
-* Implicit repo, repos of maven dependencies not considered
+* Bump slf4j-simple from 1.7.29 to 1.7.30.
+* Implicit repo, repos of maven dependencies not considered.
 
 ##  Bnd Gradle Plugins
 
 * The Bnd Gradle plugins now require a minimum of Gradle 5.1 for Java 8 to Java 12 and Gradle 6.0 for Java 13.
-* Use dependency's jars for compilation
-* Replace use of deprecated ExternalDependency.setForce method
+* Use dependency's jars for compilation when `java-library-plugin` is applied. See [#3642](https://github.com/bndtools/bnd/pull/3642).
+* Replace use of deprecated Gradle methods such as `ExternalDependency.setForce`.
 
 ## Backward compatibility
 
