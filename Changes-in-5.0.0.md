@@ -11,16 +11,17 @@
 
 ## Bnd
 
-* Moved `version_cleanup` macro farther down the stack so it can be used in bndrun files, [read](https://bnd.bndtools.org/macros/version_cleanup.html)
-* Make it possible to emulate contracts when you don't have any contract on the classpath
-* Allow the CDI container to process interfaces
-* Providing the `osgi.service capability` for the `@ServiceProvider` annotation
+* New [`version_cleanup`](https://bnd.bndtools.org/macros/version_cleanup.html) macro added.
+* Make it possible to emulate contracts when you don't have any contract on the classpath.
+* Allow the CDI container to process interfaces.
+* Providing the `osgi.service` capability for the `@ServiceProvider` annotation.
 * Added [-resolve (beforelaunch|manual|auto)](https://bnd.bndtools.org/instructions/resolve.html) option for resolving: 
 well as do an automatic update to latest version.
 * Embedded activators are now started in a started framework, in 4.3 they unfortunately got started in an inited framework.
 * New [MapStream](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/stream/MapStream.java) API for streaming operations on Maps.
 * When using a standalone workspace, such as in the Bnd Maven plugins, `-plugin` properties are now copied from the bndrun file into the standalone workspace so that the bndrun file can configure Bnd repositories in the standalone workspace.
 * JUnit 5 support has been added via the new `biz.aQute.tester.junit-platform` project. To use JUnit 5 for OSGi JUnit testing, set the `-tester` property to `biz.aQute.tester.junit-platform`. This will also require the necessary JUnit 5 bundles and dependencies, such as `org.opentest4j`, to be configured into the `-runbundles` of the test framework. Currently the official JUnit 5 jars are not OSGi ready, but they soon will be; see <https://github.com/junit-team/junit5/pull/2095>. In the interim, you can use the OSGi-ready variants of the JUnit 5 jars which are used in the Eclipse IDE. See <https://download.eclipse.org/tools/orbit/downloads/drops/R20191126223242/>. The Bnd JUnit 5 support requires at least version 5.3.1 of the `org.junit.jupiter.*` bundles and at least version 1.3.1 of the `org.junit.platform.*` bundles.
+* Various fixes and improvements to Launchpad.
 
 ## Bnd Command Line
 
@@ -34,7 +35,8 @@ well as do an automatic update to latest version.
 
 ## Bnd Maven Plugins
 
-* Bump slf4j-simple from 1.7.29 to 1.7.30.
+* Improved EE inference computation.
+* Corrected resolution scope for bnd-process-test mojo.
 * Implicit repo, repos of maven dependencies not considered.
 
 ##  Bnd Gradle Plugins
