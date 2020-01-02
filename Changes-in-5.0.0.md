@@ -48,7 +48,7 @@ well as do an automatic update to latest version.
 ## Backward compatibility
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
-* The Bnd Gradle plugins no longer work on versions of Gradle less than 5.1.
+* The Bnd Gradle plugins now require a minimum of Gradle 5.1 for Java 8 to Java 12 and Gradle 6.0 for Java 13. So the Bnd 5.0 Gradle plugins may no longer work on versions of Gradle less than 5.1.
 
 ## Known Issues
 
