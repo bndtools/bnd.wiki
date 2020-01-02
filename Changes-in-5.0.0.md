@@ -3,7 +3,6 @@
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
-* [Windows tips page](https://bnd.bndtools.org/chapters/650-windows.html)
 * Added a Bndtools Explorer view with a search bar. This can be used to show projects whose name matches the search bar value.
 
 ## Bndtools m2e
@@ -31,7 +30,7 @@ well as do an automatic update to latest version.
 ## Documentation
 
 * All macros now have a doc page.
-* A new tips page for Windows users has been added.
+* A new [Windows tips page](https://bnd.bndtools.org/chapters/650-windows.html) has been added.
 
 ## Bnd Maven Plugins
 
