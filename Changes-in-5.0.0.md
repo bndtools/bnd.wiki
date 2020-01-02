@@ -18,8 +18,10 @@
 * Providing the `osgi.service capability` for the `@ServiceProvider` annotation
 * Added [-resolve (beforelaunch|manual|auto)](https://bnd.bndtools.org/instructions/resolve.html) option for resolving: 
 well as do an automatic update to latest version.
-* Embedded activators are now started in a started framework, in 4.3 they unfortunately got started in an inited framework
+* Embedded activators are now started in a started framework, in 4.3 they unfortunately got started in an inited framework.
 * New [MapStream](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/stream/MapStream.java) API for streaming operations on Maps.
+* When using a standalone workspace, such as in the Bnd Maven plugins, `-plugin` properties are now copied from the bndrun file into the standalone workspace so that the bndrun file can configure Bnd repositories in the standalone workspace.
+* JUnit 5 support has been added via the new `biz.aQute.tester.junit-platform` project. To use JUnit 5 for OSGi JUnit testing, set the `-tester` property to `biz.aQute.tester.junit-platform`. This will also require the necessary JUnit 5 bundles to be configured into the `-runbundles` of the test framework. Currently the official JUnit 5 jars are not OSGi ready, but they soon will be; see <https://github.com/junit-team/junit5/pull/2095>. In the interim, you can use the OSGi-ready variants of the JUnit 5 jars which are used in the Eclipse IDE. See <https://download.eclipse.org/tools/orbit/downloads/drops/R20191126223242/>. The Bnd JUnit 5 support requires at least version 1.3.1 of the `org.junit.platform` bundles.
 
 ## Bnd Command Line
 
@@ -29,6 +31,7 @@ well as do an automatic update to latest version.
 ## Documentation
 
 * All macros now have a doc page.
+* A new tips page for Windows users has been added.
 
 ## Bnd Maven Plugins
 
