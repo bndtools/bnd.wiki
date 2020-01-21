@@ -57,3 +57,13 @@ well as do an automatic update to latest version.
     Note: This is not just an Eclipse issue on Windows 10. 
 
     See also [Bnd Tips for Windows users](https://bnd.bndtools.org/chapters/650-windows.html).
+* [Issue #3726](https://github.com/bndtools/bnd/issues/3726) appears when using __contracts__ and attempting to change the attributes of a subset using the `-contract` instruction. If experiencing issues or errors related to this, the workaround is to name each contract explicitly:
+
+    Instead of using
+    ```
+    -contract: JavaJAXRS;resolution:=optional, *
+    ```
+    use
+    ```
+    -contract: JavaJAXRS;resolution:=optional, JavaFoo, JavaBar
+    ```
