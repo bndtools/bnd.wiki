@@ -20,6 +20,3 @@ The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org>
 * [Questions](Questions)
 * [Ant Tasks](AntTasks)
 * [Buildpath Versions](Buildpath-Versions)
-
-## For developers
-* [Milestones and Issue Triage](Milestones-and-Issue-Triage)
