@@ -18,7 +18,7 @@
 * Added [-resolve (beforelaunch|manual|auto)](https://bnd.bndtools.org/instructions/resolve.html) option for resolving: 
 well as do an automatic update to latest version.
 * Embedded activators are now started in a started framework, in 4.3 they unfortunately got started in an inited framework.
-* New [MapStream](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/stream/MapStream.java) API for streaming operations on Maps.
+* New [MapStream](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/stream/MapStream.java) API for streaming operations on Maps or any object pair.
 * When using a standalone workspace, such as in the Bnd Maven plugins, `-plugin` properties are now copied from the bndrun file into the standalone workspace so that the bndrun file can configure Bnd repositories in the standalone workspace.
 * JUnit 5 support has been added via the new `biz.aQute.tester.junit-platform` project. To use JUnit 5 for OSGi JUnit testing, set the `-tester` property to `biz.aQute.tester.junit-platform`. This will also require the necessary JUnit 5 bundles and dependencies, such as `org.opentest4j`, to be configured into the `-runbundles` of the test framework. The recently released JUnit 5.6 jars are [now OSGi ready](https://junit.org/junit5/docs/5.6.0/release-notes/#release-notes-5.6.0-overall-improvements).
 * Various fixes and improvements to Launchpad.
