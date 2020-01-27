@@ -28,11 +28,14 @@ This is a description of the release process. This process can currently be exec
 
 The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). JFROG supports the following repos:
 
-* `libs-release-local` – Official bnd binary releases
-* `libs-snapshot-local` – Continuous integration of all snapshots binaries
-* `update-latest` –  A virtual P2 repository on the `libs-release-local` latest version
-* `update-rc` –  A virtual P2 repository on the `libs-snapshot-local` latest release candidate
-* `update-snapshot` – A virtual P2 repository on the `libs-snapshot-local` latest `master` builds
+| Repository              | Description                                           |
+|-------------------------|-------------------------------------------------------|
+| [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/)    | Official bnd binary releases                          |
+| [libs-snapshot-local](https://bndtools.jfrog.io/bndtools/libs-snapshot-local/) | Continuous integration of all snapshots binaries |
+| [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version |
+| [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
+| [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) | A virtual P2 repository on the `libs-snapshot-local` latest `master` builds|
+
 
 On OSS Sonatype there is a staging repository (STAGING) created to get the artifacts on Maven Central after a successful release process is done on JFROG. This is a partly manual process.
 
@@ -46,7 +49,7 @@ All code is stored on Github in https://github.com/bndtools/bnd (BNDREPO). The n
 
 This process describes the steps to go from V1 to V2, where V1 and V2 are valid OSGi versions with a MAJOR.MINOR.MICRO for (no qualifier). For example, V1 could be `5.1.0`. This release process is not an atomic process, it can take a few weeks. During these weeks, a number of _release candidates_ (RCx) are provided for the users to test against. 
 
-First, the `master` and `next` branch are prepared for a release cycle. The `master` branch is moved from V1-SNAPSHOT to V2-SNAPSHOT while the `next` branch is set to use the version V2-SNAPSHOT. The branches are properly tagged and build, this is detailed later in a checklist. Their build output will go to `libs-snapshot-local` but `master` will now build a new snapshot version `V2-SBAPSHOT` and `next` will build the `V1-SNAPSHOT`. 
+First, the `master` and `next` branch are prepared for a release cycle. The `master` branch is moved from V1-SNAPSHOT to V2-SNAPSHOT while the `next` branch is set to use the version V2-SNAPSHOT. The branches are properly tagged and build, this is detailed later in a checklist. Their build output will go to `libs-snapshot-local` but `master` will now build a new snapshot version `V2-SNAPSHOT` and `next` will build the `V1-SNAPSHOT`. 
 
 During this period fixes are being made on `master`. If these fixes are deemed crucial enough to include in the current release cycle then they are _cherry picked_ on `next`. In principle, about once every other week a new release candidate is made available for the end users. 
 
@@ -63,8 +66,8 @@ make sure `master` is fully committed and it builds properly.
     master$ pull
     master$ git branch -f next master
 
-* In `gradle.properties` change `bnd_base_version` to V1
-* Update `aQute.bnd.osgi.About` to add V1
+* In `gradle.properties` change `bnd_base_version` to V2
+* Update `aQute.bnd.osgi.About` to add V2
 * Update  `maven/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`
 * biz.aQute.bnd.gradle/README.md, replace V1 to V2
 * biz.aQute.bnd.reporter/bnd.bnd, replace V1 to V2
@@ -78,14 +81,14 @@ Build master and push:
    master$ git tag -s V2-DEV                               # necessary? purpose?
    master$ git push origin master V2-DEV
 
-* Create a new V1 wiki `Changes in V1` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V1. Don't forget to add this to the home page
+* Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the home page
 
 Prepare the `next`branch.
 
    master$ git checkout next
    next  $
 
-* Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+`
+* Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
 ```
    next  $ git tag -s V1-RC1
    next  $ git push next V1-RC1
