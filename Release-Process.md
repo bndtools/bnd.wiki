@@ -1,12 +1,16 @@
 # Release Process
 
-This is a description of the release process.
+This is a description of the release process. This process can currently be executed by:
+
+* BJ Hargrave (primary)
+* Neil Bartlett
+* Raymond Auge
+* Peter Kriens
 
 ## Credentials
 
-All credentials are expected to be in `~/.bnd/connection-settings.xml`
+* [OSS Nexus Sonatype](https://oss.sonatype.org/) – You need to ask for an account [via JIRA](https://issues.sonatype.org/browse/OSSRH-54717). Use a user token created via `Profile`. These credentials are expected to be in `~/.bnd/connection-settings.xml`
 
-* [OSS Nexus Sonatype](https://oss.sonatype.org/) – You need to ask for an account [via JIRA](https://issues.sonatype.org/browse/OSSRH-54717). Use a user token created via `Profile`
 ```
 <server>
    <id>https://oss.sonatype.org</id>
@@ -17,16 +21,15 @@ All credentials are expected to be in `~/.bnd/connection-settings.xml`
 </server>
 ```
 * JFROG – ??? Not sure how to create an account?
-* Github – 
+* Github – You need an account n Github
 * Eclipse – You need an account on Eclipse Marketplace
-
 
 ## Binary Repos
 
-JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). JFROG supports the following repos:
+The primary binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). JFROG supports the following repos:
 
-* `libs-release-local` – Official Releases
-* `libs-snapshot-local` – Continuous integration of snapshots
+* `libs-release-local` – Official bnd binary releases
+* `libs-snapshot-local` – Continuous integration of snapshots binaries
 * `update-latest` –  A virtual P2 repository on the `libs-release-local` latest version
 * `update-rc` –  A virtual P2 repository on the `libs-snapshot-local` latest release candidate
 * `update-snapshot` – A virtual P2 repository on the `libs-snapshot-local` latest `master` builds
@@ -38,6 +41,8 @@ On OSS Sonatype there is a staging repository (STAGING) created to get the artif
 All code is stored on Github in https://github.com/bndtools/bnd (BNDREPO). The normal development takes place on the `master` branch. Changes are merged via _PRs_. PRs are automatically built with [Github Actions](https://github.com/bndtools/bnd/tree/master/.github/workflows) for verification but do not release binaries. A commit on `master` is automatically released to `libs-snapshot-local` for any successful build. A commit on the `next` branch is also released to the `libs-snapshot-local` repository for a release candidate (RC) but to `libs-release-local` for a final release.
 
 ## Summary
+
+<img width="504" alt="image" src="https://user-images.githubusercontent.com/200494/73194651-d2d8a000-412c-11ea-96f6-67e7d42438e8.png">
 
 This process describes the steps to go from V1 to V2. This is not an atomic process, it can take a few weeks. During these weeks, a number of _release candidates_ (RC) are provided for the users to test against. 
 
