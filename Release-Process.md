@@ -116,12 +116,12 @@ When there are changes on `master` that should be incorporated on the next relea
 
 * Comment out the `-snapshot` in `cnf/build.bnd`
 * Remove `-SNAPSHOT` from `maven/pom.xml` version
-
+```
     next  $ git add .
     next  $ git commit -m "Release V1"
     next  $ git tag -s V1-REL
     next  $ git push origin next V1-REL
-
+```
 
 After the push the release will be build into the `libs-release-local` repository. 
 
@@ -130,9 +130,9 @@ After the push the release will be build into the `libs-release-local` repositor
 ### Maven Central
 
 The next step is to sign and publish them on Maven Central.
-
+```
     next  $ bnd -t nexus -u https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign -f https://bndtools.jfrog.io/bndtools/libs-release-local/ -i /V1/ 
-
+```
 * Verify the Maven Nexus repo on https://oss.sonatype.org in the staging repositories
 * Close the repository
 * Release the repository
@@ -144,11 +144,11 @@ Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob
 ### Brew
 
 You need a personal access token to update brew. A personal access token can be created with: https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew
-
-
+```
     export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
     export RELEASE=V1
     brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/aQute/bnd/biz.aQute.bnd/${RELEASE}/biz.aQute.bnd-${RELEASE}.jar" bnd
+```
 
 This creates a [PR](https://github.com/Homebrew/homebrew-core/blob/master/Formula/bnd.rb) for brew and that can take a few days.
 
