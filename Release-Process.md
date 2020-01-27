@@ -49,7 +49,7 @@ All code is stored on Github in https://github.com/bndtools/bnd (BNDREPO). The n
 
 This process describes the steps to go from V1 to V2, where V1 and V2 are valid OSGi versions with a MAJOR.MINOR.MICRO for (no qualifier). For example, V1 could be `5.1.0`. This release process is not an atomic process, it can take a few weeks. During these weeks, a number of _release candidates_ (RCx) are provided for the users to test against. 
 
-First, the `master` and `next` branch are prepared for a release cycle. The `master` branch is moved from V1-SNAPSHOT to V2-SNAPSHOT while the `next` branch is set to use the version V2-SNAPSHOT. The branches are properly tagged and build, this is detailed later in a checklist. Their build output will go to `libs-snapshot-local` but `master` will now build a new snapshot version `V2-SNAPSHOT` and `next` will build the `V1-SNAPSHOT`. 
+First, the `master` and `next` branch are prepared for a release cycle. The `master` branch is moved from V1-SNAPSHOT to V2-SNAPSHOT while the `next` branch still uses the version V1-SNAPSHOT. The branches are properly tagged and build, this is detailed later in a checklist. Their build output will go to `libs-snapshot-local` but `master` will now build a new snapshot version `V2-SNAPSHOT` and `next` will build the `V1-SNAPSHOT`. 
 
 During this period fixes are being made on `master`. If these fixes are deemed crucial enough to include in the current release cycle then they are _cherry picked_ on `next`. In principle, about once every other week a new release candidate is made available for the end users. 
 
