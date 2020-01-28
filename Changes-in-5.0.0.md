@@ -69,3 +69,4 @@ well as do an automatic update to latest version.
     ```
     -contract: JavaJAXRS;resolution:=optional, JavaFoo, JavaBar
     ```
+* [Issue #3745](https://github.com/bndtools/bnd/issues/3745) means that the new JUnit 5 support does not work with JUnit 5.6. There is no current workaround.
