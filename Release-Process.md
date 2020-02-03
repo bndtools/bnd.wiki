@@ -127,6 +127,10 @@ After the push the release will be build into the `libs-release-local` repositor
 
 ## Post Release
 
+### workspace repo
+
+We need to create a branch in the https://github.com/bndtools/workspace repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
+
 ### Maven Central
 
 The next step is to sign and publish them on Maven Central.
