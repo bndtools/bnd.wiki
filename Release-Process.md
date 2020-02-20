@@ -145,6 +145,13 @@ The next step is to sign and publish them on Maven Central.
 
 Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. I.e. update the enhancements, known issues, and the link to the page with the changes.
 
+### Intellij OSMORC Plugin
+
+Create a PR to update and versions in
+ 
+* https://github.com/JetBrains/intellij-plugins/edit/master/osmorc/osmorc-jps-plugin/intellij.osgi.jps.iml
+* https://github.com/JetBrains/intellij-plugins/blob/master/osmorc/resources/META-INF/plugin.xml
+
 ### Brew
 
 You need a personal access token to update brew. A personal access token can be created with: https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew
