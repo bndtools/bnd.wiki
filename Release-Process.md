@@ -147,10 +147,7 @@ Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob
 
 ### Intellij OSMORC Plugin
 
-Create a PR to update and versions in
- 
-* https://github.com/JetBrains/intellij-plugins/edit/master/osmorc/osmorc-jps-plugin/intellij.osgi.jps.iml
-* https://github.com/JetBrains/intellij-plugins/blob/master/osmorc/resources/META-INF/plugin.xml
+Create a YouTrack bug report to update the version. See https://youtrack.jetbrains.com/issue/IDEA-232978
 
 ### Brew
 
