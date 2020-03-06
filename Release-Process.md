@@ -63,8 +63,9 @@ At the big day when the last RCx has been approved, the `next` branch is adjuste
 
 make sure `master` is fully committed and it builds properly.
 
-    master$ pull
-    master$ git branch -f next master
+    $ git checkout master
+    $ git pull
+    $ git checkout -B next master
 
 * In `gradle.properties` change `bnd_base_version` to V2
 * Update `aQute.bnd.osgi.About` to add V2
