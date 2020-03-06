@@ -18,6 +18,8 @@ The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org>
 * [3.3.0](Changes-in-3.3.0)
 * [3.2.0](Changes-in-3.2.0)
 
+[Bnd Release Process](Release-Process)
+
 ## For users
 * [Questions](Questions)
 * [Ant Tasks](AntTasks)
