@@ -61,70 +61,85 @@ At the big day when the last RCx has been approved, the `next` branch is adjuste
 
 ## Preparation First Release Candidate
 
-make sure `master` is fully committed and it builds properly.
+Make sure `master` is fully committed and it builds properly.
 
-    $ git checkout master
-    $ git pull
-    $ git checkout -B next master
+```script
+$ git checkout master
+$ git pull
+```
+Set `next` branch to state of `master` branch.
 
-* In `gradle.properties` change `bnd_base_version` to V2
-* Update `aQute.bnd.osgi.About` to add V2
-* Update  `maven/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`
-* biz.aQute.bnd.gradle/README.md, replace V1 to V2
-* biz.aQute.bnd.reporter/bnd.bnd, replace V1 to V2
+```script
+$ git branch --force next master
+```
+
+* In `cnf/build.bnd` change `base.version` to V2
+* Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
+* Update `maven/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`
+* Update `biz.aQute.bnd.gradle/README.md`, replace V1 to V2
 
 Build master and push:
 
-   master$ git add .
-   master$ git commit -m "Prepare RC1 for V2"
-   master$ ./gradlew clean build
-   master$ ./gradlew :maven:deploy
-   master$ git tag -s V2-DEV                               # necessary? purpose?
-   master$ git push origin master V2-DEV
+```script
+$ git add .
+$ git commit -m "Prepare RC1 for V2"
+$ git tag -s V2-DEV
+$ ./gradlew clean :build :maven:deploy
+$ git push origin master V2-DEV
+```
 
-* Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the home page
+* Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
 
-Prepare the `next`branch.
+Prepare the `next` branch.
 
-   master$ git checkout next
-   next  $
+```script
+$ git checkout next
+```
 
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
+
+```script
+$ git tag -s V1-RC1
+$ git push origin next V1-RC1
 ```
-   next  $ git tag -s V1-RC1
-   next  $ git push next V1-RC1
-```
+
 * Update JFROG for RC1. The `update-rc` repository virtual P2 must point to `libs-snapshot-local/V1-SNAPSHOT`
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
-```
-    next $ git shortlog V1.DEV..HEAD --no-merges
+
+```script
+$ git shortlog V1.DEV..next --no-merges
 ```
 
 ## RC2...
 
 When there are changes on `master` that should be incorporated on the next release candidate they should be cherry picked on `next`. 
 
-    next  $ git cherry-pick ...
-    next  $ git tag -s V1-RCx
-    next  $ git push origin master V1-RCx
+```script
+$ git checkout next
+$ git cherry-pick ...
+$ git tag -s V1-RCx
+$ git push origin next V1-RCx
+```
 
 * Verify that that the Wiki changes are updated
-```
-    next $ git shortlog V1.DEV..HEAD --no-merges
+
+```script
+$ git shortlog V1.DEV..next --no-merges
 ```
 
 ## Release
 
-* Comment out the `-snapshot` in `cnf/build.bnd`
-* Remove `-SNAPSHOT` from `maven/pom.xml` version
-```
-    next  $ git add .
-    next  $ git commit -m "Release V1"
-    next  $ git tag -s V1-REL
-    next  $ git push origin next V1-REL
+* Uncomment the `#-snapshot:` in `cnf/build.bnd` so that `-snapshot:` is in the file.
+* Remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>` in `maven/pom.xml`.
+
+```script
+$ git add .
+$ git commit -m "Release V1"
+$ git tag -s V1-REL
+$ git push origin next V1-REL
 ```
 
-After the push the release will be build into the `libs-release-local` repository. 
+After the push the release will be built into the `libs-release-local` repository. 
 
 ## Post Release
 
