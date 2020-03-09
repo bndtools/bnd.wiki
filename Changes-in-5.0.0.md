@@ -70,3 +70,5 @@ well as do an automatic update to latest version.
     -contract: JavaJAXRS;resolution:=optional, JavaFoo, JavaBar
     ```
 * [Issue #3745](https://github.com/bndtools/bnd/issues/3745) means that the new JUnit 5 support does not work with JUnit 5.5 or later. There is no current workaround.
+* [Issue #3762](https://github.com/bndtools/bnd/issues/3762) means that resolving resources from a `LocalIndexedRepo` will incorrectly get `version=snapshot` in the generated `-runbundles`. This means the resource will not be found at launch time. The workaround is to not use resources in a `LocalIndexedRepo`.
+* [Issue #3780](https://github.com/bndtools/bnd/issues/3780) means one cannot use multiple tasks of type `Bundle` in a Gradle project when using Gradle 5.6 or later. There is no current workaround.
