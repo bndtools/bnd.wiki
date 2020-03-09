@@ -1,5 +1,12 @@
 # Bnd/Bndtools 5.0.1
 
+## Fixes since 5.0.0
+
+* [#3726](https://github.com/bndtools/bnd/issues/3726): Bnd finds 2 contracts in bundle that provides only 1 if `-contract` instruction is parameterized.
+* [#3745](https://github.com/bndtools/bnd/issues/3745): Fix JUnit 5.5 and later support.
+* [#3762](https://github.com/bndtools/bnd/issues/3762): Bnd resolve task emits unexportable version requirement.
+* [#3780](https://github.com/bndtools/bnd/issues/3745): Cannot change attributes of dependency configuration after it has been resolved.
+
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
@@ -59,14 +66,3 @@ well as do an automatic update to latest version.
     Note: This is not just an Eclipse issue on Windows 10. 
 
     See also [Bnd Tips for Windows users](https://bnd.bndtools.org/chapters/650-windows.html).
-* [Issue #3726](https://github.com/bndtools/bnd/issues/3726) appears when using __contracts__ and attempting to change the attributes of a subset using the `-contract` instruction. If experiencing issues or errors related to this, the workaround is to name each contract explicitly:
-
-    Instead of using
-    ```
-    -contract: JavaJAXRS;resolution:=optional, *
-    ```
-    use
-    ```
-    -contract: JavaJAXRS;resolution:=optional, JavaFoo, JavaBar
-    ```
-* [Issue #3745](https://github.com/bndtools/bnd/issues/3745) means that the new JUnit 5 support does not work with JUnit 5.5 or later. There is no current workaround.
