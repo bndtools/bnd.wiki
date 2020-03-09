@@ -1,5 +1,7 @@
 # Bnd/Bndtools 5.0.1
 
+* This is a maintenance fix for Bnd/Bndtools 5.0.0.
+
 ## Fixes since 5.0.0
 
 * [#3726](https://github.com/bndtools/bnd/issues/3726): Bnd finds 2 contracts in bundle that provides only 1 if `-contract` instruction is parameterized.
