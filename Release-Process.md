@@ -20,7 +20,7 @@ This is a description of the release process. This process can currently be exec
    <trust></trust>
 </server>
 ```
-* JFROG – ??? Not sure how to create an account?
+* JFrog – BJ or Peter can create you an account. Both are admins on the JFrog repo.
 * Github – You need an account n Github
 * Eclipse – You need an account on Eclipse Marketplace
 
@@ -36,6 +36,7 @@ The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.i
 | [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
 | [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) | A virtual P2 repository on the `libs-snapshot-local` latest `master` builds|
 
+The `update-*` virtual P2 repository configurations must be updated for each release to reference the proper version of the `org.bndtools.p2` artifact which contains the P2 repository, contents.
 
 On OSS Sonatype there is a staging repository (STAGING) created to get the artifacts on Maven Central after a successful release process is done on JFROG. This is a partly manual process.
 
