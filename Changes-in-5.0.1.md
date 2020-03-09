@@ -7,7 +7,7 @@
 * [#3726](https://github.com/bndtools/bnd/issues/3726): Bnd finds 2 contracts in bundle that provides only 1 if `-contract` instruction is parameterized.
 * [#3745](https://github.com/bndtools/bnd/issues/3745): Fix JUnit 5.5 and later support.
 * [#3762](https://github.com/bndtools/bnd/issues/3762): Bnd resolve task emits unexportable version requirement.
-* [#3780](https://github.com/bndtools/bnd/issues/3745): Cannot change attributes of dependency configuration after it has been resolved.
+* [#3780](https://github.com/bndtools/bnd/issues/3780): Cannot change attributes of dependency configuration after it has been resolved.
 
 ## Bndtools
 
