@@ -8,6 +8,7 @@
 * [#3745](https://github.com/bndtools/bnd/issues/3745): Fix JUnit 5.5 and later support.
 * [#3762](https://github.com/bndtools/bnd/issues/3762): Bnd resolve task emits unexportable version requirement.
 * [#3780](https://github.com/bndtools/bnd/issues/3780): Cannot change attributes of dependency configuration after it has been resolved.
+* [#3838](https://github.com/bndtools/bnd/pull/3838): Support a format string for the launcher location, this used to potentially contain a version.
 
 ## Bndtools
 
