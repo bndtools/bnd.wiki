@@ -156,7 +156,7 @@ The next step is to sign and publish them on Maven Central.
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
 ```
 
-The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify a `-connections-setting` value to use with the `--settings` option after `nexus`. For example:
+The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example:
 
 ```
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 32D98FFD50617F6ED7E6ABD236FEECF06C2DA10B --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /5.0.1/ --xclude /biz.aQute.remote.test. 
