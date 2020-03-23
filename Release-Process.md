@@ -151,16 +151,24 @@ We need to create a branch in the https://github.com/bndtools/workspace repo whi
 ### Maven Central
 
 The next step is to sign and publish them on Maven Central.
+
 ```
-    next  $ bnd -t nexus -u https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign -f https://bndtools.jfrog.io/bndtools/libs-release-local/ -i /V1/ 
+$ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
 ```
-* Verify the Maven Nexus repo on https://oss.sonatype.org in the staging repositories
-* Close the repository
-* Release the repository
+
+The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify a `-connections-setting` value to use with the `--settings` option after `nexus`. For example:
+
+```
+$ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 32D98FFD50617F6ED7E6ABD236FEECF06C2DA10B --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /5.0.1/ --xclude /biz.aQute.remote.test. 
+```
+
+* Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
+* Close each repository.
+* Release each repository.
 
 ### Website
 
-Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. I.e. update the enhancements, known issues, and the link to the page with the changes.
+Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. That is, update the enhancements, known issues, and the link to the page with the changes.
 
 ### Intellij OSMORC Plugin
 
@@ -168,7 +176,8 @@ Create a YouTrack bug report to update the version. See https://youtrack.jetbrai
 
 ### Brew
 
-You need a personal access token to update brew. A personal access token can be created with: https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew
+You need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
+
 ```
     export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
     export RELEASE=V1
