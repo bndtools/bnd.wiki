@@ -166,6 +166,12 @@ $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ 
 * Close each repository.
 * Release each repository.
 
+### Publish to Gradle Plugin portal
+
+In the `biz.aQute.bnd.gradle` project, there is a `publish.gradle` script which can publish the Bnd Gradle plugins to the Gradle Plugin portal once the `biz.aQute.bnd.gradle` artifacts are available from Maven Central. Review the instruction in the comments at the head of the `publish.gradle` script for the process to publish.
+
+You will need to have credentials to publish to the Gradle Plugin portal for the Bnd Gradle plugin names. See <https://plugins.gradle.org/docs/submit> for information on how to get and store your credentials so the `publish.gradle` script can use them.
+
 ### Website
 
 Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. That is, update the enhancements, known issues, and the link to the page with the changes.
