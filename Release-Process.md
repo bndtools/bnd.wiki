@@ -56,7 +56,7 @@ During this period fixes are being made on `master`. If these fixes are deemed c
 
 For P2 users (Bndtools), a virtual P2 repository is available for `master` on `update-snapshot` and for `next` on `update-rc`.
 
-Every new RC is properly tagged in BNDREPO from the `next` branch with V1-RC1, V1-RC2, etc.
+Every new RC is properly tagged in BNDREPO from the `next` branch with V1.RC1, V1.RC2, etc.
 
 At the big day when the last RCx has been approved, the `next` branch is adjusted to not generate a snapshot but an actual _release_ without the SNAPSHOT modified. The branch is adjusted to generate V1, tagged and pushed. With the Github actions workflow, this will build the `next` branch in `libs-release-local`. After this release is approved, the releaser will copy the V1 release artifacts from `libs-release-local` to STAGING, while properly signing the files. STAGING is then closed and, if no errors are detected, released to Maven Central via the Sonatype Nexus.
 
@@ -84,9 +84,9 @@ Build master and push:
 ```script
 $ git add .
 $ git commit -m "Prepare RC1 for V2"
-$ git tag -s V2-DEV
+$ git tag -s V2.DEV
 $ ./gradlew clean :build :maven:deploy
-$ git push origin master V2-DEV
+$ git push origin master V2.DEV
 ```
 
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
@@ -102,8 +102,8 @@ $ git checkout next
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
 
 ```script
-$ git tag -s V1-RC1
-$ git push origin next V1-RC1
+$ git tag -s V1.RC1
+$ git push origin next V1.RC1
 ```
 
 * Update JFROG for RC builds. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V1-SNAPSHOT/org.bndtools.p2-V1-SNAPSHOT.jar!`.
@@ -121,8 +121,8 @@ When there are changes on `master` that should be incorporated on the next relea
 ```script
 $ git checkout next
 $ git cherry-pick ...
-$ git tag -s V1-RCx
-$ git push origin next V1-RCx
+$ git tag -s V1.RCx
+$ git push origin next V1.RCx
 ```
 
 * Verify that that the Wiki changes are updated
@@ -139,11 +139,11 @@ $ git shortlog V1.DEV..next --no-merges
 ```script
 $ git add .
 $ git commit -m "Release V1"
-$ git tag -s V1-REL
-$ git push origin next V1-REL
+$ git tag -s V1.REL
+$ git push origin next V1.REL
 ```
 
-After the push the release will be built into the `libs-release-local` repository. 
+After the push the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
 
 ## Post Release
 
@@ -153,7 +153,7 @@ We need to create a branch in the <https://github.com/bndtools/workspace> repo w
 
 ### Maven Central
 
-The next step is to sign and publish them on Maven Central.
+The next step is to sign and publish the release on Maven Central.
 
 ```script
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
@@ -172,6 +172,18 @@ $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ 
 ### Update JFROG P2 repository
 
 The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. Make sure not to remove any of the previous releases.
+
+### JCenter
+
+We release to JCenter through Bintray. Using the `jfrog` [command](https://jfrog.com/getcli/), you can download the release to your workstation with:
+
+```script
+jfrog rt download --exclusions "libs-release-local/biz/aQute/bnd/biz.aQute.remote.test.*/*" "libs-release-local/*/V1/*"
+```
+
+The `jfrog` command can then be used to upload the release to the `bnd` Bintray account for publication to JCenter. Ask BJ for the details.
+
+??? Not even sure this is necessary as the release to Maven Central may "bleed" through into the JCenter view of the artifacts. 
 
 ### Publish to Gradle Plugin portal
 
