@@ -147,9 +147,9 @@ After the push the release will be built into the `libs-release-local` repositor
 
 ## Post Release
 
-### workspace repo
+### Workspace repo
 
-We need to create a branch in the https://github.com/bndtools/workspace repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
+We need to create a branch in the <https://github.com/bndtools/workspace> repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
 
 ### Maven Central
 
@@ -159,7 +159,7 @@ The next step is to sign and publish them on Maven Central.
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
 ```
 
-The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example:
+The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example, assuming the environment variables `REPOSITORY_USERNAME` and `REPOSITORY_PASSWORD` are set to your OSS Nexus Sonatype credentials,:
 
 ```script
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 32D98FFD50617F6ED7E6ABD236FEECF06C2DA10B --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /5.0.1/ --xclude /biz.aQute.remote.test. 
@@ -184,7 +184,7 @@ You will need to have credentials to publish to the Gradle Plugin portal for the
 After the release is available from Maven Central, we must update the baselining in the master branch. 
 
 * Update `baseline.version` in `cnf/build.bnd` to V1.
-* If the V1 released added new artifacts which weren't in the previous release and that should be baselined, edit `cnf/ext/baseline.mvn` to add references to the new artifacts and edit the artifact's project's `bnd.bnd` file to add `-baseline: *` so that the project will now baseline.
+* If the V1 release added new artifacts which weren't in the previous release and that should be baselined, edit `cnf/ext/baseline.mvn` to add references to the new artifacts and edit the artifact's project's `bnd.bnd` file to add `-baseline: *` so that the project will now baseline.
 
 Any baselining problems which show up in the master branch after updating the baselining information must be addressed.
 
