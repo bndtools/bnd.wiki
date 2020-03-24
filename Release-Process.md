@@ -179,6 +179,15 @@ In the `biz.aQute.bnd.gradle` project, there is a `publish.gradle` script which 
 
 You will need to have credentials to publish to the Gradle Plugin portal for the Bnd Gradle plugin names. See <https://plugins.gradle.org/docs/submit> for information on how to get and store your credentials so the `publish.gradle` script can use them.
 
+### Master branch baselining
+
+After the release is available from Maven Central, we must update the baselining in the master branch. 
+
+* Update `baseline.version` in `cnf/build.bnd` to V1.
+* If the V1 released added new artifacts which weren't in the previous release and that should be baselined, edit `cnf/ext/baseline.mvn` to add references to the new artifacts and edit the artifact's project's `bnd.bnd` file to add `-baseline: *` so that the project will now baseline.
+
+Any baselining problems which show up in the master branch after updating the baselining information must be addressed.
+
 ### Website
 
 Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. That is, update the enhancements, known issues, and the link to the page with the changes.
