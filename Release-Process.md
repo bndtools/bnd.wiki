@@ -11,7 +11,7 @@ This is a description of the release process. This process can currently be exec
 
 * [OSS Nexus Sonatype](https://oss.sonatype.org/) – You need to ask for an account [via JIRA](https://issues.sonatype.org/browse/OSSRH-54717). Use a user token created via `Profile`. These credentials are expected to be in `~/.bnd/connection-settings.xml`
 
-```
+```xml
 <server>
    <id>https://oss.sonatype.org</id>
    <username>USERNAMETOKEN</username>
@@ -32,7 +32,7 @@ The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.i
 |-------------------------|-------------------------------------------------------|
 | [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/)    | Official bnd binary releases                          |
 | [libs-snapshot-local](https://bndtools.jfrog.io/bndtools/libs-snapshot-local/) | Continuous integration of all snapshots binaries |
-| [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version |
+| [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version and prior versions |
 | [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
 | [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) | A virtual P2 repository on the `libs-snapshot-local` latest `master` builds|
 
@@ -91,6 +91,8 @@ $ git push origin master V2-DEV
 
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
 
+* Update JFROG for V2. The [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
+
 Prepare the `next` branch.
 
 ```script
@@ -104,7 +106,8 @@ $ git tag -s V1-RC1
 $ git push origin next V1-RC1
 ```
 
-* Update JFROG for RC1. The `update-rc` repository virtual P2 must point to `libs-snapshot-local/V1-SNAPSHOT`
+* Update JFROG for RC builds. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V1-SNAPSHOT/org.bndtools.p2-V1-SNAPSHOT.jar!`.
+
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
 
 ```script
@@ -152,19 +155,23 @@ We need to create a branch in the https://github.com/bndtools/workspace repo whi
 
 The next step is to sign and publish them on Maven Central.
 
-```
+```script
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
 ```
 
 The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example:
 
-```
+```script
 $ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 32D98FFD50617F6ED7E6ABD236FEECF06C2DA10B --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /5.0.1/ --xclude /biz.aQute.remote.test. 
 ```
 
 * Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
 * Close each repository.
 * Release each repository.
+
+### Update JFROG P2 repository
+
+The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. Make sure not to remove any of the previous releases.
 
 ### Publish to Gradle Plugin portal
 
@@ -184,10 +191,10 @@ Create a YouTrack bug report to update the version. See https://youtrack.jetbrai
 
 You need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
 
-```
-    export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
-    export RELEASE=V1
-    brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/aQute/bnd/biz.aQute.bnd/${RELEASE}/biz.aQute.bnd-${RELEASE}.jar" bnd
+```script
+export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
+export RELEASE=V1
+brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/aQute/bnd/biz.aQute.bnd/${RELEASE}/biz.aQute.bnd-${RELEASE}.jar" bnd
 ```
 
 This creates a [PR](https://github.com/Homebrew/homebrew-core/blob/master/Formula/bnd.rb) for brew and that can take a few days.
