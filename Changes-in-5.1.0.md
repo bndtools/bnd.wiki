@@ -32,6 +32,7 @@
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
 * The Bnd Gradle plugins no longer work on versions of Gradle less than 5.1.
+* The `-runvm` instruction takes a comma-separated list of arguments to pass to the VM launch. Due to poor processing of this instruction, Bndtools previously accepted space-separated arguments when launching in Eclipse. Improvements to the processing of the `-runvm` instruction to better handle arguments with embedded spaces and double quote characters means that a space-separated `-runvm` value will be treated as a single argument rather than multiple arguments. Please ensure the `-runvm` (and `-runprogramargs`) instructions are specified with comma-separated arguments. Use of space-separated argument on `-runvm` can lead to failure to launch the VM. See <https://github.com/bndtools/bnd/issues/3869>.
 
 ## Known Issues
 
