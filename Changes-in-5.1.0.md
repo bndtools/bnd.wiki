@@ -10,7 +10,7 @@
 
 ## Bnd
 
-* TBD
+* P2Repository now supports the 'packed' format (pack200)
 
 ## Bnd Command Line
 
