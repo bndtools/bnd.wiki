@@ -11,7 +11,7 @@ The file leak detector can be used inside Eclipse. The downloaded JAR from the s
     -vmargs
     -javaagent:file-leak-detector-X.XX-jar-with-dependencies.jar=strong,dumpatshutdown
 
-You can find `eclipse.ini` in the same directory as `eclipse.exe`, for example, `c;\Users\micro\eclipse\java-oxygen\eclipse`.
+You can find `eclipse.ini` in the same directory as `eclipse.exe`, for example, `c:\Users\micro\eclipse\java-oxygen\eclipse`.
 
 You should then start Eclipse from the command line and redirect the output to a file. Once you run into the problem, quit. This will dump the open files. Can be quite surprisingly large. You can send them to Peter.Kriens@aQute.biz to be analyzed.
 
