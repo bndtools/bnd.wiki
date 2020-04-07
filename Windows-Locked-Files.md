@@ -19,10 +19,10 @@ You should then start Eclipse from the command line and redirect the output to a
 
 You can set the property `-x-overwritestrategy` in `cnf/build.bnd`
 
-	classic                         default, as today
-	delay                           try, if fail, wait 500 ms, and retry 10 times.
-	gc                              do a garbage collection cycle
-	disposable-names                use a tmp name and link from real name
+        classic                         default, as today
+        delay                           try, if fail, wait 500 ms, and retry 10 times.
+        gc                              do a garbage collection cycle
+        disposable-names                use a tmp name and link from real name
         windows-only-disposable-names   same as previous, but only on windows
 
 First try:
