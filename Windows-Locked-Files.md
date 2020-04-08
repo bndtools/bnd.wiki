@@ -15,6 +15,17 @@ You can find `eclipse.ini` in the same directory as `eclipse.exe`, for example, 
 
 You should then start Eclipse from the command line and redirect the output to a file. Once you run into the problem, quit. This will dump the open files. Can be quite surprisingly large. You can send them to Peter.Kriens@aQute.biz to be analyzed.
 
+### Using File Leak Detector's built-in HTTP support ###
+
+As an alternative to dumping the output to a file, you can also use File Leak Detector's built-in HTTP server. This allows you to get a snapshot of open files at any given time without having to shut down Eclipse. It means you can also have it running all the time in the background just in case you come across a file locking issue.
+
+Use the following in `eclipse.ini`: 
+
+    -vmargs
+    -javaagent:file-leak-detector-X.XX-jar-with-dependencies.jar=strong,http=19999
+
+Then start Eclipse. If you open a browser and browse to http://localhost:19999/, you will see a current snapshot of open files and the line code that opened them. When you come across a file locking problem, browse to this page, save its contents and send the results (zipped) to Peter.Kriens@aQute.biz to be analyzed.
+ 
 ## Temporary Solutions
 
 You can set the property `-x-overwritestrategy` in `cnf/build.bnd`
