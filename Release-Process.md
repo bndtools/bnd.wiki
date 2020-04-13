@@ -143,9 +143,19 @@ $ git tag -s V1.REL
 $ git push origin next V1.REL
 ```
 
-After the push the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
+After the push, the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
 
 ## Post Release
+
+### GitHub Release
+
+Go to `https://github.com/bndtools/bnd/releases/tag/V1.REL` and create a GitHub Release for the `V1.REL` tag. Set the release title to 
+
+`Bnd/Bndtools V1`
+
+and set the description to include a link the the release wiki page 
+
+`See [Release Notes](https://github.com/bndtools/bnd/wiki/Changes-in-V1).`
 
 ### Workspace repo
 
