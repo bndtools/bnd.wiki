@@ -10,7 +10,11 @@
 
 ## Bnd
 
-* P2Repository now supports the 'packed' format (pack200)
+* P2Repository now supports the 'packed' format (pack200) _if_ the using a JDK which includes the `unpack200` command. Bnd uses the `unpack200` command to support the pack200 format.
+* Bnd made significant improvements to Bundle indexing. 
+  * Bnd now includes `bundle-symbolic-name` and `bundle-version` attributes on package capabilities to allow these attributes to be interrogated by the filter expressions of requirements.
+  * Bnd now includes all attributes on the wiring namespace capabilities to allow these attributes to be interrogated by the filter expressions of requirements. See [Attribute Matching][1].
+  * Bnd now handles the `mandatory` directive on wiring namespace capabilities when matching requirements to capabilities. See [Mandatory Attributes][2].
 
 ## Bnd Command Line
 
@@ -43,3 +47,5 @@
     See also [Bnd Tips for Windows users](https://bnd.bndtools.org/chapters/650-windows.html).
 
 
+[1]: https://osgi.org/specification/osgi.core/7.0.0/framework.module.html#i2480178
+[2]: https://osgi.org/specification/osgi.core/7.0.0/framework.module.html#i2515263
