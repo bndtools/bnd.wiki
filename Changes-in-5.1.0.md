@@ -10,7 +10,7 @@
 
 ## Bnd
 
-* P2Repository now supports the 'packed' format (pack200) _if_ the using a JDK which includes the `unpack200` command. Bnd uses the `unpack200` command to support the pack200 format.
+* P2Repository now supports the 'packed' format (pack200) _when_ using a JDK which includes the `unpack200` command. Bnd uses the `unpack200` command to support the pack200 format.
 * Bnd made significant improvements to Bundle indexing. 
   * Bnd now includes `bundle-symbolic-name` and `bundle-version` attributes on package capabilities to allow these attributes to be interrogated by the filter expressions of requirements.
   * Bnd now includes all attributes on a wiring namespace capability to allow these attributes to be interrogated by the filter expressions of requirements. See [Attribute Matching][1].
