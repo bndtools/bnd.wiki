@@ -64,6 +64,7 @@ well as do an automatic update to latest version.
 
 ## Known Issues
 
+* Bnd fails on Java 15. See <https://github.com/bndtools/bnd/issues/3903>. Java 15 support is added to Bnd 5.1.0.
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). Note that if you have installed Eclipse using the P2 pool you'll also need to exclude the .p2 directory which is in your home directory or Administrator's home directory.
 
     Note: This is not just an Eclipse issue on Windows 10. 
