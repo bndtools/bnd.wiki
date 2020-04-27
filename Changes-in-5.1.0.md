@@ -16,6 +16,7 @@
   * Bnd now includes all attributes on a wiring namespace capability (_e.g._ `Export-Package`) to allow these attributes to be interrogated by the filter expressions of requirements. See [Attribute Matching][1].
   * Bnd now includes all attributes on a wiring namespace requirement (_e.g._ `Import-Package`) in the filter expression to allow these attributes to be matched to capabilities. See [Attribute Matching][1].
   * Bnd now handles the `mandatory` directive on a wiring namespace capability (_e.g._ `Export-Package`) when matching requirements to capabilities. See [Mandatory Attributes][2].
+* Java 15 is now supported.
 
 ## Bnd Command Line
 
