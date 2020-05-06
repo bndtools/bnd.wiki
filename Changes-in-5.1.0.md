@@ -3,6 +3,17 @@
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
+* A quick fix to add a dependency to `-buildpath` or `-testpath` based on the class name.
+* Find function in the JAR Editor
+* Paste is now working in the Bndtools explorer
+* Debug sources include -runfw and -runbundles bundles
+* Fixed some baseline reporting errors
+* Beter visualizations of the repositories. Standardized icons & better error reporting.
+* `-generate` support. Plugins can be local projects
+* Bnd Pom Repositories got a menu action to copy the GAVs to make it easy to migrate tot he Maven Bnd Repository
+* Removed Build path page from New Project wizard to prevent confusion
+* Bnd Editor now can handle files outside the Eclipse workspace
+* Rewritten & much improved JAR Editor
 
 ## Bndtools m2e
 
@@ -17,10 +28,36 @@
   * Bnd now includes all attributes on a wiring namespace requirement (_e.g._ `Import-Package`) in the filter expression to allow these attributes to be matched to capabilities. See [Attribute Matching][1].
   * Bnd now handles the `mandatory` directive on a wiring namespace capability (_e.g._ `Export-Package`) when matching requirements to capabilities. See [Mandatory Attributes][2].
 * Java 15 is now supported.
+* `bnd.hashes` attribute on packages for quick lookup of class name
+* `bnd.mainclass` capability when a Manifest contains a Main-Class header
+* Projects now can build a Resource for each build bundle
+* Faster filters by caching converted filter value
+* `noparallel` instruction to mark a project to not build parallel
+* Fixed bug in automatic sources from Maven resources in the Maven Bnd Repository
+* Improved error handling & reporting of the Maven Bnd Repository, OSGi Repository, and Bnd Pom Repository
+* Added a template processor `JavaGen` that can leverage the `-generate` instruction, using the build properties as its domain.
+* A new `-generate` instruction that can generate source code before the compiler runs in the build. See [generate](https://bnd.bndtools.org/instructions/generate.html)
+* Cleanup of workspace repositories, removed the .index file.
+* Handling of mandatory attributes in resolve
+* [-define-contract](https://bnd.bndtools.org/instructions/define-contract.html) instruction.
+* A [findproviders](https://bnd.bndtools.org/macros/findproviders.html) macro that provides access to the workspace repositories
+* Changed the filenames in the executable JARs from the default launcher to not contain versions. See [-executable](https://bnd.bndtools.org/instructions/executable.html)
+* OSGi Connect runs OGSi apps without a classloader per bundle. The default launcher supports an OSGi Connect ModuleConnector with the Java Service Loader. Just adding a ModuleConnector service loader service in -runfw will make the launcher initialize the framework with it.
 
 ## Bnd Command Line
 
-* TBD
+* Support for the [generate](https://bnd.bndtools.org/instructions/generate.html) function in the `_par` command and added a specific `generate` command.
+* `mbr` command to maintain .mvn files
+* Many reporting improvements
+* Improvements to bnd nexus sign command. 
+  * The --key option allows the user to sign with a key other than the gpg default key. 
+  * A --settings option to the nexus command to specify the -connections-settings property to allow the user to specify connection settings other than the default.
+  * A --from uri that will get the archives from another repository
+  * --xclude && --include to filter the archives when fetching
+
+
+Documentation annotations are also added so that the bnd help command
+can provide helpful output.
 
 ## Documentation
 
