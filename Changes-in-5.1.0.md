@@ -14,6 +14,7 @@
 * Removed Build path page from New Project wizard to prevent confusion
 * Bnd Editor now can handle files outside the Eclipse workspace
 * Rewritten & much improved JAR Editor
+* Bndtools explorer now supports pseudo targets to filter on. You can filter on ':error' and ':warning' (':e',':w') in the filter box. You can of course combine those with other searches like `:e|test` to see all error projects + test projects.
 
 ## Bndtools m2e
 
@@ -43,6 +44,8 @@
 * A [findproviders](https://bnd.bndtools.org/macros/findproviders.html) macro that provides access to the workspace repositories
 * Changed the filenames in the executable JARs from the default launcher to not contain versions. See [-executable](https://bnd.bndtools.org/instructions/executable.html)
 * OSGi Connect runs OGSi apps without a classloader per bundle. The default launcher supports an OSGi Connect ModuleConnector with the Java Service Loader. Just adding a ModuleConnector service loader service in -runfw will make the launcher initialize the framework with it.
+* A new `-runframeworkrestart` command. If set to true, the launcher will restart the framework after it has been stopped. The `launch.framework.restart.count` is a system property with the # of the framework invocation, starting with zero.
+* Corrupt JAR files are now reported, they were reported as [Not a bundle]. They are now deleted and reported as corrupt. The deletion should automatically enforce a reload after refresh.
 
 ## Bnd Command Line
 
