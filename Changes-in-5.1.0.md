@@ -15,6 +15,7 @@
 * Bnd Editor now can handle files outside the Eclipse workspace
 * Rewritten & much improved JAR Editor
 * Bndtools explorer now supports pseudo targets to filter on. You can filter on ':error' and ':warning' (':e',':w') in the filter box. You can of course combine those with other searches like `:e|test` to see all error projects + test projects.
+* Add new Parameterized Eclipse commands for use in the `Quick Access` dialog.  You can type the name of a project or the name of a bndrun file to execute those commands.
 
 ## Bndtools m2e
 
