@@ -33,7 +33,7 @@
 * `bnd.mainclass` capability when a Manifest contains a Main-Class header
 * Projects now can build a Resource for each build bundle
 * Faster filters by caching converted filter value
-* `noparallel` instruction to mark a project to not build parallel
+* `-noparallel` instruction to mark a project's Gradle tasks to not build in parallel when using Gradle's `--parallel` option.
 * Fixed bug in automatic sources from Maven resources in the Maven Bnd Repository
 * Improved error handling & reporting of the Maven Bnd Repository, OSGi Repository, and Bnd Pom Repository
 * Added a template processor `JavaGen` that can leverage the `-generate` instruction, using the build properties as its domain.
