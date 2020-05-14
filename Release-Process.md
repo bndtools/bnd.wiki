@@ -103,7 +103,7 @@ $ git checkout next
 
 ```script
 $ git tag -s V1.RC1
-$ git push origin next V1.RC1
+$ git push --force origin next V1.RC1
 ```
 
 * Update JFROG for RC builds. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V1-SNAPSHOT/org.bndtools.p2-V1-SNAPSHOT.jar!`.
