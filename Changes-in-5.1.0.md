@@ -46,6 +46,12 @@
 * OSGi Connect runs OGSi apps without a classloader per bundle. The default launcher supports an OSGi Connect ModuleConnector with the Java Service Loader. Just adding a ModuleConnector service loader service in -runfw will make the launcher initialize the framework with it.
 * A new `-runframeworkrestart` command. If set to true, the launcher will restart the framework after it has been stopped. The `launch.framework.restart.count` is a system property with the # of the framework invocation, starting with zero.
 * Corrupt JAR files are now reported, they were reported as [Not a bundle]. They are now deleted and reported as corrupt. The deletion should automatically enforce a reload after refresh.
+* When the MavenBndRepository configuration setting `noupdateOnRelease` is not set to `true`, MavenBndRepository will now update the index file when releasing SNAPSHOT artifacts.
+* Performance improvement for building projects whose bnd files use `${system}` macros. For the duration of a project build, Bnd now caches results from `${system}` macro evaluations to avoid repeated evaluations.
+* MavenBndRepository has been enhanced to better make sources jars during release. If the releasing bundle does not contain an `OSGI-OPT/src` folder (as made by `-sources: true`) and the `-maven-release` instruction does not specify `sources;path=` for some path containing sources, MavenBndRepository will attempt to find a java source file for each class in the bundle using the project's `-sourcepath` value. You can supply an alternate source path for finding java source files by specifying a `-sourcepath` attribute on the `-maven-release` instruction's `sources` clause. For example:
+
+        -maven-release: sources;-sourcepath="${project.allsourcepath}"
+* Improved dependencies section in generated pom.xml by passing GAV information from the repositories through to the pom generator.
 
 ## Bnd Command Line
 
