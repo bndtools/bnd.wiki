@@ -20,6 +20,8 @@
 ## Bndtools m2e
 
 * Bndtools m2e is built to run on Eclipse m2e 1.10.0 (m2e version used in Eclipse 2018-12) or later. So Bndtools m2e 5.0 may not run on older versions of Eclipse or Eclipse m2e.
+* **Maven Dependencies** repository appears in the Bndtools Repository view populated with all dependencies referenced from maven projects in the Eclipse workspace (if such exist).
+* **Maven Workspace** repository appears in the Bndtools Repository view populated with all artifacts produced by `bnd-maven-plugin` executions from maven projects in the Eclipse workspace (if such exist).
 
 ## Bnd
 
@@ -75,7 +77,7 @@ can provide helpful output.
 
 ## Bnd Maven Plugins
 
-* TBD
+* Improved handling/discovery of attached artifacts.
 
 ##  Bnd Gradle Plugins
 
