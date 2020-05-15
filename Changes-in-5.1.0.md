@@ -55,6 +55,7 @@
 
         -maven-release: sources;-sourcepath="${project.allsourcepath}"
 * Improved dependencies section in generated pom.xml by passing GAV information from the repositories through to the pom generator.
+* New `aQute.lib.memoize` package with support for memoizing Suppliers in several fashions.
 
 ## Bnd Command Line
 
@@ -73,7 +74,7 @@ can provide helpful output.
 
 ## Documentation
 
-* TBD
+* Minor improvements and doc pages for new features.
 
 ## Bnd Maven Plugins
 
