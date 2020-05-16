@@ -10,7 +10,7 @@
 * Fixed some baseline reporting errors
 * Beter visualizations of the repositories. Standardized icons & better error reporting.
 * `-generate` support. Plugins can be local projects
-* Bnd Pom Repositories got a menu action to copy the GAVs to make it easy to migrate tot he Maven Bnd Repository
+* Bnd Pom Repositories got a menu action to copy the GAVs to make it easy to migrate to the Maven Bnd Repository
 * Removed Build path page from New Project wizard to prevent confusion
 * Bnd Editor now can handle files outside the Eclipse workspace
 * Rewritten & much improved JAR Editor
