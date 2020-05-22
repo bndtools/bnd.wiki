@@ -6,9 +6,9 @@
 * A quick fix to add a dependency to `-buildpath` or `-testpath` based on the class name.
 * Find function in the JAR Editor
 * Paste is now working in the Bndtools explorer
-* Debug sources include -runfw and -runbundles bundles
+* Debug sources now include all `-runee`, `-runfw`, `-runpath` and `-runbundles` when launching in debug mode
 * Fixed some baseline reporting errors
-* Beter visualizations of the repositories. Standardized icons & better error reporting.
+* Better visualizations of the repositories. Standardized icons & better error reporting.
 * `-generate` support. Plugins can be local projects
 * Bnd Pom Repositories got a menu action to copy the GAVs to make it easy to migrate to the Maven Bnd Repository
 * Removed Build path page from New Project wizard to prevent confusion
