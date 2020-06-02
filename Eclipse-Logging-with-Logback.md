@@ -36,7 +36,7 @@ When using Eclipse with M2E a global logback config file can be used to provide 
   </configuration>
   ```
 
-- notice the `FILE` appender `FileNamePattern` references an existing system property which is unique for each workspace. This means the generated log file will also be within each workspace (as configured it will be at `${workspace_loc}/.metadata/.log-%i-back.log`)
+- notice the `FILE` appender `FileNamePattern` references an existing system property which is unique for each workspace. This means a generated log file will be contained in each workspace (as configured it will be at `${workspace_loc}/.metadata/.log-%i-back.log`)
 
 ### A few points
 
