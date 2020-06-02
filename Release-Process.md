@@ -248,6 +248,7 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
   baseurl: /releases/<version>
   ```
   replacing `<version>` for the actual version
+  
   **Note:** Make sure to leave `baseurl` unset in the `master` branch.
 * run `./build.sh`
 * copy the generated contents of `docs/_site` into a temporary location
