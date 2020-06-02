@@ -242,7 +242,8 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
 ### Adding bnd Release Documentation
 
 * Checkout the `next` branch.
-* Edit `docs/_config.yml` setting the properties:
+* `cd docs`
+* Edit `_config.yml` setting the properties:
   ```
   releasename: V1
   baseurl: /releases/V1
@@ -250,12 +251,10 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
   replacing `V1` for the actual version
   
   **Note:** Make sure to leave `baseurl` unset in the `master` branch.
-* Build the site using `bundle exec jekyll build`.
-    If you don't have the Ruby Gems installed, run `./build.sh` to install them and build the site.
-* Copy the generated contents of `docs/_site` into a temporary location.
-* Checkout the `master` branch.
-* Make a new folder `docs/releases/V1`.
-* Copy the generated contents in `docs/_site` to `docs/releases/V1`. Make sure to remove all non-`.html` files that are in the `docs/releases/V1` folder. Also remove the `docs/releases/V1/releases` folder.
-* `git add docs/releases/V1`
-* `git restore docs/_config.yml`
+* Build the site using `bundle exec jekyll build`. If you don't have the Ruby Gems installed, run `./build.sh` to install them and build the site.
+* Checkout the `master` branch. This will leave the generated contents in `_site` in place.
+* Make a new folder `releases/V1`.
+* Copy the generated contents in `_site` into the new `releases/V1` folder. Make sure to remove all non-`.html` files that are in the `releases/V1` folder. Also remove the `releases/V1/releases` folder.
+* `git add releases/V1`
+* `git restore _config.yml`
 * Commit and make a pull request.
