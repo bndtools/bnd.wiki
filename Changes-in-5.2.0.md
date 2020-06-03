@@ -10,7 +10,9 @@
 
 ## Bnd
 
-* TBD
+* Added support for OSGi R8 `Referenced` annotation.
+* Added new Memoize implementation which only memoizes once a Predicate has accepted the underlying Supplier's value.
+* Added unmodifiable List, Set, and Map implementations which work on Java 8 so we can enjoy the equivalent of the Java 9 Map.of, Set.of, and List.of style support.
 
 ## Bnd Command Line
 
