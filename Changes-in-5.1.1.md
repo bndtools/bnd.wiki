@@ -1,5 +1,11 @@
 # Bnd/Bndtools 5.1.1
 
+* This is a maintenance fix for Bnd/Bndtools 5.1.0.
+
+## Fixes since 5.1.0
+
+* [#4137](https://github.com/bndtools/bnd/issues/4137): bnd-resolver-maven-plugin fails to resolve with Java 15 project.
+
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
