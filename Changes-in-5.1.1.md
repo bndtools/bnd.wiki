@@ -7,6 +7,7 @@
 * [#4137](https://github.com/bndtools/bnd/issues/4137): bnd-resolver-maven-plugin fails to resolve with Java 15 project.
 * [#4139](https://github.com/bndtools/bnd/pull/4139): ee: update package/module list for upcoming java versions.
 * [#4144](https://github.com/bndtools/bnd/pull/4144): model: Update EE properties based upon introspection of the runtime.
+* [#4145](https://github.com/bndtools/bnd/pull/4145): mainclass: Version attributes must be of type Version.
 
 ## Bndtools
 
