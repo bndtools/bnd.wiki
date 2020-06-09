@@ -2,7 +2,7 @@
 
 ## Bndtools
 
-* TBD
+* Added an Insert sub menu Context menu in the Bnd Editor Source page editor. It allows the user to select a plugin from a menu and that is then inserted in the build.bnd file. (This only works in the `build.bnd` file). There are also sub menus for inserting an instruction example, a macro or a header.
 
 ## Bndtools m2e
 
