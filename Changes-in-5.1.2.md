@@ -4,6 +4,7 @@
 
 ## Fixes since 5.1.0
 
+* [#4230](https://github.com/bndtools/bnd/pull/4230): macro: Handle sorting empty lists.
 * [#4224](https://github.com/bndtools/bnd/pull/4224): java: Update classfile support for Java 15.
 * [#4204](https://github.com/bndtools/bnd/issues/4204): MavenBndRepository does not handle multiple snapshot URLs properly.
 * [#4191](https://github.com/bndtools/bnd/issues/4191): bndrun graphical editor cannot resolve when using Maven implicit repository.
