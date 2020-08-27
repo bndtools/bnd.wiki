@@ -2,7 +2,8 @@
 
 ## Bndtools
 
-* Added an Insert sub menu Context menu in the Bnd Editor Source page editor. It allows the user to select a plugin from a menu and that is then inserted in the build.bnd file. (This only works in the `build.bnd` file). There are also sub menus for inserting an instruction example, a macro or a header.
+* Added an Insert sub-menu Context menu in the Bnd Editor Source page editor. It allows the user to select a plugin from a menu and that is then inserted in the bnd file. There are also sub-menus for inserting an instruction example, a macro or a header.
+* Quick fixes no longer suggest adding a bundle to the build/test path if the _expanded_ class can already be found on the build/test path.
 
 ## Bndtools m2e
 
@@ -13,10 +14,11 @@
 * Added support for OSGi R8 `Referenced` annotation.
 * Added new Memoize implementation which only memoizes once a Predicate has accepted the underlying Supplier's value.
 * Added unmodifiable List, Set, and Map implementations which work on Java 8 so we can enjoy the equivalent of the Java 9 Map.of, Set.of, and List.of style support.
+* Macros now can parse parameters that are macros but whose expansion contains semicolons. These needed to be escaped. Each parameter is now parsed without expansion and then expanded separately.
 
 ## Bnd Command Line
 
-* TBD
+* Added a possibility to specify the test case to run with: `bnd test [options] <testclass[:method]...>`
 
 ## Documentation
 
