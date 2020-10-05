@@ -83,7 +83,7 @@ Build master and push:
 
 ```script
 $ git add .
-$ git commit -m "Prepare RC1 for V2"
+$ git commit -m "build: Start V2 stream"
 $ git tag -s V2.DEV
 $ ./gradlew clean :build :maven:deploy
 $ git push origin master V2.DEV
@@ -102,6 +102,8 @@ $ git checkout next
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
 
 ```script
+$ git add .
+$ git commit -m "Limit to Bnd Gradle plugin to V1 for V1 release"
 $ git tag -s V1.RC1
 $ git push --force origin next V1.RC1
 ```
