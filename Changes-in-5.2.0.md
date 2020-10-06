@@ -9,6 +9,7 @@
 * Long running resolve jobs can now be cancelled.
    * Upon cancellation, a log will be available that can be useful for debugging why the resolve is taking so long.
 * Workspace templates can now be parameterized (like project templates).
+* UI display of results from `biz.aQute.tester.junit-platform` now properly supports tests running in parallel.
 
 ## Bndtools m2e
 
