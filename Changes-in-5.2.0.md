@@ -3,8 +3,12 @@
 ## Bndtools
 
 * Added an Insert sub-menu Context menu in the Bnd Editor Source page editor. It allows the user to select a plugin from a menu and that is then inserted in the bnd file. There are also sub-menus for inserting an instruction example, a macro or a header.
-* Quick fixes no longer suggest adding a bundle to the build/test path if the _expanded_ class can already be found on the build/test path.
-* Long running resolve jobs can now be canceled.
+* Quick fix improvements:
+** Will no longer suggest adding a bundle to the build/test path if the _expanded_ class can already be found on the build/test path.
+** Support for suggestions in additional situations.
+* Long running resolve jobs can now be cancelled.
+** Upon cancellation, a log will be available that can be useful for debugging why the resolve is taking so long.
+* Workspace templates can now be parameterized (like project templates).
 
 ## Bndtools m2e
 
@@ -24,6 +28,10 @@
 * DS support for factory components is improved. For factory components, we now emit an `osgi.service` capability for
 `ComponentFactory` with the `component.factory` attribute set. We no longer emit an `osgi.service` capability for any service which can be provided by an instance of the factory component. For references to `ComponentFactory`, we now emit an `osgi.service` requirement for `ComponentFactory` only if the `target` element of the `Reference` annotation is specified. The `filter` directive of the emitted `osgi.service` requirement for `ComponentFactory` will include the target filter expression.
 * Fixed handling of `-namesection` instruction to properly create Name sections in the generated manifest.
+* `biz.aQute.tester.junit-platform` improvements:
+** Support for pluggable test listeners - services registered under the `TestExecutionListener` interface will be invoked during test execution.
+** Support for filtering tests using `tester.names` while in continuous mode.
+** Support for changing the `tester.names` filter dynamically and re-running tests interactively via the Gogo shell.
 
 ## Bnd Command Line
 
