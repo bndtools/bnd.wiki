@@ -25,7 +25,7 @@
 * Fix sort macro support to handle empty lists.
 * New `biz.aQute.bnd.ant` artifact to hold Bnd Ant tasks. This artifact depends on the `biz.aQute.bndlib` and `ant` artifacts.
 * Java 15 class file support added.
-* Bnd will now [import `java.*` packages][1] _if_ the bundle requires Java 11, or later, or if the bundle imports the `org.osgi.framework` package at a version >= 1.9. The importing of `java.*` packages can be disabled with the instruction `-noimportjava: true`. 
+* Bnd will now [import `java.*` packages][1] _if_ the bundle either requires Java 11, or later, or imports the `org.osgi.framework` package at a version >= 1.9. The importing of `java.*` packages can be disabled with the instruction `-noimportjava: true`. 
 * DS support for factory components is improved. For factory components, we now emit an `osgi.service` capability for
 `ComponentFactory` with the `component.factory` attribute set. We no longer emit an `osgi.service` capability for any service which can be provided by an instance of the factory component. For references to `ComponentFactory`, we now emit an `osgi.service` requirement for `ComponentFactory` only if the `target` element of the `Reference` annotation is specified. The `filter` directive of the emitted `osgi.service` requirement for `ComponentFactory` will include the target filter expression.
 * Fixed handling of `-namesection` instruction to properly create Name sections in the generated manifest.
