@@ -18,7 +18,7 @@
 
 ## Documentation
 
-* TBD
+* Documented [-maven-dependencies](https://bnd.bndtools.org/instructions/maven-dependencies.html) and [-maven-scope](https://bnd.bndtools.org/instructions/maven-scope.html) instructions which add `<dependency>` information to the generated [pom](https://bnd.bndtools.org/instructions/pom.html). These instructions have been supported since 4.2.0 but were not documented.
 
 ## Bnd Maven Plugins
 
