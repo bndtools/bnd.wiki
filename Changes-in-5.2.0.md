@@ -47,6 +47,7 @@
 
 ## Bnd Maven Plugins
 
+* The Bnd Maven plugins require a minimum of Maven 3.1.1.
 * Warn if `Test-Cases` manifest header is empty when building test jars.
 * Add `releaseversions` configuration option to bnd-baseline-maven-plugin. If the `releaseversions` configuration option is set to `true`, then, when searching for a baseline version using a version range, non-release versions like `alpha`, `beta`, `milestone`, and `rc` are not considered.
 * If the maven project property `project.build.outputTimestamp` is set, then `bnd-maven-plugin` automatically configures the Bnd instructions for reproducible builds if the instructions are not otherwise set.
@@ -61,7 +62,7 @@
 
 ##  Bnd Gradle Plugins
 
-* The Bnd Gradle plugins now require a minimum of Gradle 5.1 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
+* The Bnd Gradle plugins require a minimum of Gradle 5.1 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
 * The `archiveClassifier` property of the Bundle task is used in the generated `Bundle-SymbolicName` value. 
 * The `bnd` property of the Bundle task can now accept `Provider<? extends CharSequence>` arguments which provides much more flexible configuration as the actual instruction are computed at task execution time.
 
