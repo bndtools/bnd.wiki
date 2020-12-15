@@ -22,7 +22,7 @@
 
 ## Bnd Maven Plugins
 
-* TBD
+* The Bnd Maven plugins now require a minimum of Maven 3.1.1.
 
 ##  Bnd Gradle Plugins
 
