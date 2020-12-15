@@ -22,11 +22,11 @@
 
 ## Bnd Maven Plugins
 
-* The Bnd Maven plugins now require a minimum of Maven 3.1.1.
+* The Bnd Maven plugins require a minimum of Maven 3.1.1.
 
 ##  Bnd Gradle Plugins
 
-* The Bnd Gradle plugins now require a minimum of Gradle 5.3 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
+* The Bnd Gradle plugins require a minimum of Gradle 5.3 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
 
 ## Backward compatibility
 
