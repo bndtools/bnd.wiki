@@ -61,7 +61,7 @@
 
 ##  Bnd Gradle Plugins
 
-* The Bnd Gradle plugins now require a minimum of Gradle 5.1 for Java 8 to Java 12 and Gradle 6.0 for Java 13.
+* The Bnd Gradle plugins now require a minimum of Gradle 5.1 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
 * The `archiveClassifier` property of the Bundle task is used in the generated `Bundle-SymbolicName` value. 
 * The `bnd` property of the Bundle task can now accept `Provider<? extends CharSequence>` arguments which provides much more flexible configuration as the actual instruction are computed at task execution time.
 
