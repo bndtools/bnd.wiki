@@ -26,7 +26,7 @@
 
 ##  Bnd Gradle Plugins
 
-* The Bnd Gradle plugins require a minimum of Gradle 5.3 for Java 8 to Java 12, Gradle 6.0 for Java 13, and Gradle 6.3 for Java 14 to Java 15.
+* The Bnd Gradle plugins require a minimum of Gradle 5.3 for Java 8 to Java 12, Gradle 6.0 for Java 13, Gradle 6.3 for Java 14, and Gradle 6.7 for Java 15.
 
 ## Backward compatibility
 
