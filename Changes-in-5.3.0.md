@@ -23,6 +23,7 @@
 ## Bnd Maven Plugins
 
 * The Bnd Maven plugins require a minimum of Maven 3.1.1.
+* The -runee inference has been updated to use the `java.specification.version` system property instead of the `java.version` system property when inferring the EE.
 
 ##  Bnd Gradle Plugins
 
