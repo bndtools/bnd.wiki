@@ -14,10 +14,6 @@
 * A "pin" option is added to the BndTools Explorer view.
 * When editing a bnd file, hovering over a macro will show the expansion of the macro.
 
-## Bndtools m2e
-
-* TBD
-
 ## Bnd
 
 * Properly creates the `bnd.hashes` element for bundles in your workspace (enables workspace bundles to be suggested by QuickFix processor).
