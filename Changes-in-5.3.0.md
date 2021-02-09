@@ -2,7 +2,15 @@
 
 ## Bndtools
 
-* TBD
+* The resolver now gives some (imperfect) feedback on progress during the resolution process.
+* The context-sensitive launching for OSGi JUnit tests now works better - in particular, it will now properly launch test methods that have parameters.
+* Fixes/improvements for the quick fix processor:
+   * The versioning policy is now configurable via the Bndtools preferences page for the workspace. You can set it to use either "earliest" (no version attribute) or "latest" (`version=latest`) when adding bundles to the `-buildpath` or `-testpath`.
+   * Suggestions will now also include classes that belong to your own projects' bundles (previously these were omitted due to a bug).
+   * Fixed a stack overflow bug on self-referential types (eg, `class MyClass<T extends MyClass<T>> {}`).
+   * Added handling for a few more cases of errors caused by missing types.
+* Better error reporting for misconfigured bnd workspaces (eg, missing `bnd.bnd` file in a project, missing `cnf`, etc).
+* Fixed a bug where non-bundle jars were sometimes listed twice in the repository view.
 
 ## Bndtools m2e
 
@@ -10,7 +18,7 @@
 
 ## Bnd
 
-* TBD
+* Properly creates the `bnd.hashes` element for bundles in your workspace (enables workspace bundles to be suggested by QuickFix processor).
 
 ## Bnd Command Line
 
