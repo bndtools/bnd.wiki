@@ -29,6 +29,10 @@
 * `bndversion` macro is added which returns the version of Bnd.
 * Improved class loading for Bnd plugins.
 * `aarch64` is now recognized for Apple Silicon Macs.
+* Fixed `-include` from remote locations on workspace level (e.g. build.bnd or ext/*.bnd)
+* Added different strategies to `-findproviders` macro
+* Release of javadoc and source artifacts can now be forced for local releases with the a `force` attribute for `-maven-release`
+* Documented the signing feature for artifacts of the `-maven-release` instruction
 
 ## Documentation
 
