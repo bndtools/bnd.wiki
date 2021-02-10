@@ -16,7 +16,7 @@
 
 ## Bnd
 
-* Properly creates the `bnd.hashes` element for bundles in your workspace (enables workspace bundles to be suggested by QuickFix processor).
+* Properly creates the `bnd.hashes` attribute in-memory for bundles in your workspace (enables workspace bundles to be suggested by QuickFix processor).
 * Update the EE models to make sure the `java.` packages are available to the resolver when resolving bundles which import `java.` packages.
 * Numerous fixes and improvements for resolving.
 * Emit service capabilities for DS Factory Components.
