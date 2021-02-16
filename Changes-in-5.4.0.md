@@ -22,7 +22,7 @@
 
 ## Bnd Maven Plugins
 
-* TBD
+* The Bnd Maven plugins now require a minimum of Maven 3.3.9. This was changed from Maven 3.1.1 in the last release.
 
 ##  Bnd Gradle Plugins
 
@@ -32,7 +32,7 @@
 
 * Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
 * The Bnd Gradle plugins no longer work on versions of Gradle less than 5.3.
-* The Bnd Maven plugins require a minimum of Maven 3.1.1.
+* The Bnd Maven plugins require a minimum of Maven 3.3.9.
 
 ## Known Issues
 
