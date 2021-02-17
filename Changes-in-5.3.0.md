@@ -23,16 +23,13 @@
 * The `-export-apiguardian` instruction now processes `package-info.class`.
 * Several thread-safety fixes.
 * Fixed handling of ZIP file extra field support.
-* The `MavenBndRepository` can be configured to release javadoc and sources artifacts to the local repo.
-* The `MavenBndRepository` can be configured to GPG sign artifacts when released.
+* The `MavenBndRepository` can be configured to release javadoc and sources artifacts to the local repo using the `force` attribute on the [`-maven-release` instruction](https://bnd.bndtools.org/instructions/maven-release.html).
+* The `MavenBndRepository` can be configured to GPG sign artifacts when released using the `sign` clause on the [`-maven-release` instruction](https://bnd.bndtools.org/instructions/maven-release.html).
 * The `findproviders` macro has been extended to enable control over whether the workspace is searched for providers.
 * `bndversion` macro is added which returns the version of Bnd.
 * Improved class loading for Bnd plugins.
 * `aarch64` is now recognized for Apple Silicon Macs.
 * Fixed `-include` from remote locations on workspace level (e.g. build.bnd or ext/*.bnd)
-* Added different strategies to `-findproviders` macro
-* Release of javadoc and source artifacts can now be forced for local releases with the a `force` attribute for `-maven-release`
-* Documented the signing feature for artifacts of the `-maven-release` instruction
 
 ## Documentation
 
