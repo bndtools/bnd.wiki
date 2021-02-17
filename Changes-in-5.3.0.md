@@ -20,33 +20,33 @@
 * Update the EE models to make sure the `java.` packages are available to the resolver when resolving bundles which import `java.` packages.
 * Numerous fixes and improvements for resolving.
 * Emit service capabilities for DS Factory Components.
-* The `-export-apiguardian` instruction now processes `package-info.class`.
+* The [`-export-apiguardian`](https://bnd.bndtools.org/instructions/export-apiguardian.html) instruction now processes `package-info.class`.
 * Several thread-safety fixes.
 * Fixed handling of ZIP file extra field support.
-* The `MavenBndRepository` can be configured to release javadoc and sources artifacts to the local repo using the `force` attribute on the [`-maven-release` instruction](https://bnd.bndtools.org/instructions/maven-release.html).
-* The `MavenBndRepository` can be configured to GPG sign artifacts when released using the `sign` clause on the [`-maven-release` instruction](https://bnd.bndtools.org/instructions/maven-release.html).
-* The `findproviders` macro has been extended to enable control over whether the workspace is searched for providers.
-* `bndversion` macro is added which returns the version of Bnd.
+* The [`MavenBndRepository`](https://bnd.bndtools.org/plugins/maven.html) can be configured to release javadoc and sources artifacts to the local repo using the `force` attribute on the [`-maven-release`](https://bnd.bndtools.org/instructions/maven-release.html) instruction.
+* The [`MavenBndRepository`](https://bnd.bndtools.org/plugins/maven.html) can be configured to GPG sign artifacts when released using the `sign` clause on the [`-maven-release`](https://bnd.bndtools.org/instructions/maven-release.html) instruction.
+* The [`findproviders`](https://bnd.bndtools.org/macros/findproviders.html) macro has been extended to enable control over whether the workspace is searched for providers.
+* [`bndversion`](https://bnd.bndtools.org/macros/bndversion.html) macro is added which returns the version of Bnd.
 * Improved class loading for Bnd plugins.
-* `aarch64` is now recognized for Apple Silicon Macs.
-* Fixed `-include` from remote locations on workspace level (e.g. build.bnd or ext/*.bnd)
+* Processor `aarch64` is now recognized for Apple Silicon Macs.
+* Fixed [`-include`](https://bnd.bndtools.org/instructions/include.html) from remote locations on workspace level (e.g. `cnf/build.bnd` or `cnf/ext/*.bnd`).
 
 ## Documentation
 
-* Documented [-maven-dependencies](https://bnd.bndtools.org/instructions/maven-dependencies.html) and [-maven-scope](https://bnd.bndtools.org/instructions/maven-scope.html) instructions which add `<dependency>` information to the generated [pom](https://bnd.bndtools.org/instructions/pom.html). These instructions have been supported since 4.2.0 but were not documented.
-* The `-dsannotations-options` instruction `inherit` option documentation is expanded.
+* Documented [`-maven-dependencies`](https://bnd.bndtools.org/instructions/maven-dependencies.html) and [`-maven-scope`](https://bnd.bndtools.org/instructions/maven-scope.html) instructions which add `<dependency>` information to the generated [pom](https://bnd.bndtools.org/instructions/pom.html). These instructions have been supported since 4.2.0 but were not documented.
+* The [`-dsannotations-options`](https://bnd.bndtools.org/instructions/dsannotations-options.html) instruction `inherit` option documentation is expanded.
 
 ## Bnd Maven Plugins
 
 * The Bnd Maven plugins require a minimum of Maven 3.1.1.
-* The -runee inference has been updated to use the `java.specification.version` system property instead of the `java.version` system property when inferring the EE.
+* The [`-runee`](https://bnd.bndtools.org/instructions/runee.html) inference has been updated to use the `java.specification.version` system property instead of the `java.version` system property when inferring the EE.
 
 ##  Bnd Gradle Plugins
 
 * The Bnd Gradle plugins require a minimum of Gradle 5.3 for Java 8 to Java 12, Gradle 6.0 for Java 13, Gradle 6.3 for Java 14, and Gradle 6.7 for Java 15.
 * Replaced use of Gradle API which has been deprecated and scheduled for removal in a future version of Gradle.
-* For Bnd Workspace support, the `test` task inputs now include the `jar` task outputs of the projects named in the `-dependson` Bnd instruction. This means test cases can rely upon the jars built by the `-dependson` projects.
-* Added `resultsDirectory` property to `TestOSGiTask` task type.
+* For Bnd Workspace support, the `test` task inputs now include the `jar` task outputs of the projects named in the [`-dependson`](https://bnd.bndtools.org/instructions/dependson.html) Bnd instruction. This means test cases can rely upon the jars built by the [`-dependson`](https://bnd.bndtools.org/instructions/dependson.html) projects.
+* Added [`resultsDirectory`](https://github.com/bndtools/bnd/tree/master/biz.aQute.bnd.gradle#resultsdirectory) property to [`TestOSGiTask`](https://github.com/bndtools/bnd/tree/master/biz.aQute.bnd.gradle#create-a-task-of-the-testosgi-type) task type.
 
 ## Backward compatibility
 
