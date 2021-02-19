@@ -30,6 +30,7 @@
 * Improved class loading for Bnd plugins.
 * Processor `aarch64` is now recognized for Apple Silicon Macs.
 * Fixed [`-include`](https://bnd.bndtools.org/instructions/include.html) from remote locations on workspace level (e.g. `cnf/build.bnd` or `cnf/ext/*.bnd`).
+* Added `STATIC` and `INNER` query types to the [`classes`](https://bnd.bndtools.org/macros/classes.html) macro. 
 
 ## Documentation
 
