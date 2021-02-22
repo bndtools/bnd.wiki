@@ -187,18 +187,6 @@ $ bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/
 
 The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. Make sure not to remove any of the previous releases.
 
-### JCenter
-
-We release to JCenter through Bintray. Using the `jfrog` [command](https://jfrog.com/getcli/), you can download the release to your workstation with:
-
-```script
-jfrog rt download --exclusions "libs-release-local/biz/aQute/bnd/biz.aQute.remote.test.*/*" "libs-release-local/*/V1/*"
-```
-
-The `jfrog` command can then be used to upload the release to the `bnd` Bintray account for publication to JCenter. Ask BJ for the details.
-
-??? Not even sure this is necessary as the release to Maven Central may "bleed" through into the JCenter view of the artifacts. 
-
 ### Publish to Gradle Plugin portal
 
 In the `biz.aQute.bnd.gradle` project, there is a `publish.gradle` script which can publish the Bnd Gradle plugins to the Gradle Plugin portal once the `biz.aQute.bnd.gradle` artifacts are available from Maven Central. Review the instruction in the comments at the head of the `publish.gradle` script for the process to publish.
