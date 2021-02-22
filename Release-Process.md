@@ -26,7 +26,7 @@ This is a description of the release process. This process can currently be exec
 
 ## Binary Repos
 
-The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). JFROG supports the following repos:
+The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). We use the following repos:
 
 | Repository              | Description                                           |
 |-------------------------|-------------------------------------------------------|
@@ -35,6 +35,8 @@ The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.i
 | [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version and prior versions |
 | [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
 | [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) | A virtual P2 repository on the `libs-snapshot-local` latest `master` builds|
+| [bnd-build](https://bndtools.jfrog.io/bndtools/bnd-build/) | A maven repository providing certain build dependencies including the Eclipse version used to compile Bndtools|
+| [bnd-test-p2](https://bndtools.jfrog.io/bndtools/bnd-test-p2/) | A virtual P2 repository used in testing P2 repository support in the build|
 
 The `update-*` virtual P2 repository configurations must be updated for each release to reference the proper version of the `org.bndtools.p2` artifact which contains the P2 repository contents.
 
