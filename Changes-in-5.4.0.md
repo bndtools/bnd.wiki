@@ -2,11 +2,11 @@
 
 ## Bndtools
 
-* TBD
+* Bndtools is built to run on Eclipse 2020-06 (4.16) or later. This was changed from Eclipse 2018-12 (4.10) in the last release. So Bndtools 5.4 may not run on older versions of Eclipse.
 
 ## Bndtools m2e
 
-* TBD
+* Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. This was changed from Eclipse m2e 1.10.0 in the last release. So Bndtools m2e 5.4 may not run on older versions of Eclipse m2e.
 
 ## Bnd
 
@@ -30,7 +30,8 @@
 
 ## Backward compatibility
 
-* Bndtools is built to run on Eclipse 2018-12 or later. So Bndtools 5.0 may not run on older versions of Eclipse.
+* Bndtools is built to run on Eclipse 2020-06 (4.16) or later. So Bndtools 5.4 may not run on older versions of Eclipse.
+* Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. So Bndtools m2e 5.4 may not run on older versions of Eclipse m2e.
 * The Bnd Gradle plugins no longer work on versions of Gradle less than 5.3.
 * The Bnd Maven plugins require a minimum of Maven 3.3.9.
 
