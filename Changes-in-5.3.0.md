@@ -56,6 +56,7 @@
 
 ## Known Issues
 
+* [#4574](https://github.com/bndtools/bnd/issues/4574) An NPE in the Bndtools JarEditor. This can be worked around by deleting the hidden `BndtoolsJAREditorTempFiles` project and restarting Eclipse. 
 * On more recent versions of Eclipse, there is a problem with the undo history for the Bnd editor on `.bnd` and `.bndrun` files ([#4433](https://github.com/bndtools/bnd/issues/4433)).
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
