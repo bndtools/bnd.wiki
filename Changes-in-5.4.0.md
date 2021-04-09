@@ -26,14 +26,16 @@
 
 ##  Bnd Gradle Plugins
 
-* TBD.
+* The Bnd Gradle plugins and tasks now support Gradle 7.
+* The Bnd Gradle plugins and tasks underwent a large update to modernize their implementations and prepare for Gradle 7 and newer Gradle idioms. Most all Bnd Gradle task properties are now Gradle Properties and should generally by set using an assignment in your build script. So, using the `Export` task as an example, set the `exporter` property with `exporter = 'my.exporter'` rather than `exporter 'my.exporter'`. With the change to use Gradle Properties, the latter example is no longer possible as Gradle expects an `exporter(String)` method which does not exist. So you may need to update your build scripts to use assignment for setting task properties.
 
 ## Backward compatibility
 
 * Bndtools is built to run on Eclipse 2020-06 (4.16) or later. So Bndtools 5.4 may not run on older versions of Eclipse.
 * Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. So Bndtools m2e 5.4 may not run on older versions of Eclipse m2e.
-* The Bnd Gradle plugins no longer work on versions of Gradle less than 5.3.
 * The Bnd Maven plugins require a minimum of Maven 3.3.9.
+* The Bnd Gradle plugins no longer work on versions of Gradle less than 5.3.
+* The Bnd Gradle plugins and tasks underwent a large update to modernize their implementations and prepare for Gradle 7 and newer Gradle idioms. Most all Bnd Gradle task properties are now Gradle Properties and should generally by set using an assignment in your build script. So, using the `Export` task as an example, set the `exporter` property with `exporter = 'my.exporter'` rather than `exporter 'my.exporter'`. With the change to use Gradle Properties, the latter example is no longer possible as Gradle expects an `exporter(String)` method which does not exist. So you may need to update your build scripts to use assignment for setting task properties.
 
 ## Known Issues
 
