@@ -15,6 +15,7 @@ The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org>
 * [5.0.0](Changes-in-5.0.0)
 * [4.3.1](Changes-in-4.3.1)
 * [4.3.0](Changes-in-4.3.0)
+* [4.2.1](Changes-in-4.2.1)
 * [4.2.0](Changes-in-4.2.0)
 * [4.1.0](Changes-in-4.1.0)
 * [4.0.0](Changes-in-4.0.0)
