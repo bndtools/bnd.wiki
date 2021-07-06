@@ -10,7 +10,7 @@
 
 ## Bnd
 
-* property naming prefix in `cnf/ext/*.bnd` changes - If an property name is already declared elsewhere, the file name will now be used as a namespace. In previous versions it has been used as a prefix. Before `-plugin:` in `cnf/ext/text.bnd` became `test.-plugin:`, now it will be `-plugin.test:`.
+* property naming prefix in `cnf/ext/*.bnd` changes - If an property name is already declared elsewhere, the file name will now be used as a namespace. In previous versions it has been used as a prefix. Before `-plugin` in `cnf/ext/text.bnd` became `test.-plugin`, now it will be `-plugin.test`.
 
 ## Bnd Command Line
 
