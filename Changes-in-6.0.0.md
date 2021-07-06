@@ -35,7 +35,7 @@
   * `Export.destinationDir` is replaced by `Export.destinationDirectory`.
   * `Index.destinationDir` is replaced by `Index.destinationDirectory`.
   * `TestOSGi.resultsDir` is replaced by `TestOSGi.resultsDirectory`.
-* Gradle is deprecating the convention concept and plugins need to move to use extension before Gradle 8.
+* [Gradle is deprecating the convention concept](https://github.com/gradle/gradle/issues/3425) and plugins need to move to use extensions before Gradle 8.
   * `BndPluginConvention` is deprecated and replaced by `BndPluginExtension`.
     * The `bnd()`, `bndis()`, `bndMerge()`, `bndProcess()`, and `bndUnprocessed()` methods in `BndPluginConvention` should no longer be used and build scripts should be updated to use the equivalent methods, `get()`, `is()`, `merge()`, `process()`, and `unprocessed()`, in `BndPluginExtension`. For example `bnd.get('property')` replaces `bnd('property')`.
   * `BundleTaskConvention` is deprecated and replaced by `BundleTaskExtention`.
