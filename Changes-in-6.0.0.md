@@ -35,11 +35,11 @@
   * `Export.destinationDir` is replaced by `Export.destinationDirectory`.
   * `Index.destinationDir` is replaced by `Index.destinationDirectory`.
   * `TestOSGi.resultsDir` is replaced by `TestOSGi.resultsDirectory`.
-* [Gradle is deprecating the convention concept](https://github.com/gradle/gradle/issues/3425) and plugins need to move to use extensions before Gradle 8.
-  * `BndPluginConvention` is deprecated and replaced by `BndPluginExtension`.
-    * The `bnd()`, `bndis()`, `bndMerge()`, `bndProcess()`, and `bndUnprocessed()` methods in `BndPluginConvention` should no longer be used and build scripts should be updated to use the equivalent methods, `get()`, `is()`, `merge()`, `process()`, and `unprocessed()`, in `BndPluginExtension`. For example `bnd.get('property')` replaces `bnd('property')`.
-  * `BundleTaskConvention` is deprecated and replaced by `BundleTaskExtention`.
-    * The properties of the convention should not longer be used and build script should be updated to use the equivalent properties in the `bundle` extension. For example, `bundle { bndfile = file('bnd.bnd') }` replaces `bndfile = file('bnd.bnd')`.
+* [Gradle is deprecating the convention concept](https://github.com/gradle/gradle/issues/3425) and build scripts need to move to use the replacement extensions before Gradle 8.
+  * `BndPluginConvention` is now deprecated and replaced by `BndPluginExtension`.
+    * The `bnd()`, `bndis()`, `bndMerge()`, `bndProcess()`, and `bndUnprocessed()` methods in `BndPluginConvention` should no longer be used and build scripts should be updated to use the equivalent methods, `get()`, `is()`, `merge()`, `process()`, and `unprocessed()`, in the `bnd` extension. For example `bnd.get('property')` replaces `bnd('property')`.
+  * `BundleTaskConvention` is now deprecated and replaced by `BundleTaskExtention`.
+    * The properties of the convention should no longer be used and build scripts should be updated to use the equivalent properties in the `bundle` extension. For example, `bundle { bndfile = file('bnd.bnd') }` replaces `bndfile = file('bnd.bnd')`.
 * The Bnd Gradle plugins require a minimum of Gradle 6.7 for Java 8 to Java 15, and Gradle 7.0 for Java 16.
 
 ## Backward compatibility
