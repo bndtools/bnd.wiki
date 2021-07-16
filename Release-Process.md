@@ -79,8 +79,9 @@ $ git branch --force next master
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
 * Update `maven/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
-* Update `biz.aQute.bnd.gradle/README.md`, replace V1 to V2.
-* Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__ ` property in it to V2.
+* Update `gradle-plugins/README.md`, replace V1 to V2.
+* Update `gradle-plugins/gradle.properties`from `project_version: V1-SNAPSHOT` to `project_version: V2-SNAPSHOT`.
+* Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__` property in it to V2.
 
 Build master and push:
 
@@ -89,6 +90,7 @@ $ git add .
 $ git commit -m "build: Start V2 stream"
 $ git tag -s V2.DEV
 $ ./gradlew clean :build :maven:deploy
+$ ./gradlew :gradle-plugins:clean :gradle-plugins:build :gradle-plugins:publish
 $ git push origin master V2.DEV
 ```
 
@@ -103,6 +105,7 @@ $ git checkout next
 ```
 
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
+* Update `gradle-plugins/gradle.properties`:  Set `bnd_version: V1+` (V1 without the micro part). This locks down to the current version of the Bnd version for testing.
 
 ```script
 $ git add .
@@ -140,6 +143,7 @@ $ git shortlog V1.DEV..next --no-merges
 
 * Uncomment the `#-snapshot:` in `cnf/build.bnd` so that `-snapshot:` is in the file.
 * Remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>` in `maven/pom.xml`.
+* Remove `-SNAPSHOT` from `project_version: V1-SNAPSHOT` in `gradle-plugins/gradle.properties`.
 
 ```script
 $ git add .
@@ -189,6 +193,8 @@ $ bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/
 The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. Make sure not to remove any of the previous releases.
 
 ### Publish to Gradle Plugin portal
+
+** This section is out of date **
 
 In the `biz.aQute.bnd.gradle` project, there is a `publish.gradle` script which can publish the Bnd Gradle plugins to the Gradle Plugin portal once the `biz.aQute.bnd.gradle` artifacts are available from Maven Central. Review the instruction in the comments at the head of the `publish.gradle` script for the process to publish.
 
