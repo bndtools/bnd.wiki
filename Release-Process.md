@@ -105,7 +105,6 @@ $ git checkout next
 ```
 
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
-* Update `gradle-plugins/gradle.properties`:  Set `bnd_version: V1+` (V1 without the micro part). This locks down to the current version of the Bnd version for testing.
 
 ```script
 $ git add .
@@ -141,9 +140,9 @@ $ git shortlog V1.DEV..next --no-merges
 
 ## Release
 
-* Uncomment the `#-snapshot:` in `cnf/build.bnd` so that `-snapshot:` is in the file.
-* Remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>` in `maven/pom.xml`.
-* Remove `-SNAPSHOT` from `project_version: V1-SNAPSHOT` in `gradle-plugins/gradle.properties`.
+* Update `cnf/build.bnd` to uncomment `#-snapshot:` so that `-snapshot:` is in the file.
+* Update `maven/pom.xml` to remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>`.
+* Update `gradle-plugins/gradle.properties` to remove `-SNAPSHOT` from `project_version: V1-SNAPSHOT`.
 
 ```script
 $ git add .
