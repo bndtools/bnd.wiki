@@ -16,6 +16,7 @@
 * [Selectors](https://bnd.bndtools.org/chapters/820-instructions.html#selector) in instructions now support the `o` optional flag. If the selector ends with `:o`, then the selector is marked optional. This means that when Bnd might warn about unused selectors, it will not warn that an optional selector is unused.
 * The [`-runjdb`](https://bnd.bndtools.org/instructions/runjdb.html) instruction is updated to support a `host:port` value for the `-agentlib:jdwp=transport=dt_socket` `address` option.
 * The `githead` macro has been updated to understand git worktrees.
+* Added support for the new features in the forthcoming OSGi Declarative Services 1.5 specification from the OSGi Working Group at Eclipse.
 
 ## Bnd Command Line
 
