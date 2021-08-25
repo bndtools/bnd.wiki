@@ -12,6 +12,7 @@
 
 * Property naming prefix in `cnf/ext/*.bnd` changes - If an property name is already declared elsewhere, the file name will now be used as a namespace. In previous versions it has been used as a prefix. Before `-plugin` in `cnf/ext/test.bnd` became `test.-plugin`, now it will be `-plugin.test`.
 * A number of previously deprecated types and members have been removed. So code using these will need updates.
+* [Selectors](https://bnd.bndtools.org/chapters/820-instructions.html#selector) in instructions now support the `o` optional flag. If the selector ends with `:o`, then the selector is marked optional. This means that when Bnd might warn about unused selectors, it will not warn that an optional selector is unused.
 
 ## Bnd Command Line
 
