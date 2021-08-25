@@ -15,6 +15,7 @@
 * A number of previously deprecated types and members have been removed. So code using these will need updates.
 * [Selectors](https://bnd.bndtools.org/chapters/820-instructions.html#selector) in instructions now support the `o` optional flag. If the selector ends with `:o`, then the selector is marked optional. This means that when Bnd might warn about unused selectors, it will not warn that an optional selector is unused.
 * The [`-runjdb`](https://bnd.bndtools.org/instructions/runjdb.html) instruction is updated to support a `host:port` value for the `-agentlib:jdwp=transport=dt_socket` `address` option.
+* The `githead` macro has been updated to understand git worktrees.
 
 ## Bnd Command Line
 
