@@ -7,6 +7,7 @@
 ## Bndtools m2e
 
 * Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. This was changed from Eclipse m2e 1.10.0 in the last release. So Bndtools m2e 6.0 may not run on older versions of Eclipse m2e.
+* A build loop was fixed where Bndtools m2e could loop rebuilding the jar.
 
 ## Bnd
 
