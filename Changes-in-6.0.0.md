@@ -17,6 +17,7 @@
 * The [`-runjdb`](https://bnd.bndtools.org/instructions/runjdb.html) instruction is updated to support a `host:port` value for the `-agentlib:jdwp=transport=dt_socket` `address` option.
 * The `githead` macro has been updated to understand git worktrees.
 * Added support for the new features in the forthcoming OSGi Declarative Services 1.5 specification from the OSGi Working Group at Eclipse.
+* Baselining fixes were added so that CLASS retention annotation changes are MICRO bumps, inserted super classes and super interfaces are now properly handled, and `BaselineIgnore` is now supported on `package-info`.
 
 ## Bnd Command Line
 
