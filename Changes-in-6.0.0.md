@@ -45,9 +45,11 @@
 * [Gradle is deprecating the convention concept](https://github.com/gradle/gradle/issues/3425) and build scripts need to move to use the replacement extensions before Gradle 8.
   * `BndPluginExtension` replaces the now deprecated `BndPluginConvention`.
     * The `bnd()`, `bndis()`, `bndMerge()`, `bndProcess()`, and `bndUnprocessed()` methods in `BndPluginConvention` should no longer be used and build scripts should be updated to use the equivalent methods, `get()`, `is()`, `merge()`, `process()`, and `unprocessed()`, in the `bnd` extension. For example `bnd.get('property')` replaces `bnd('property')`.
+    * `BndPluginConvention` will be removed in a future version of the Bnd Gradle plugins.
   * `BundleTaskExtention` replaces the now deprecated `BundleTaskConvention`.
     * The properties of the convention should no longer be used and build scripts should be updated to use the equivalent properties in the `bundle` extension. For example, `bundle { bndfile = file('bnd.bnd') }` replaces `bndfile = file('bnd.bnd')`.
     * Kotlin DSL support is provided for the `BundleTaskExtention` in the `Bundle` task as well as the `jar` task when the `biz.aQute.bnd.builder` plugin is applied.
+    * `BundleTaskConvention` will be removed in a future version of the Bnd Gradle plugins.
 * The Bnd Gradle plugins require a minimum of Gradle 6.7 for Java 8 to Java 15, and Gradle 7.0 for Java 16.
 
 ## Backward compatibility
