@@ -50,6 +50,7 @@
     * The properties of the convention should no longer be used and build scripts should be updated to use the equivalent properties in the `bundle` extension. For example, `bundle { bndfile = file('bnd.bnd') }` replaces `bndfile = file('bnd.bnd')`.
     * Kotlin DSL support is provided for the `BundleTaskExtention` in the `Bundle` task as well as the `jar` task when the `biz.aQute.bnd.builder` plugin is applied.
     * `BundleTaskConvention` will be removed in a future version of the Bnd Gradle plugins.
+* The tasks using `bndrun` files can now infer values for `-runee` and `-runrequires` when they are not specified. The `-runee` value is based upon the target Java version of the `compileJava` task and the `-runrequires` value is based upon the Bundle-SymbolicName values of the artifacts in the `archives` configuration which is generally the artifact(s) built by the `jar` task.
 * The Bnd Gradle plugins require a minimum of Gradle 6.7 for Java 8 to Java 15, and Gradle 7.0 for Java 16.
 
 ## Backward compatibility
