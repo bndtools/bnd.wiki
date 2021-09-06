@@ -18,6 +18,7 @@
 * The `githead` macro has been updated to understand git worktrees.
 * Added support for the new features in the forthcoming OSGi Declarative Services 1.5 specification from the OSGi Working Group at Eclipse.
 * Baselining fixes were added so that CLASS retention annotation changes are MICRO bumps, inserted super classes and super interfaces are now properly handled, and `BaselineIgnore` is now supported on `package-info`.
+* BndPomRepository - By setting `dependencyManagement=true` the repository nowconsiders the dependencyManagement of a pom as well.
 
 ## Bnd Command Line
 
