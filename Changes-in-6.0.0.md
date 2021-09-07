@@ -31,6 +31,7 @@
 ## Bnd Maven Plugins
 
 * The Bnd Maven plugins now require a minimum of Maven 3.3.9. This was changed from Maven 3.1.1 in the last release.
+* The Bnd Maven plugin can be configured to skip the processing of missing or empty output directories. Use the configuration properties `skipIfEmpty` to enable this mode. This helps configure the `bnd-maven-plugin` in a parent pom without requiring all projects to emit bundles and works in conjunction with the `maven-jar-plugin`'s property of the same name (`skipIfEmpty`). It also enables projects to produce test artifacts without requiring a main sources or artifact.
 
 ##  Bnd Gradle Plugins
 
