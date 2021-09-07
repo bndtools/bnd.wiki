@@ -67,13 +67,13 @@ At the big day when the last RCx has been approved, the `next` branch is adjuste
 Make sure `master` is fully committed and it builds properly.
 
 ```script
-$ git checkout master
-$ git pull
+git checkout master
+git pull
 ```
 Set `next` branch to state of `master` branch.
 
 ```script
-$ git branch --force next master
+git branch --force next master
 ```
 
 * In `cnf/build.bnd` change `base.version` to V2.
@@ -86,12 +86,12 @@ $ git branch --force next master
 Build master and push:
 
 ```script
-$ git add .
-$ git commit -m "build: Start V2 stream"
-$ git tag -s V2.DEV
-$ ./gradlew clean :build :maven:deploy
-$ ./gradlew :gradle-plugins:clean :gradle-plugins:build :gradle-plugins:publish
-$ git push origin master V2.DEV
+git add .
+git commit -m "build: Start V2 stream"
+git tag -s V2.DEV
+./gradlew clean :build :maven:deploy
+./gradlew :gradle-plugins:clean :gradle-plugins:build :gradle-plugins:publish
+git push origin master V2.DEV
 ```
 
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
@@ -101,16 +101,16 @@ $ git push origin master V2.DEV
 Prepare the `next` branch.
 
 ```script
-$ git checkout next
+git checkout next
 ```
 
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
 
 ```script
-$ git add .
-$ git commit -m "Limit to Bnd Gradle plugin to V1 for V1 release"
-$ git tag -s V1.RC1
-$ git push --force origin next V1.RC1
+git add .
+git commit -m "Limit to Bnd Gradle plugin to V1 for V1 release"
+git tag -s V1.RC1
+git push --force origin next V1.RC1
 ```
 
 * Update JFROG for RC builds. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V1-SNAPSHOT/org.bndtools.p2-V1-SNAPSHOT.jar!`.
@@ -118,7 +118,7 @@ $ git push --force origin next V1.RC1
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
 
 ```script
-$ git shortlog V1.DEV..next --no-merges
+git shortlog V1.DEV..next --no-merges
 ```
 
 ## RC2...
@@ -126,16 +126,16 @@ $ git shortlog V1.DEV..next --no-merges
 When there are changes on `master` that should be incorporated on the next release candidate they should be cherry picked on `next`. 
 
 ```script
-$ git checkout next
-$ git cherry-pick ...
-$ git tag -s V1.RCx
-$ git push origin next V1.RCx
+git checkout next
+git cherry-pick ...
+git tag -s V1.RCx
+git push origin next V1.RCx
 ```
 
 * Verify that that the Wiki changes are updated
 
 ```script
-$ git shortlog V1.DEV..next --no-merges
+git shortlog V1.DEV..next --no-merges
 ```
 
 ## Release
@@ -145,10 +145,10 @@ $ git shortlog V1.DEV..next --no-merges
 * Update `gradle-plugins/gradle.properties` to remove `-SNAPSHOT` from `bnd_version: V1-SNAPSHOT`.
 
 ```script
-$ git add .
-$ git commit -m "Release V1"
-$ git tag -s V1.REL
-$ git push origin next V1.REL
+git add .
+git commit -m "Release V1"
+git tag -s V1.REL
+git push origin next V1.REL
 ```
 
 After the push, the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
@@ -174,13 +174,13 @@ We need to create a branch in the <https://github.com/bndtools/workspace> repo w
 The next step is to sign and publish the release on Maven Central.
 
 ```script
-$ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
+bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /V1/ --xclude /biz.aQute.remote.test. 
 ```
 
 The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example, assuming the environment variables `REPOSITORY_USERNAME` and `REPOSITORY_PASSWORD` are set to your OSS Nexus Sonatype credentials,:
 
 ```script
-$ bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key BE767295 --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /6.0.0/ --xclude /biz.aQute.remote.test. 
+bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key BE767295 --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /6.0.0/ --xclude /biz.aQute.remote.test. 
 ```
 
 * Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
