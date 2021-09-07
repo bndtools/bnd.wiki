@@ -53,6 +53,7 @@
     * Kotlin DSL support is provided for the `BundleTaskExtention` in the `Bundle` task as well as the `jar` task when the `biz.aQute.bnd.builder` plugin is applied.
     * `BundleTaskConvention` will be removed in a future version of the Bnd Gradle plugins.
 * The tasks using `bndrun` files can now infer values for `-runee` and `-runrequires` when they are not specified. The `-runee` value is based upon the target Java version of the `compileJava` task and the `-runrequires` value is based upon the Bundle-SymbolicName values of the artifacts in the `archives` configuration which is generally the artifact(s) built by the `jar` task. This is similar to the behavior of the Bnd Maven plugins.
+* The `Bndrun` and `TestOSGi` task types now have a `javaLauncher` property, [like the `Test` task type](https://docs.gradle.org/6.7/javadoc/org/gradle/api/tasks/testing/Test.html#getJavaLauncher--), which can be used to specify the java executable to be used for the task.
 * The Bnd Gradle plugins require a minimum of Gradle 6.7 for Java 8 to Java 15, and Gradle 7.0 for Java 16.
 
 ## Backward compatibility
