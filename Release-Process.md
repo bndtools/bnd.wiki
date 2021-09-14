@@ -30,7 +30,7 @@ The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.i
 
 | Repository              | Description                                           |
 |-------------------------|-------------------------------------------------------|
-| [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/)    | Official bnd binary releases                          |
+| [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/)    | Bnd binary releases                          |
 | [libs-snapshot-local](https://bndtools.jfrog.io/bndtools/libs-snapshot-local/) | Continuous integration of all snapshots binaries |
 | [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version and prior versions |
 | [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
@@ -104,17 +104,21 @@ Prepare the `next` branch.
 git checkout next
 ```
 
-* Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin to build.
+In the paragraphs below, `RC1` can be any desired Maven version qualifier.
+
+* Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin used to build.
+* Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
+* Update `maven/pom.xml` to replace `-SNAPSHOT` with `-RC1` in `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
+* Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
 ```script
 git add .
-git commit -m "Limit to Bnd Gradle plugin to V1 for V1 release"
+git commit -m "build: Build Release V1.RC1"
 git tag -s V1.RC1
 git push --force origin next V1.RC1
 ```
 
-* Update JFROG for RC builds. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V1-SNAPSHOT/org.bndtools.p2-V1-SNAPSHOT.jar!`.
-
+* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`.
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
 
 ```script
@@ -128,10 +132,20 @@ When there are changes on `master` that should be incorporated on the next relea
 ```script
 git checkout next
 git cherry-pick ...
-git tag -s V1.RCx
-git push origin next V1.RCx
 ```
 
+* Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
+* Update `maven/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
+* Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
+
+```script
+git add .
+git commit -m "build: Build Release V1.RC2"
+git tag -s V1.RC2
+git push origin next V1.RC2
+```
+
+* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`.
 * Verify that that the Wiki changes are updated
 
 ```script
@@ -140,13 +154,13 @@ git shortlog V1.DEV..next --no-merges
 
 ## Release
 
-* Update `cnf/build.bnd` to uncomment `#-snapshot:` so that `-snapshot:` is in the file.
-* Update `maven/pom.xml` to remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>`.
-* Update `gradle-plugins/gradle.properties` to remove `-SNAPSHOT` from `bnd_version: V1-SNAPSHOT`.
+* Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
+* Update `maven/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
+* Update `gradle-plugins/gradle.properties` to remove `-RC1` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
 ```script
 git add .
-git commit -m "Release V1"
+git commit -m "build: Build Release V1"
 git tag -s V1.REL
 git push origin next V1.REL
 ```
