@@ -118,7 +118,8 @@ git tag -s V1.RC1
 git push --force origin next V1.RC1
 ```
 
-* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`.
+* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`. Make sure to remove all of the previous releases.
+
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
 
 ```script
@@ -145,7 +146,7 @@ git tag -s V1.RC2
 git push origin next V1.RC2
 ```
 
-* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`.
+* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`. Make sure not to remove any of the previous V1 RC releases.
 * Verify that that the Wiki changes are updated
 
 ```script
