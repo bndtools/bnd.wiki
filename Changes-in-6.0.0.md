@@ -19,6 +19,26 @@
 * Added support for the new features in the forthcoming OSGi Declarative Services 1.5 specification from the OSGi Working Group at Eclipse.
 * Baselining fixes were added so that CLASS retention annotation changes are MICRO bumps, inserted super classes and super interfaces are now properly handled, and `BaselineIgnore` is now supported on `package-info`.
 * BndPomRepository - By setting `dependencyManagement=true`, the repository now considers the `dependencyManagement` of a pom as well.
+* Support for  'libraries' were added with the `-library` instruction. Libraries are bundles that can carry a workspace, project, or bndrun file plus any additional (binary) resources like for example a repository content. If a library is selected, it is expanded in the bundle cache and the appropriate bnd is included. Library bundles are stored in repositories or on the file system. See [-library](https://bnd.bndtools.org/instructions/library.html)
+* Abstract plugins. In the `-plugin` instruction, normally  a concrete class is specified as the key. However, it is now also possible to specify an interface. Bundles in the repository can provide an external  plugin that is matched against this interface. See [-plugin](https://bnd.bndtools.org/instructions/plugin.html)
+* Internally the bnd Workspace, Projects, and repositories now have a centralized event model that will make.
+* Changed Start Level RuntimeHandler to use a Synchronous Bundle  Listener due to a race condition.
+* Updated generate. 
+  * Multiple clauses using the same output conflicted.
+    Changed to prepare the steps so directory clean happens
+    before all steps.
+  * Using plain maven JARs had a cast problem with versions.
+    Now supports bnd.info namespace for versions and
+    properly coerces the version to a bnd version.
+  * A JAR without a main class in the manifest can now be used.
+    If the JAR had no Main-Class, an error was reported. Now
+    the `classpath` option is first passed. If there is no
+    Main-Class in the manifest but the `classpath` is set
+    then we try the command anyway.
+* Many deadlocks with project building resolved
+* OBR Exporter of bndrun files to Repository XML, [read more](https://bnd.bndtools.org/plugins/obrexporter.html)
+* [AspectJ plugin](https://bnd.bndtools.org/plugins/aspectj.html)
+
 
 ## Bnd Command Line
 
