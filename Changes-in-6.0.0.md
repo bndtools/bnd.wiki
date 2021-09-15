@@ -3,6 +3,12 @@
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2020-06 (4.16) or later. This was changed from Eclipse 2018-12 (4.10) in the last release. So Bndtools 6.0 may not run on older versions of Eclipse.
+* Bndtools OSGi JUnit launches running in continuous mode will now relaunch indefinitely. In earlier versions, there was a bug where the test process' console would be closed after MAX_TEST_RUNS (a user-configurable JUnit GUI option that defaults to 10), even though the process continued to run and could not be shut down.
+* More Quick Fix suggestions:
+   * Unknown cast expression if the mismatch is caused by a missing supertype (eg, `C extends B extends A`, compiler can't verify a downcast from `A` to `C` if `B` is not on the classpath).
+   * Unknown throwable classes caused by a missing supertype (eg, if `C extends B extends Throwable`, the compiler can't verify a catch (`C`) clause if `B` is not on the classpath).
+   * Unhandled exception errors caused by a missing supertype (eg, if `C extends B extends RuntimeException` and `B` is not on the path, then the compiler will treat methods that declare `throws C` to be surrounded with a try/catch).  
+   * "Discouraged access" warnings when the classes might be exported by another bundle.
 
 ## Bndtools m2e
 
@@ -38,7 +44,7 @@
 * Many deadlocks with project building resolved
 * OBR Exporter of bndrun files to Repository XML, [read more](https://bnd.bndtools.org/plugins/obrexporter.html)
 * [AspectJ plugin](https://bnd.bndtools.org/plugins/aspectj.html)
-
+* The JUnit Platform tester bundle will now only output status about skipped/aborted tests if the `tester.trace` property is set.
 
 ## Bnd Command Line
 
