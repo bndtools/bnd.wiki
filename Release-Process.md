@@ -78,7 +78,7 @@ git branch --force next master
 
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
-* Update `maven/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
+* Update `maven/bnd-parent-plugin/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
 * Update `gradle-plugins/README.md`, replace V1 to V2.
 * Update `gradle-plugins/gradle.properties`from `bnd_version: V1-SNAPSHOT` to `bnd_version: V2-SNAPSHOT`.
 * Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__` property in it to V2.
@@ -108,7 +108,7 @@ In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
 * Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin used to build.
 * Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
-* Update `maven/pom.xml` to replace `-SNAPSHOT` with `-RC1` in `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
+* Update `maven/bnd-parent-plugin/pom.xml` to replace `-SNAPSHOT` with `-RC1` in `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
 ```script
@@ -136,7 +136,7 @@ git cherry-pick ...
 ```
 
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
-* Update `maven/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
+* Update `maven/bnd-parent-plugin/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
 
 ```script
@@ -156,7 +156,7 @@ git shortlog V1.DEV..next --no-merges
 ## Release
 
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
-* Update `maven/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
+* Update `maven/bnd-parent-plugin/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
 * Update `gradle-plugins/gradle.properties` to remove `-RC1` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
 ```script
