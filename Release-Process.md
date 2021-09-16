@@ -164,8 +164,8 @@ git shortlog V1.DEV..next --no-merges
 ```script
 git add .
 git commit -m "build: Build Release V1"
-git tag -s V1.REL
-git push origin next V1.REL
+git tag -s V1
+git push origin next V1
 ```
 
 After the push, the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
@@ -174,7 +174,7 @@ After the push, the release will be built and released into the [libs-release-lo
 
 ### GitHub Release
 
-Go to `https://github.com/bndtools/bnd/releases/tag/V1.REL` and create a GitHub Release for the `V1.REL` tag. Set the release title to 
+Go to `https://github.com/bndtools/bnd/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to 
 
 `Bnd/Bndtools V1`
 
@@ -252,7 +252,7 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
     https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit
 
 * Verify the supported platforms and Eclipse releases.
-* Update the version number to V1.REL
+* Update the version number to V1
 
 ### Adding bnd Release Documentation
 
