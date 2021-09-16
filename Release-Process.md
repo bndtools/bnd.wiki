@@ -33,7 +33,7 @@ The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.i
 | [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/)    | Bnd binary releases                          |
 | [libs-snapshot-local](https://bndtools.jfrog.io/bndtools/libs-snapshot-local/) | Continuous integration of all snapshots binaries |
 | [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) |  A virtual P2 repository on the `libs-release-local` latest version and prior versions |
-| [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-snapshot-local` latest release candidate |
+| [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) |  A virtual P2 repository on the `libs-release-local` latest release candidates |
 | [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) | A virtual P2 repository on the `libs-snapshot-local` latest `master` builds|
 | [bnd-build](https://bndtools.jfrog.io/bndtools/bnd-build/) | A maven repository providing certain build dependencies including the Eclipse version used to compile Bndtools|
 | [bnd-test-p2](https://bndtools.jfrog.io/bndtools/bnd-test-p2/) | A virtual P2 repository used in testing P2 repository support in the build|
