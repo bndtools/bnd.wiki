@@ -89,8 +89,10 @@ Build master and push:
 git add .
 git commit -m "build: Start V2 stream"
 git tag -s V2.DEV
-./gradlew clean :build :maven:deploy
-./gradlew :gradle-plugins:clean :gradle-plugins:build :gradle-plugins:publish
+./gradlew clean :gradle-plugins:clean
+./gradlew :build :maven:deploy
+./gradlew :gradle-plugins:build
+./gradlew :gradle-plugins:publish
 git push origin master V2.DEV
 ```
 
