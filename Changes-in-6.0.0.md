@@ -44,6 +44,7 @@
 * OBR Exporter of bndrun files to Repository XML, [read more](https://bnd.bndtools.org/plugins/obrexporter.html)
 * [AspectJ plugin](https://bnd.bndtools.org/plugins/aspectj.html)
 * The JUnit Platform tester bundle will now only output status about skipped/aborted tests if the `tester.trace` property is set.
+* Support for Java 17 class file format.
 
 ## Bnd Command Line
 
