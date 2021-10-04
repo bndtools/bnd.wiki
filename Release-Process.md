@@ -210,11 +210,15 @@ The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 reposi
 
 ### Publish to Gradle Plugin portal
 
-** This section is out of date **
+After the release is available in Maven Central, checkout the `next` branch at the `V1` tag. Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. Then clean, build and run the `publishPlugins` task to publish the plugins.
 
-In the `biz.aQute.bnd.gradle` project, there is a `publish.gradle` script which can publish the Bnd Gradle plugins to the Gradle Plugin portal once the `biz.aQute.bnd.gradle` artifacts are available from Maven Central. Review the instruction in the comments at the head of the `publish.gradle` script for the process to publish.
-
-You will need to have credentials to publish to the Gradle Plugin portal for the Bnd Gradle plugin names. See <https://plugins.gradle.org/docs/submit> for information on how to get and store your credentials so the `publish.gradle` script can use them.
+```script
+git checkout next
+cd gradle-plugins/biz.aQute.bnd.gradle
+../gradlew clean
+../gradlew build
+../gradlew publishPlugins
+```
 
 ### Master branch baselining
 
