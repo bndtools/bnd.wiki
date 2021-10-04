@@ -197,7 +197,7 @@ bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ si
 The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example, assuming the environment variables `REPOSITORY_USERNAME` and `REPOSITORY_PASSWORD` are set to your OSS Nexus Sonatype credentials,:
 
 ```script
-bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key BE767295 --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /6.0.0/ --xclude /biz.aQute.remote.test. 
+bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 59CF9EAC --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include /6.0.0/ --xclude /biz.aQute.remote.test. 
 ```
 
 * Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
