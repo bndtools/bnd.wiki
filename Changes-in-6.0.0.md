@@ -14,6 +14,8 @@
 
 * Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. This was changed from Eclipse m2e 1.10.0 in the last release. So Bndtools m2e 6.0 may not run on older versions of Eclipse m2e.
 * A build loop was fixed where Bndtools m2e could loop rebuilding the jar.
+* It is now possible to use the "Bnd Native Launcher" launch type from within Bndtools m2e.
+* *Regression*: a bug was introduced in this version with launching under m2e. In older versions of Bndtools, you could right-click anywhere on a project with a `bnd-testing-maven-plugin` and the `Bnd OSGi Test Launcher (JUnit)` launch shortcut would be available (similarly for the `bnd-run-maven-plugin` and the `Bnd OSGi Run Launcher`). In 6.0.0, these shortcuts are only available if you right-click directly on the project's `.bndrun` file. This bug has been fixed in the development stream of Bnd and so the issue should be resolved in the next release (whether that be 6.0.1 or 6.1.0).
 
 ## Bnd
 
