@@ -1,5 +1,7 @@
 # Bnd/Bndtools 6.0.0
 
+See the [Release](https://github.com/bndtools/bnd#release) section of the README for where to find Bnd/Bndtools.
+
 ## Bndtools
 
 * Bndtools is built to run on Eclipse 2020-06 (4.16) or later. This was changed from Eclipse 2018-12 (4.10) in the last release. So Bndtools 6.0 may not run on older versions of Eclipse.
