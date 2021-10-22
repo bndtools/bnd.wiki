@@ -4,11 +4,11 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools
 
-* TBD.
+* Fixed undo functionality for Bnd and Bndrun text editor views.
 
 ## Bndtools m2e
 
-* TBD.
+* Fixed context launching regression in 6.0.0 (In versions prior to 6.0.0, you could launch a test/run configured using the bnd maven plugins by right-clicking anywhere on the project. In 6.0.0 there was a regression and this functionality was lost - you have to right-click on the `.bndrun` file itself to get the Bnd launcher menu items.)
 
 ## Bnd
 
