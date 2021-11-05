@@ -13,7 +13,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bnd
 
 * New `vcompare`, `vmax`, and `vmin` macros for version comparison.
-* The `biz.aQute.bndlib`, `biz.aQute.repository`, and `biz.aQute.resolve` artifacts were changed to no longer include OSGi API packages. Their poms have the proper dependencies so that these jar work properly in maven and gradle builds where transitive dependencies in poms are followed. But if you use these jars in a Bnd Workspace build, you may need to update your `-buildpath` to include these dependencies to build properly.
+* The `biz.aQute.bndlib`, `biz.aQute.repository`, and `biz.aQute.resolve` artifacts were changed to no longer include OSGi API packages. Their poms have the proper dependencies so that these jars work properly in maven and gradle builds where transitive dependencies in poms are followed. But if you use these jars in a Bnd Workspace build, you may need to update your `-buildpath` to include the necessary OSGi dependencies to build properly.
 * The ProjectLauncher `executable()` method now properly handles merged `-includeresource` instructions which means that exports will include resources from the merged `-includeresource` instructions.
 * `-includeresource` now supports `flatten` and `rename` directives when unrolling a jar.
 
