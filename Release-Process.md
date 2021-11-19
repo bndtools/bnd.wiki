@@ -90,9 +90,10 @@ git add .
 git commit -m "build: Start V2 stream"
 git tag -s V2.DEV
 ./gradlew clean :gradle-plugins:clean
-./gradlew :build :maven:deploy
+./mvnw --file=maven clean
+./gradlew :build
 ./gradlew :gradle-plugins:build
-./gradlew :gradle-plugins:publish
+./mvnw --file=maven install
 git push origin master V2.DEV
 ```
 
@@ -108,7 +109,7 @@ git checkout next
 
 In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
-* Update `gradle.properties`:  Set `bnd_plugin=biz.aQute.bnd:biz.aQute.bnd.gradle:V1+` (V1 without the micro part). This locks down to the current version of the Gradle plugin used to build.
+* Update `gradle.properties`:  Set `bnd_version=[V1-RC,V2)`. For example, `bnd_version=[6.1.0-RC,6.2)`. This locks down to the current version of the Gradle plugin used to build. `RC` is used without a following number.
 * Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
 * Update `maven/bnd-parent-plugin/pom.xml` to replace `-SNAPSHOT` with `-RC1` in `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
