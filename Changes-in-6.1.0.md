@@ -35,6 +35,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ##  Bnd Gradle Plugins
 
 * The tasks for the `biz.aQute.bnd.builder` plugin for non-Bnd Workspace builds can now be configured via the new `properties` property to work with Gradle's Configuration Cache.
+* Fixed regression where the `bnd_cnf` property was not processed.
 
 ## Backward compatibility
 
