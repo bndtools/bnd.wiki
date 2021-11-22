@@ -31,11 +31,13 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 * The `bnd-process-tests` goal is now disabled when the system property `maven.test.skip` is set to `true`.
 * Values set for `Bundle-SymbolicName` and `Fragment-Host` are no longer overridden in the `bnd-process-tests` goal.
+* The `-include` instruction in bndrun files can now reference maven properties. This allows the maven properties to influence the included files.
 
 ##  Bnd Gradle Plugins
 
 * The tasks for the `biz.aQute.bnd.builder` plugin for non-Bnd Workspace builds can now be configured via the new `properties` property to work with Gradle's Configuration Cache.
 * Fixed regression where the `bnd_cnf` property was not processed.
+* The `-include` instruction in bndrun files can now reference gradle properties. This allows the gradle properties to influence the included files.
 
 ## Backward compatibility
 
