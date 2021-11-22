@@ -16,10 +16,11 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * The `biz.aQute.bndlib`, `biz.aQute.repository`, and `biz.aQute.resolve` artifacts were changed to no longer include OSGi API packages. Their poms have the proper dependencies so that these jars work properly in maven and gradle builds where transitive dependencies in poms are followed. But if you use these jars in a Bnd Workspace build, you may need to update your `-buildpath` to include the necessary OSGi dependencies to build properly.
 * The ProjectLauncher `executable()` method now properly handles merged `-includeresource` instructions which means that exports will include resources from the merged `-includeresource` instructions.
 * `-includeresource` now supports `flatten` and `rename` directives when unrolling a jar.
+* The `Jar` class was fixed to reduce memory consumption when reading a jar file from an InputStream.
 
 ## Bnd Command Line
 
-* TBD.
+* None.
 
 ## Documentation
 
@@ -29,6 +30,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bnd Maven Plugins
 
 * The `bnd-process-tests` goal is now disabled when the system property `maven.test.skip` is set to `true`.
+* Values set for `Bundle-SymbolicName` and `Fragment-Host` are no longer overridden in the `bnd-process-tests` goal.
 
 ##  Bnd Gradle Plugins
 
@@ -36,6 +38,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Backward compatibility
 
+* The `biz.aQute.bndlib`, `biz.aQute.repository`, and `biz.aQute.resolve` artifacts were changed to no longer include OSGi API packages. Their poms have the proper dependencies so that these jars work properly in maven and gradle builds where transitive dependencies in poms are followed. But if you use these jars in a Bnd Workspace build, you may need to update your `-buildpath` to include the necessary OSGi dependencies to build properly.
 * Bndtools is built to run on Eclipse 2020-06 (4.16) or later. So Bndtools may not run on older versions of Eclipse.
 * Bndtools m2e is built to run on Eclipse m2e 1.16.0 or later. So Bndtools m2e  may not run on older versions of Eclipse m2e.
 * The Bnd Maven plugins require a minimum of Maven 3.3.9.
