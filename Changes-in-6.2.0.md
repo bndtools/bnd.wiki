@@ -12,7 +12,10 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd
 
-* TBD
+* Connection Settings will now match simple names, like host names, for server authentication credentials.
+* Improved error message for processing Declarative Services `Reference` annotation on methods. Some build-time weaving actions seem to relocate the constructor to a generated method before Bnd processes the annotations.
+* New `write` methods on `Resource` to support writing directly to files.
+* Fixed handling when using pom-packaging poms as resources for the maven repositories.
 
 ## Bnd Command Line
 
@@ -20,11 +23,11 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Documentation
 
-* TBD
+* Fixed documentation for `-include` instruction to properly state the overwrite behavior as implemented in the code.
 
 ## Bnd Maven Plugins
 
-* TBD
+* New support in bnd-maven-plugin to allow it to replace executions of maven-jar-plugin to perform the jar packaging in projects while handling the Bnd instructions.
 
 ##  Bnd Gradle Plugins
 
