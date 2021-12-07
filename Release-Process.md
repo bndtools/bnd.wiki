@@ -211,7 +211,7 @@ The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 reposi
 
 ### Publish to Gradle Plugin portal
 
-After the release is available in Maven Central, checkout the `next` branch at the `V1` tag. Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. Then clean, build and run the `publishPlugins` task to publish the plugins.
+After the release is available in Maven Central, checkout the `next` branch at the `V1` tag. Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. Then clean, build and run the `publishPlugins` task to publish the plugins. Make sure to use Java 17 as the build JDK.
 
 ```script
 git checkout next
