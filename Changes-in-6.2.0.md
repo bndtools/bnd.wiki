@@ -8,7 +8,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools m2e
 
-* TBD
+* The Repository view now lists all project (such as test and other classifier) artifacts rather than just main artifact.
 
 ## Bnd
 
