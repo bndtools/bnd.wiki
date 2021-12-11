@@ -16,6 +16,9 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * Improved error message for processing Declarative Services `Reference` annotation on methods. Some build-time weaving actions seem to relocate the constructor to a generated method before Bnd processes the annotations.
 * New `write` methods on `Resource` to support writing directly to files.
 * Fixed handling when using pom-packaging poms as resources for the maven repositories.
+* Improve SPI generator warnings of the type `osgi.serviceloader capability found with no 'register:' directive...`:
+  * make it more informative by specifying the descriptor file in question.
+  * only report the warning when both `register:` directive *and* the descriptor file are missing.
 
 ## Bnd Command Line
 
