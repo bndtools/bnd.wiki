@@ -4,7 +4,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools
 
-* TBD
+* Updated classpath container to detect changes in file last modified time of elements.
 
 ## Bndtools m2e
 
@@ -19,10 +19,16 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * Improve SPI generator warnings of the type `osgi.serviceloader capability found with no 'register:' directive...`:
   * make it more informative by specifying the descriptor file in question.
   * only report the warning when both `register:` directive *and* the descriptor file are missing.
+* Build reproducibility improvements were made by consistently cross-platform sorting files processed from directories.
+* Updated locking to use a central ReentrantReadWriteLock in the Workspace object. The lock is now used by Bndtools replacing its ReentrantLock.
+* Added `DropWhile` and `TakeWhile` support for Java Streams on Java 8.
+* `-jpms-moduleinfo` instruction now supports multiple `access` values.
+* `-export` instruction learns new `targetDir` and `template` attributes.
+* Bnd now supports "external" plugins.
 
 ## Bnd Command Line
 
-* TBD
+* New `buildtool` command.
 
 ## Documentation
 
@@ -30,11 +36,13 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd Maven Plugins
 
-* New support in bnd-maven-plugin to allow it to replace executions of maven-jar-plugin to perform the jar packaging in projects while handling the Bnd instructions.
+* New support in `bnd-maven-plugin` to allow it to replace executions of `maven-jar-plugin` to perform the `jar` packaging in projects while handling the Bnd instructions.
+* Defined new properties to configure `diffignores` and `diffpackages` for `bnd-baseline-maven-plugin`.
+* `bnd-baseline-maven-plugin` output for baseline issues has been updated.
 
 ##  Bnd Gradle Plugins
 
-* TBD
+* `Baseline` task output for baseline issues has been updated.
 
 ## Backward compatibility
 
