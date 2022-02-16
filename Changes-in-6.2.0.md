@@ -25,6 +25,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * `-jpms-moduleinfo` instruction now supports multiple `access` values.
 * `-export` instruction learns new `targetDir` and `template` attributes.
 * Bnd now supports "external" plugins.
+* The `-reproducible` instruction now accepts values for the timestamp of jar entries. It accepts the same values as the Maven `project.build.outputTimestamp` property.
 
 ## Bnd Command Line
 
@@ -37,6 +38,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bnd Maven Plugins
 
 * New support in `bnd-maven-plugin` to allow it to replace executions of `maven-jar-plugin` to perform the `jar` packaging in projects while handling the Bnd instructions.
+* The new `jar` packaging goals of `bnd-maven-plugin` support the Maven `project.build.outputTimestamp` property for reproducible builds.
 * Defined new properties to configure `diffignores` and `diffpackages` for `bnd-baseline-maven-plugin`.
 * `bnd-baseline-maven-plugin` output for baseline issues has been updated.
 
