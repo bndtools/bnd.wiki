@@ -160,7 +160,7 @@ git shortlog V1.DEV..next --no-merges
 
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
 * Update `maven/bnd-parent-plugin/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
-* Update `gradle-plugins/gradle.properties` to remove `-RC1` in `bnd_version: V1-RCx`: `bnd_version: V1`.
+* Update `gradle-plugins/gradle.properties` to remove `-RCx` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
 ```script
 git add .
