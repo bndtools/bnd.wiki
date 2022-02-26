@@ -240,6 +240,8 @@ Create a YouTrack bug report to update the version. See https://youtrack.jetbrai
 
 ### Brew
 
+*** _Brew seems to automatically handle updating the formula when a new version in published to Maven Central!_
+
 You need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
 
 ```script
