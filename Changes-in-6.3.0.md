@@ -19,8 +19,8 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
   * `-includeresource`
 * The `-privatepackage` instruction is now also a [merged](https://bnd.bndtools.org/chapters/820-instructions.html) instruction.
 * The path instructions, such as `-buildpath`, `-testpath`, and `-runbundles`, which already support decoration, now include unused literals.
-* Unused literal inclusion [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now allows the decoration to add additional entries to the beginning or the end of the decorated item.
-* Instruction [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now support removal of attributes and non-overwriting of attributes. Prefixing the attribute name with `!` means removal. Prefixing the attribute name with `~` means do not overwrite an existing attribute value.
+* Unused literal inclusion in [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now allows the decoration to add additional entries to the beginning or the end of the decorated item.
+* Instruction [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now supports removal of attributes and non-overwriting of attributes. Prefixing the attribute name with `!` means removal. Prefixing the attribute name with `~` means do not overwrite an existing attribute value.
 
 ## Bnd Command Line
 
