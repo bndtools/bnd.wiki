@@ -4,7 +4,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools
 
-* TBD
+* Bndtools "Bnd Bundle Path" class path container now supports negation in the `packages` attribute of `-buildpath` and `-testpath` clauses. Negated packages are marked `NON_ACCESSIBLE` in Eclipse.
 
 ## Bndtools m2e
 
@@ -12,7 +12,15 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd
 
-* TBD
+* Bnd adds [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) support, with unused literal inclusion, for the following instructions:
+  * `-conditionalpackage`
+  * `-privatepackage`
+  * `-includepackage`
+  * `-includeresource`
+* The `-privatepackage` instruction is now also a [merged](https://bnd.bndtools.org/chapters/820-instructions.html) instruction.
+* The path instructions, such as `-buildpath`, `-testpath`, and `-runbundles`, which already support decoration, now include unused literals.
+* Unused literal inclusion [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now allows the decoration to add additional entries to the beginning or the end of the decorated item.
+* Instruction [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now support removal of attributes and non-overwriting of attributes. Prefixing the attribute name with `!` means removal. Prefixing the attribute name with `~` means do not overwrite an existing attribute value.
 
 ## Bnd Command Line
 
@@ -20,7 +28,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Documentation
 
-* TBD
+* The styling of the documentation has added a search bar and indication of when macros and instructions are in effect.
 
 ## Bnd Maven Plugins
 
