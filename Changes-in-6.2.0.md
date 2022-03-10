@@ -56,6 +56,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Known Issues
 
+* Bndtools m2e does not decorate packages when using the new `jar` and `test-jar` goals of the `bnd-maven-plugin`. This is fixed for the next release by https://github.com/bndtools/bnd/pull/5161/commits/d3ca757bcb3339c60b73eadeaa056ee9bc29f85f.
 * Eclipse m2e has a bug which can result in [build looping](https://github.com/eclipse-m2e/m2e-core/issues/123). If you experience this, update Eclipse m2e to 1.18.2 or later which seems to have fixed the issue.
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
