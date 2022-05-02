@@ -28,7 +28,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * The `AnalyzerPlugin`s and `VerifierPlugin`s now have an invocation ordering which can be influenced by the plugin implementation.
 * For Java 1.1, the ee name is changed to `JRE`.
 * Adds `ServiceCapability` Annotation as convenient Method to create osgi.service capability to `biz.aQute.bnd.annotation` bundle
-* `Callable` registered with `main.thread` property can now run repeatedly if return code is `198`
+* `Callable` registered with `main.thread` property will not stop the `Launcher` if the return code is `198`.
 
 ## Bnd Command Line
 
