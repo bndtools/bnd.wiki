@@ -5,10 +5,12 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bndtools
 
 * Bndtools "Bnd Bundle Path" class path container now supports negation in the `packages` attribute of `-buildpath` and `-testpath` clauses. Negated packages are marked `NON_ACCESSIBLE` in Eclipse.
+* Bndtools class path container updated for better fidelity. For compilation, when using `version=latest` or `version=snapshot` a project's output folders are used for source code only and the bundle is used for compilation. For runtime, when using `version=latest` or `version=snapshot` a project's output folders are no longer included. These changed provide better fidelity since a bundle may contain more or less classes/resources than the project's output folders. The classes in a bundle may be transformed and can be different than the classes in a project's output folders. 
+* When hovering over a macro name in a bnd editor, the hover view will show the decorated value of the macro.
 
 ## Bndtools m2e
 
-* TBD
+* Fixes to package decoration when using the new packaging goals of `bnd-maven-plugin`.
 
 ## Bnd
 
@@ -21,10 +23,14 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * The path instructions, such as `-buildpath`, `-testpath`, and `-runbundles`, which already support decoration, now include unused literals.
 * Unused literal inclusion in [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now allows the decoration to add additional entries to the beginning or the end of the decorated item.
 * Instruction [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now supports removal of attributes and non-overwriting of attributes. Prefixing the attribute name with `!` means removal. Prefixing the attribute name with `~` means do not overwrite an existing attribute value.
+* Fixes to support the [Eclipse Transformer](https://github.com/eclipse/transformer) project's Bnd Analyzer and Verifier plugins. The re-analyze code path was fixed to properly reset the analyzer and analyze the content again.
+* The external plugin handler was enhanced to support external plugins implementing the `Plugin` and `RegistryPlugin` interfaces.
+* The `AnalyzerPlugin`s and `VerifierPlugin`s now have an invocation ordering which can be influenced by the plugin implementation.
+* For Java 1.1, the ee name is changed to `JRE`.
 
 ## Bnd Command Line
 
-* TBD
+* None.
 
 ## Documentation
 
@@ -32,11 +38,12 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd Maven Plugins
 
-* TBD
+* `bnd-baseline-maven-plugin` now has a `reportFile` configuration which names the file to contain the baseline report. The report format is expanded with more detail.
 
 ##  Bnd Gradle Plugins
 
-* TBD
+* `BundleTaskExtension` is updated to make the generated manifest available from the task’s `manifest.effectiveManifest` property.
+* Updated the `group` property values for tasks to better match standard gradle task groups.
 
 ## Backward compatibility
 
