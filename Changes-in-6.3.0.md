@@ -4,8 +4,9 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools
 
-* Bndtools "Bnd Bundle Path" class path container now supports negation in the `packages` attribute of `-buildpath` and `-testpath` clauses. Negated packages are marked `NON_ACCESSIBLE` in Eclipse.
-* Bndtools class path container updated for better fidelity. For compilation, when using `version=latest` or `version=snapshot` a project's output folders are used for source code only and the bundle is used for compilation. For runtime, when using `version=latest` or `version=snapshot` a project's output folders are no longer included. These changed provide better fidelity since a bundle may contain more or less classes/resources than the project's output folders. The classes in a bundle may be transformed and can be different than the classes in a project's output folders. 
+* Bndtools "Bnd Bundle Path" class path container now supports negation in the `packages` attribute of `-buildpath` and `-testpath` clauses. Negated packages are marked `NON_ACCESSIBLE | IGNORE_IF_BETTER` in Eclipse.
+* Bndtools "Bnd Bundle Path" class path container can be configured, when using `version=latest` or `version=snapshot`, to hide the referenced project's folders and just use the referenced project's generated bundle. The classes in a bundle may be transformed and can be different than the classes in a project's folders. This can be configured using the `source` attribute of `-buildpath` and `-testpath` clauses. Setting `source` to a value other than `project` will not include the referenced project's folders. This is done by marking the referenced project as `DISCOURAGED | IGNORE_IF_BETTER`. Note that this can cause Eclipse's "Open Type Hierarchy" result to be incomplete. See [#5250](https://github.com/bndtools/bnd/issues/5250).
+* Bndtools "Bnd Bundle Path" class path container is updated, when using `version=latest` or `version=snapshot`, to no longer include the referenced project's folders in the runtime classpath. This changed provide better fidelity since a bundle may contain more or less classes/resources than the project's folders.
 * When hovering over a macro name in a bnd editor, the hover view will show the decorated value of the macro.
 
 ## Bndtools m2e
