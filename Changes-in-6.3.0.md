@@ -15,20 +15,20 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd
 
-* Bnd adds [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) support, with unused literal inclusion, for the following instructions:
+* Bnd adds [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) support for the following instructions:
   * `-conditionalpackage`
   * `-privatepackage`
   * `-includepackage`
   * `-includeresource`
 * The `-privatepackage` instruction is now also a [merged](https://bnd.bndtools.org/chapters/820-instructions.html) instruction.
-* The path instructions, such as `-buildpath`, `-testpath`, and `-runbundles`, which already support decoration, now include unused literals.
+* A decoration ending in `++` will include all unused literals in the decorated result whereas a decoration ending in `+` will _not_ include unused literals in the result.
 * Unused literal inclusion in [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now allows the decoration to add additional entries to the beginning or the end of the decorated item.
 * Instruction [decoration](https://bnd.bndtools.org/chapters/820-instructions.html) now supports removal of attributes and non-overwriting of attributes. Prefixing the attribute name with `!` means removal. Prefixing the attribute name with `~` means do not overwrite an existing attribute value.
 * Fixes to support the [Eclipse Transformer](https://github.com/eclipse/transformer) project's Bnd Analyzer and Verifier plugins. The re-analyze code path was fixed to properly reset the analyzer and analyze the content again.
 * The external plugin handler was enhanced to support external plugins implementing the `Plugin` and `RegistryPlugin` interfaces.
 * The `AnalyzerPlugin`s and `VerifierPlugin`s now have an invocation ordering which can be influenced by the plugin implementation.
 * For Java 1.1, the ee name is changed to `JRE`.
-* Adds `ServiceCapability` Annotation as convenient Method to create osgi.service capability to `biz.aQute.bnd.annotation` bundle
+* Added `ServiceCapability` annotation as convenient way to create `osgi.service` capabilities.
 * `Callable` registered with `main.thread` property will not stop the `Launcher` if the return code is `198`.
 
 ## Bnd Command Line
