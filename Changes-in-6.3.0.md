@@ -30,6 +30,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * For Java 1.1, the ee name is changed to `JRE`.
 * Added `ServiceCapability` annotation as convenient way to create `osgi.service` capabilities.
 * `Callable` registered with `main.thread` property will not stop the `Launcher` if the return code is `198`.
+* Fixed some bugs that caused Bnd to fail at some points on versions with leading spaces.
 
 ## Bnd Command Line
 
