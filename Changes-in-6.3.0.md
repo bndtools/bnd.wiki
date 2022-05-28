@@ -31,6 +31,10 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * Added `ServiceCapability` annotation as convenient way to create `osgi.service` capabilities.
 * `Callable` registered with `main.thread` property will not stop the `Launcher` if the return code is `198`.
 * Fixed some bugs that caused Bnd to fail at some points on versions with leading spaces.
+* Fixed bugs in signing jar files:
+  * Bnd now tries to execute the `jarsigner` tool from the `JAVA_HOME` environment variable or `java.home` system property rather than the path of the shell. This means Bnd will generally use the same java installation used to run Bnd to locate and execute the `jarsigner` tool. The Bnd property `jarsigner` can be set to specify the path to the `jarsigner` tool if desired.
+  * The use of Elliptic Curve (`EC`) signing keys is now properly supported.
+  * The signing files in `META-INF` are now written to the jar immediately after the manifest as this is required for `JarInputStream` to be able to properly verify the signature.
 
 ## Bnd Command Line
 
