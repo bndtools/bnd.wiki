@@ -1,5 +1,11 @@
 # Bnd/Bndtools 6.3.1
 
+* This is a maintenance fix for Bnd/Bndtools 6.3.0.
+
+## Fixes since 6.3.0
+
+* [#5275](https://github.com/bndtools/bnd/issues/5275): ClassCastException in Gradle build after upgrade to 6.3.0.
+
 See the [Release](https://github.com/bndtools/bnd#release) section of the README for where to find Bnd/Bndtools.
 
 ## Bndtools
