@@ -16,7 +16,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd Command Line
 
-* TBD
+* The old and out-of-date `enroute` command has been removed.
 
 ## Documentation
 
