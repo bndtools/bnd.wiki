@@ -2,7 +2,7 @@
 
 Bnd needs updates to support building of [Multi-Release JAR](https://docs.oracle.com/en/java/javase/17/docs/specs/jar/jar.html#multi-release-jar-files)s.
 
-Currently Bnd is unaware of MRJARs and complains about classes under `META-INF/versions/`. A related issue is the Bnd will include `module-info.class` in the root of the bundle in the EE calculation when it really should not when the all other classes are Java 8 or lower. 
+Currently Bnd is unaware of MRJARs and complains about classes under `META-INF/versions/`. A related issue is that Bnd will include the `module-info.class` in the root of the bundle in the EE calculation when it really should not. 
 
 # Background
 
