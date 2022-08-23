@@ -40,5 +40,7 @@ Similarly, when calculating the supplemental manifest for a Java version, `META-
 
 Bnd supports AnalyzerPlugins and VerifierPlugins.  These are used to generate things like DS xml, CDI integration, JPMS module-info.class, and even transforming classes (Eclipse Transformer). These plugins are called by the Analyzer when building the bundle.
 
-In particular, the DS xml plugins are a complication. The DS spec does not use class loading to locate the xml resources. They are found via Bundle.getEntry which is independent of multi-release container support.
+In particular, the DS xml plugins are a complication. The DS plugin generates XML based upon inspection of the bundle's classes. When there is at least one multi-release container in the bundle, the DS plugin must be run over each of the known Java versions and the xml resources placed in the proper `META-INF/versions` folder (or the main jar for the base Java version).
+
+
 
