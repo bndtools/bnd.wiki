@@ -42,5 +42,5 @@ Bnd supports AnalyzerPlugins and VerifierPlugins.  These are used to generate th
 
 In particular, the DS xml plugins are a complication. The DS plugin generates XML based upon inspection of the bundle's classes. When there is at least one multi-release container in the bundle, the DS plugin must be run over each of the known Java versions and the xml resources placed in the proper `META-INF/versions` folder (or the main jar for the base Java version).
 
-
+See https://github.com/osgi/osgi/issues/470 for a discussion on whether Bundle.getEntry does indeed support multi-release. If the result is that it does not, then DS xml generation for multi-release support is limited.
 
