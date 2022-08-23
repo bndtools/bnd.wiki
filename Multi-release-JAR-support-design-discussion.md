@@ -10,17 +10,35 @@ Java 9 introduced the concept of multi-release jars to support changes in the Ja
 
 > The public API exported by the classes in a multi-release JAR file must be exactly the same across versions
 
-A bundle can contain resource in the main jar as well as in directories and embedded jars along the `Bundle-Classpath`. The OSGi specification calls these "containers". The main jar is a container and each entry of the `Bundle-Classpath` also a container. (Only the main jar supports `Bundle-Classpath`. Other containers on the `Bundle-Classpath` are not treated as OSGi bundles and thus not processed for `Bundle-Classpath`.)
+A bundle can contain resource in the main jar as well as in directories and embedded jars along the `Bundle-Classpath`. The OSGi specification calls these "containers". The main jar is a container and each entry of the `Bundle-Classpath` also a container. (Only the main jar supports `Bundle-Classpath`. Other containers on the `Bundle-Classpath` are not treated as OSGi bundles and thus not themselves processed for `Bundle-Classpath`.)
 
-The OSGi specification allows for each container to be multi-release. Being a multi-release container is declared by the presence of `Multi-Release: true` in the manifest of the container. Each container in the bundle can be multi-release or not multi-released. So there can be a mixture.
+The OSGi specification allows for each container to be multi-release. Being a multi-release container is declared by the presence of `Multi-Release: true` in the manifest (`META-INF/MANIFEST.MF`) of the container. Each container in the bundle can be multi-release or not multi-released. So there can be a mixture.
 
 When the main container is multi-release, the OSGi specification supports supplemental manifest information in the `META-INF/versions/N/OSGI-INF/MANIFEST.MF` resources. This allows the specification of different `Import-Package` and `Require-Capability` headers for the class implementation variations of a version. For example, a versioned variation can use some imported package or require some capability which is not needed by the variation in the base.
 
 # Changes
 
-Bnd needs to be able to assemble the contents of a bundle and also calculate the main manifest and any necessary supplemental manifest. So Bnd must understand that the main jar and other `Bundle-Classpath` entries may be multi-release. If there is at least one multi-release container, the manifest calculation needs to take into account that the class variations may require a supplemental manifest in the main jar for the proper version. This would then cause the main jar to be multi-release even if it did not itself contains class variations.
+Bnd needs to be able to assemble the contents of a bundle and also calculate the main manifest and any necessary supplemental manifest. So Bnd must understand that the main jar and other `Bundle-Classpath` entries may be multi-release. If there is at least one multi-release container, the manifest calculation needs to take into account that the class variations may require a supplemental manifest in the main jar for a Java version. This would then cause the main jar to become multi-release even if it did not itself contains class variations or specify `Multi-Release: true`.
 
 ## Bundle content
 
+When assembling the content of a bundle, the Builder can be configured with a classpath from which to locate included classes. Classes can be included by using content instructions like `-includepackage`, `-privatepackage`, or `Export-Package`. Classes from an included package can be split across entries in the Builder's classpath. Bnd can then handle that different classpath entries can be for a different versions of Java and then place the different classpath entry contents in different `META-INF/versions` folders when `Multi-Release: true` is specified for the bundle. Bnd could also define a path entry directive to tell Bnd to place any packaged included from the path into a specified `META-INF/versions` folder. For example: `for-java11.jar;multi-release=11`.
+
+The user can also manually place classes in the `META-INF/versions` folders using `-includeresource` with target folders. 
+
 ## Calculating Manifest
+
+If there is at least one multi-release container in the bundle, then Bnd must compute both the main manifest as well as any necessary supplemental manifests for each `META-INF/versions` folder. So if the main bundle is for Java 8, and there are `META-INF/versions/11` and `META-INF/versions/17` folders found in a multi-release container, in additional to calculating the main manifest, Bnd will also need to calculate the supplemental manifests for 11 and 17 for inclusion in the bundle.
+
+When calculating the main manifest, Bnd must ignore any `META-INF/versions` folders for Java versions higher than the Java version of the main jar. So if the main jar is for Java 11, then `META-INF/versions` folders for 11 or lower are to be included in the calculation but `META-INF/versions` folders for greater 11 are to be ignored.
+
+Similarly, when calculating the supplemental manifest for a Java version, `META-INF/versions` folders greater than the target Java version are to be ignored.
+
+## Complications
+
+### Plugins
+
+Bnd supports AnalyzerPlugins and VerifierPlugins.  These are used to generate things like DS xml, CDI integration, JPMS module-info.class, and even transforming classes (Eclipse Transformer). These plugins are called by the Analyzer when building the bundle.
+
+In particular, the DS xml plugins are a complication. The DS spec does not use class loading to locate the xml resources. They are found via Bundle.getEntry which is independent of multi-release container support.
 
