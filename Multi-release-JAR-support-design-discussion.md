@@ -34,6 +34,8 @@ When calculating the main manifest, Bnd must ignore any `META-INF/versions` fold
 
 Similarly, when calculating the supplemental manifest for a Java version, `META-INF/versions` folders greater than the target Java version are to be ignored.
 
+When calculating the osgi.ee version for a bundle, module-info.class resources must not be considered. OSGi (consumer of osgi.ee) and JPMS (consumer of module-info.class) are mutually exclusive. While a jar can be built which is both a proper JPMS module and a proper OSGi bundle, the jar cannot be simultaneously loaded by both OSGi and JPMS. In the OSGi case, module-info.class is ignored by OSGi bundle class loaders. So the class version of module-info.class is not material to OSGi. In the JPMS case, osgi.ee is ignored by JPMS. So the osgi.ee version is not material to JPMS.
+
 ## Complications
 
 ### Plugins
