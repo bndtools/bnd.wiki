@@ -5,6 +5,7 @@ The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org>
 
 ## Release notes
 
+* [7.0.0](Changes-in-7.0.0)
 * [6.4.0](Changes-in-6.4.0)
 * [6.3.1](Changes-in-6.3.1)
 * [6.3.0](Changes-in-6.3.0)
