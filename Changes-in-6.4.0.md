@@ -4,15 +4,21 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bndtools
 
-* TBD
+* Avoids JVM crash on macOS for an SWT bug when using Bndtools Explorer view.
 
 ## Bndtools m2e
 
-* TBD
+* Fixed most issues in supporting the latest m2e (2.x).
 
 ## Bnd
 
-* TBD
+* Bugs fixed in jar signing support.
+* Detects recursive macro expansion in properties when processing pom files.
+* Added file resource cache to avoid multiple computations of a file's capabilities and requirements (including SHA-256 hash).
+* `osfile` macro fixed to use OS specific separators.
+* Baselining now avoids warnings at major version boundaries about missing baseline.
+* Detects loops in `-include` processing.
+* Resolving adds a default native capability when not set.
 
 ## Bnd Command Line
 
@@ -20,15 +26,18 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Documentation
 
-* TBD
+* Updated to remove stale references to old enRoute material.
 
 ## Bnd Maven Plugins
 
-* TBD
+* Maven plugins all now support the `help` goals.
+* 'bnd-testing-maven-plugin` adds a `testFailureIgnore` configuration.
+* New `bnd-generate-maven-plugin` plugin.
 
 ##  Bnd Gradle Plugins
 
-* TBD
+* Use of Providers is supported for manifest attribute values.
+* The default values for Bundle-SymbolicName and Bundle-Version are now task inputs.
 
 ## Backward compatibility
 
