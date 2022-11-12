@@ -31,7 +31,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bnd Maven Plugins
 
 * Maven plugins all now support the `help` goals.
-* 'bnd-testing-maven-plugin` adds a `testFailureIgnore` configuration.
+* `bnd-testing-maven-plugin` adds a `testFailureIgnore` configuration.
 * New `bnd-generate-maven-plugin` plugin.
 
 ##  Bnd Gradle Plugins
