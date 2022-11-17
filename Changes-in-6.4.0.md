@@ -33,6 +33,10 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * Maven plugins all now support the `help` goals.
 * `bnd-testing-maven-plugin` adds a `testFailureIgnore` configuration.
 * New `bnd-generate-maven-plugin` plugin.
+* New `outputBndrunDir` configuration parameter for `bnd-resolver-maven-plugin` so you can specify the output directory
+to write the output bndrun files.
+* New `bndrunDir` configuration parameter for `bnd-export-maven-plugin` and `bnd-testing-maven-plugin` so they can use
+the output bndrun files from a `bnd-resolver-maven-plugin` execution. For completeness, we also add the `bndrunDir` configuration parameter to `bnd-resolver-maven-plugin`.
 
 ##  Bnd Gradle Plugins
 
