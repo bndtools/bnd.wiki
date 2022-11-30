@@ -173,10 +173,6 @@ After the push, the release will be built and released into the [libs-release-lo
 
 ## Post Release
 
-### Workspace repo
-
-We need to create a branch in the <https://github.com/bndtools/workspace> repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
-
 ### Maven Central
 
 The next step is to sign and publish the release on Maven Central.
@@ -206,6 +202,10 @@ Go to `https://github.com/bndtools/bnd/releases/tag/V1` and create a GitHub Rele
 and set the description to include a link the the release wiki page 
 
 `See [Release Notes](https://github.com/bndtools/bnd/wiki/Changes-in-V1).`
+
+### Workspace repo
+
+We need to create a branch in the <https://github.com/bndtools/workspace> repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
 
 ### Update JFROG P2 repository
 
