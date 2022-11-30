@@ -173,16 +173,6 @@ After the push, the release will be built and released into the [libs-release-lo
 
 ## Post Release
 
-### GitHub Release
-
-Go to `https://github.com/bndtools/bnd/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to 
-
-`Bnd/Bndtools V1`
-
-and set the description to include a link the the release wiki page 
-
-`See [Release Notes](https://github.com/bndtools/bnd/wiki/Changes-in-V1).`
-
 ### Workspace repo
 
 We need to create a branch in the <https://github.com/bndtools/workspace> repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
@@ -204,6 +194,18 @@ bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/ma
 * Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
 * Close each repository.
 * Release each repository.
+
+### GitHub Release
+
+_Do this after the release is published to Maven Central so dependabot does not send out PRs against the new version before it is available from Maven Central._
+
+Go to `https://github.com/bndtools/bnd/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to 
+
+`Bnd/Bndtools V1`
+
+and set the description to include a link the the release wiki page 
+
+`See [Release Notes](https://github.com/bndtools/bnd/wiki/Changes-in-V1).`
 
 ### Update JFROG P2 repository
 
