@@ -5,6 +5,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bndtools
 
 * Avoids JVM crash on macOS for an SWT bug when using Bndtools Explorer view.
+* Support for Apple M1 bndrun file in development
 
 ## Bndtools m2e
 
@@ -12,6 +13,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd
 
+* Added a cache option to the `-resolve` instruction. This will resolve on demand and use a cache when the workspace & project files are unchanged.
 * Bugs fixed in jar signing support.
 * Detects recursive macro expansion in properties when processing pom files.
 * Added file resource cache to avoid multiple computations of a file's capabilities and requirements (including SHA-256 hash).
@@ -19,6 +21,14 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 * Baselining now avoids warnings at major version boundaries about missing baseline.
 * Detects loops in `-include` processing.
 * Resolving adds a default native capability when not set.
+* Now clears `-export` failures
+* Versioning support for external plugins
+* Improved loop detection in include files
+
+
+
+
+
 
 ## Bnd Command Line
 
