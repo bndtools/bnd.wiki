@@ -24,7 +24,7 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 ## Bnd Maven Plugins
 
-* Updated to require Java 17.
+* Updated to require Java 17 or later.
 * `bnd-generate-maven-plugin` adds a mojo for goal `generate-test`. The poorly named goal `bnd-generate` has been renamed `generate`.
 
 ##  Bnd Gradle Plugins
