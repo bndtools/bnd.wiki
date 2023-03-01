@@ -78,7 +78,7 @@ git branch --force next master
 
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
-* Update `maven/bnd-parent-plugin/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
+* Update `maven/bnd-plugin-parent/pom.xml` from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
 * Update `gradle-plugins/README.md`, replace V1 to V2.
 * Update `gradle-plugins/gradle.properties`from `bnd_version: V1-SNAPSHOT` to `bnd_version: V2-SNAPSHOT`.
 * Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__` property in it to V2.
