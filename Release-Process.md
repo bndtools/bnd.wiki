@@ -62,6 +62,12 @@ Every new RC is properly tagged in BNDREPO from the `next` branch with V1.RC1, V
 
 At the big day when the last RCx has been approved, the `next` branch is adjusted to not generate a snapshot but an actual _release_ without the SNAPSHOT modified. The branch is adjusted to generate V1, tagged and pushed. With the Github actions workflow, this will build the `next` branch in `libs-release-local`. After this release is approved, the releaser will copy the V1 release artifacts from `libs-release-local` to STAGING, while properly signing the files. STAGING is then closed and, if no errors are detected, released to Maven Central via the Sonatype Nexus.
 
+## Classic branch
+
+We're maintaining a classic branch that is similar to master. Its purpose is to provide the runtime libraries on Java 1.8; it does not support the plugins. It will only be updated on special request and/or if we find very security issues.
+
+The release cycle is identical as described in the next section where the function of the master branch is replaced by the classic branch.
+
 ## Preparation First Release Candidate
 
 Make sure `master` is fully committed and it builds properly.
