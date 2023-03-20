@@ -66,7 +66,7 @@ At the big day when the last RCx has been approved, the `next` branch is adjuste
 
 We're maintaining a classic branch that is similar to master. Its purpose is to provide the runtime libraries on Java 1.8; it does not support the plugins. It will only be updated on special request and/or if we find very security issues.
 
-The release cycle is identical as described in the next section where the function of the master branch is replaced by the classic branch.
+The release cycle is identical as described in the next section where the function of the master branch is replaced by the classic branch and the steps to update plugins and other artifacts except the bundles are skipped.
 
 ## Preparation First Release Candidate
 
