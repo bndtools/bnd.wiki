@@ -4,7 +4,8 @@ This wiki is for general Bnd/Bndtools developer information. The Bnd user manual
 ## Release notes
 
 * Current snapshot – [7.0.0](Changes-in-7.0.0)
-* Current release – [6.4.0](Changes-in-6.4.0)
+* Current release – [6.4.0](Changes-in-6.4.0) 
+  * classic (Maven Central only) – [6.4.1](Changes-in-6.4.1)
 
 We are following a documented release process [Bnd Release Process](Release-Process)
 
