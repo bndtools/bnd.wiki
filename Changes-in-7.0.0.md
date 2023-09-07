@@ -2,6 +2,8 @@
 
 See the [Release](https://github.com/bndtools/bnd#release) section of the README for where to find Bnd/Bndtools.
 
+This is a breaking release because we moved the code base to Java 17.
+
 ## Bndtools
 
 * Bndtools now requires Eclipse 4.25 (2022-09) or later.
@@ -9,10 +11,17 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 ## Bndtools m2e
 
 * Bndtools m2e now requires Eclipse m2e 2.0.5 or later.
+* Significant update of Resolution View. Shows multi release jars now
 
 ## Bnd
 
 * Updated to require Java 17 or later.
+* Supports Multi release JARs
+* MavenBndRepository
+  * Staging repository
+  * Additional files in a release
+* Removed pack2000 support
+* Support macros in the @Header annotation
 
 ## Bnd Command Line
 
