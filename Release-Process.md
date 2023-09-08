@@ -96,7 +96,7 @@ git add .
 git commit -m "build: Start V2 stream"
 git tag -s V2.DEV
 ./gradlew clean :gradle-plugins:clean
-./mvnw --file=maven clean
+./mvnw --file=maven-plugins clean
 ./gradlew :build
 ./gradlew :gradle-plugins:build
 ./mvnw --file=maven install
