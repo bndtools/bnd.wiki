@@ -99,7 +99,7 @@ git tag -s V2.DEV
 ./mvnw --file=maven-plugins clean
 ./gradlew :build
 ./gradlew :gradle-plugins:build
-./mvnw --file=maven install
+./mvnw --file=maven-plugins install
 git push origin master V2.DEV
 ```
 
