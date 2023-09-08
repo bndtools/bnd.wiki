@@ -103,9 +103,11 @@ git tag -s V2.DEV
 git push origin master V2.DEV
 ```
 
+You can look at a sample [PR](https://github.com/bndtools/bnd/pull/5772/files)
+
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
 
-* Update JFROG for V2. The [update-snapshot](https://bndtools.jfrog.io/bndtools/update-snapshot/) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
+* Update JFROG for V2. The [update-snapshot](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-snapshot/edit) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
 
 Prepare the `next` branch.
 
