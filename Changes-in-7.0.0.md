@@ -62,7 +62,7 @@ This is a breaking release because we moved the code base to Java 17.
 
 
 ## Release log
-
+```
 Amit Kumar Mondal (1):
       Removed unnecessary usages of compiler options
 
@@ -452,3 +452,4 @@ scottslewis (5):
       Enhanced P2 Repo Refresh Action label to include P2Index.url
 
 
+```
