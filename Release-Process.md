@@ -107,7 +107,10 @@ You can look at a sample [PR](https://github.com/bndtools/bnd/pull/5772/files)
 
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
 
-* Update JFROG for V2. The [update-snapshot](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-snapshot/edit) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. `local://libs-snapshot-local/org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
+* Update JFROG for V2. 
+  * The [update-snapshot](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-snapshot/edit) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. 
+   * Make sure the **Local Repository** is `libs-snapshot-local` and the **Path Suffix** is `org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
+   * The **P2 Repository* does not have to be set
 
 Prepare the `next` branch.
 
@@ -119,7 +122,7 @@ In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
 * Update `gradle.properties`:  Set `bnd_version=[V1-RC,V2)`. For example, `bnd_version=[6.1.0-RC,6.2)`. This locks down to the current version of the Gradle plugin used to build. `RC` is used without a following number.
 * Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
-* Update `maven/bnd-parent-plugin/pom.xml` to replace `-SNAPSHOT` with `-RC1` in `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
+* Update `maven-plugins/bnd-parent-plugin/pom.xml` to replace `-SNAPSHOT` with `-RC1` in the `<properties>` element,  `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
 ```script
@@ -129,7 +132,9 @@ git tag -s V1.RC1
 git push --force origin next V1.RC1
 ```
 
-* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`. Make sure to remove all of the previous releases.
+* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-rc/edit) P2 repository must be changed to point to the RC P2 artifact.
+  * Make sure to remove all of the previous releases.
+  * Add **Local Repository** to `libs-release-local` and **Path Suffix** to `org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`. 
 
 * Verify that that the Wiki changes are updated. The following command is useful to see the changes since the last release.
 
