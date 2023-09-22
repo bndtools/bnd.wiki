@@ -12,9 +12,11 @@ This is a breaking release because we moved the code base to Java 17.
 
 * Bndtools m2e now requires Eclipse m2e 2.0.5 or later.
 * Significant update of Resolution View. Shows multi release jars now
+* MojoExecutionExceptions prevented when using the bndtools m2e plugin and maven-jar-plugin 3.x.
 
 ## Bnd
 
+* Removes Require-Capability for osgi.service AnyService
 * Updated to require Java 17 or later.
 * Supports Multi release JARs
 * MavenBndRepository
