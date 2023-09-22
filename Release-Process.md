@@ -152,7 +152,7 @@ git cherry-pick ...
 ```
 
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
-* Update `maven/bnd-parent-plugin/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
+* Update `maven-plugins/bnd-parent-plugin/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
 
 ```script
@@ -172,7 +172,7 @@ git shortlog V1.DEV..next --no-merges
 ## Release
 
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
-* Update `maven/bnd-parent-plugin/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
+* Update `maven-plugins/bnd-parent-plugin/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
 * Update `gradle-plugins/gradle.properties` to remove `-RCx` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
 ```script
