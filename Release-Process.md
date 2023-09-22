@@ -122,7 +122,7 @@ In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
 * Update `gradle.properties`:  Set `bnd_version=[V1-RC,V2)`. For example, `bnd_version=[6.1.0-RC,6.2)`. This locks down to the current version of the Gradle plugin used to build. `RC` is used without a following number.
 * Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
-* Update `maven-plugins/bnd-parent-plugin/pom.xml` to replace `-SNAPSHOT` with `-RC1` in the `<properties>` element,  `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
+* Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-SNAPSHOT` with `-RC1` in the `<properties>` element,  `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
 ```script
@@ -152,7 +152,7 @@ git cherry-pick ...
 ```
 
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
-* Update `maven-plugins/bnd-parent-plugin/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
+* Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
 
 ```script
@@ -172,7 +172,7 @@ git shortlog V1.DEV..next --no-merges
 ## Release
 
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
-* Update `maven-plugins/bnd-parent-plugin/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
+* Update `maven-plugins/bnd-plugin-parent/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
 * Update `gradle-plugins/gradle.properties` to remove `-RCx` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
 ```script
