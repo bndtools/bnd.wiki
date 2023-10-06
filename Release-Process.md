@@ -2,10 +2,10 @@
 
 This is a description of the release process. This process can currently be executed by:
 
-* BJ Hargrave (primary) @bjhargrave 
+* Peter Kriens (primary) @pkriens 
+* BJ Hargrave @bjhargrave 
 * Neil Bartlett @njbartlett 
 * Raymond Auge @rotty3000
-* Peter Kriens @pkriens 
 
 ## Credentials
 
