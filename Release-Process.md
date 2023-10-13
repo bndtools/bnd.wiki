@@ -255,17 +255,15 @@ Create a YouTrack bug report to update the version. See https://youtrack.jetbrai
 
 ### Brew
 
-*** _Brew seems to automatically handle updating the formula when a new version in published to Maven Central!_
+Brew is automatically handled, it updates the formula when a new version in published to Maven Central!
 
-You need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
+For changes to the recipe, you need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
 
 ```script
 export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
 export RELEASE=V1
 brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/aQute/bnd/biz.aQute.bnd/${RELEASE}/biz.aQute.bnd-${RELEASE}.jar" bnd
 ```
-
-This creates a [PR](https://github.com/Homebrew/homebrew-core/blob/master/Formula/bnd.rb) for brew and that can take a few days.
 
 ### Eclipse Market Place
 
