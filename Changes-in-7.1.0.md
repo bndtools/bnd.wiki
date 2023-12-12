@@ -7,6 +7,42 @@ This is a breaking release because we moved the code base to Java 17.
 ## Bndtools
 
 * Bndtools now requires Eclipse 4.25 (2022-09) or later.
+* added help buttons to various panels linking to the corresponding Website or manual page. 
+
+## Templates 
+
+* updated ([bndtools.workspace.min](https://github.com/bndtools/bndtools.workspace.min/)) to OSGi R8. The project templates in [org.bndtools.templates.osgi](https://github.com/bndtools/bnd/tree/master/org.bndtools.templates.osgi) now expect this Workspace template.
+* new Wizard for creating a [Java OSGi Service (api, impl, consumer)](/manual/templates-osgi-service.html) on the new [Project Templates](https://bndtools.org/manual/templates.html) section on the bndtools website. 
+
+
+## Resolution View enhancements
+  
+  * new search filter for Requirements and Capabilities
+  * new filter to hide optional requirements
+  * new filter to detect (_problematic_) capabilities which are exported by multiple bundles but with different package content (split package problem)
+  * Copy to clipboard via `Ctrl / Cmd + C` for Requirements and Capabilities which copies their tooltip contents. This helps during debugging and communicating with others about it.
+  * updated website about [Resolutions View](https://bndtools.org/manual/resolution-view.html)
+  * Double Clicking on an entry of the ResolutionsView (Requirements and Capabilities) now opens the Advanced Search of Repository Browser in the "Other" tab and prefills the fields for namespace and filter.
+ * PR: [#5923](https://github.com/bndtools/bnd/pull/5923), [#5928](https://github.com/bndtools/bnd/pull/5928), [#5917](https://github.com/bndtools/bnd/pull/5917)
+
+## .bndrun View
+
+* improved handling of versions which are added a bundle is added to -runrequires or -runbundles via drag&drop or added in the dialog ([PR](https://github.com/bndtools/bnd/pull/5845)). 
+* The debug output of **Resolution Failure result panel** was extended ([PR](https://github.com/bndtools/bnd/pull/5866))
+  * a shorter summary at the top trying to better explain what could not be resolved ([PR](https://github.com/bndtools/bnd/pull/5866))
+  * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution ([PR](https://github.com/bndtools/bnd/pull/5906))
+
+## Repository Browser
+
+  * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering ([PR](https://github.com/bndtools/bnd/pull/5894))
+  * added Copy to Clipboard submenu for different kinds of information ([PR](https://github.com/bndtools/bnd/pull/5859))
+![image](https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514)
+
+
+## Bugfixes
+
+* fixed bug in `Package browser / Right-click / Refactoring / Rename Package` which now works again
+
 
 ## Bndtools m2e
 
