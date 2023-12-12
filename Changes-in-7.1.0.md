@@ -36,6 +36,12 @@ This is a breaking release because we moved the code base to Java 17.
 * You can click **Resolve** multiple times now to keep multiple resolution results open. Can be useful to compare different resolution attempts.
 * improved handling of versions which are added a bundle is added to `-runrequires` or `-runbundles` via drag&drop or added in the dialog ([PR](https://github.com/bndtools/bnd/pull/5845)). 
 * The debug output of **Resolution Failure result panel** was extended ([PR](https://github.com/bndtools/bnd/pull/5866))
+
+<img width="891" alt="image" src="https://github.com/bndtools/bnd/assets/188422/1778886f-c923-4e29-8e09-1ff5045b4a99">
+
+<img width="845" alt="image" src="https://github.com/bndtools/bnd/assets/188422/02015e41-f0c2-45a4-acee-222e83dd6db9">
+
+
   * a shorter summary at the top trying to better explain what could not be resolved ([PR](https://github.com/bndtools/bnd/pull/5866))
   * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution ([PR](https://github.com/bndtools/bnd/pull/5906))
 
