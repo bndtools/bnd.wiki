@@ -9,37 +9,44 @@ This is a breaking release because we moved the code base to Java 17.
 * Bndtools now requires Eclipse 4.25 (2022-09) or later.
 * added help buttons to various panels linking to the corresponding Website or manual page. 
 
-## Templates 
+### Templates 
 
 * updated ([bndtools.workspace.min](https://github.com/bndtools/bndtools.workspace.min/)) to OSGi R8. The project templates in [org.bndtools.templates.osgi](https://github.com/bndtools/bnd/tree/master/org.bndtools.templates.osgi) now expect this Workspace template.
 * new Wizard for creating a [Java OSGi Service (api, impl, consumer)](/manual/templates-osgi-service.html) on the new [Project Templates](https://bndtools.org/manual/templates.html) section on the bndtools website. 
 
 
-## Resolution View enhancements
-  
+### Resolution View enhancements
+
+<img width="1312" alt="image" src="https://github.com/bndtools/bnd/assets/188422/18f1615f-ab2b-4e6c-8791-05319c541a3a">
+
   * new search filter for Requirements and Capabilities
   * new filter to hide optional requirements
   * new filter to detect (_problematic_) capabilities which are exported by multiple bundles but with different package content (split package problem)
+  * show number of current results (after filtering) for Requirements and Capabilities
   * Copy to clipboard via `Ctrl / Cmd + C` for Requirements and Capabilities which copies their tooltip contents. This helps during debugging and communicating with others about it.
   * updated website about [Resolutions View](https://bndtools.org/manual/resolution-view.html)
   * Double Clicking on an entry of the ResolutionsView (Requirements and Capabilities) now opens the Advanced Search of Repository Browser in the "Other" tab and prefills the fields for namespace and filter.
  * PR: [#5923](https://github.com/bndtools/bnd/pull/5923), [#5928](https://github.com/bndtools/bnd/pull/5928), [#5917](https://github.com/bndtools/bnd/pull/5917)
 
-## .bndrun View
+**Tip:** Did you know you can drag&drop selected entries from Resolutions View e.g. Requirements to the **Customize imports** panel of the .bnd-editor? This can become quite handy when you want to declare some requirements of a bundle as `resolution:=optional`.
 
-* improved handling of versions which are added a bundle is added to -runrequires or -runbundles via drag&drop or added in the dialog ([PR](https://github.com/bndtools/bnd/pull/5845)). 
+
+### .bndrun View
+
+* You can click **Resolve** multiple times now to keep multiple resolution results open. Can be useful to compare different resolution attempts.
+* improved handling of versions which are added a bundle is added to `-runrequires` or `-runbundles` via drag&drop or added in the dialog ([PR](https://github.com/bndtools/bnd/pull/5845)). 
 * The debug output of **Resolution Failure result panel** was extended ([PR](https://github.com/bndtools/bnd/pull/5866))
   * a shorter summary at the top trying to better explain what could not be resolved ([PR](https://github.com/bndtools/bnd/pull/5866))
   * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution ([PR](https://github.com/bndtools/bnd/pull/5906))
 
-## Repository Browser
+### Repository Browser
 
   * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering ([PR](https://github.com/bndtools/bnd/pull/5894))
   * added Copy to Clipboard submenu for different kinds of information ([PR](https://github.com/bndtools/bnd/pull/5859))
 ![image](https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514)
 
 
-## Bugfixes
+### Bugfixes
 
 * fixed bug in `Package browser / Right-click / Refactoring / Rename Package` which now works again
 
