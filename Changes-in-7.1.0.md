@@ -4,6 +4,8 @@ See the [Release](https://github.com/bndtools/bnd#release) section of the README
 
 This is a breaking release because we moved the code base to Java 17.
 
+- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3E2023-10-30+-label%3Adependencies) 
+
 ## Bndtools
 
 * Bndtools now requires Eclipse 4.25 (2022-09) or later.
@@ -26,7 +28,6 @@ This is a breaking release because we moved the code base to Java 17.
   * Copy to clipboard via `Ctrl / Cmd + C` for Requirements and Capabilities which copies their tooltip contents. This helps during debugging and communicating with others about it.
   * updated website about [Resolutions View](https://bndtools.org/manual/resolution-view.html)
   * Double Clicking on an entry of the ResolutionsView (Requirements and Capabilities) now opens the Advanced Search of Repository Browser in the "Other" tab and prefills the fields for namespace and filter.
- * PR: [#5923](https://github.com/bndtools/bnd/pull/5923), [#5928](https://github.com/bndtools/bnd/pull/5928), [#5917](https://github.com/bndtools/bnd/pull/5917)
 
 **Tip:** Did you know you can drag&drop selected entries from Resolutions View e.g. Requirements to the **Customize imports** panel of the .bnd-editor? This can become quite handy when you want to declare some requirements of a bundle as `resolution:=optional`.
 
@@ -34,21 +35,21 @@ This is a breaking release because we moved the code base to Java 17.
 ### .bndrun View
 
 * You can click **Resolve** multiple times now to keep multiple resolution results open. Can be useful to compare different resolution attempts.
-* improved handling of versions which are added a bundle is added to `-runrequires` or `-runbundles` via drag&drop or added in the dialog ([PR](https://github.com/bndtools/bnd/pull/5845)). 
-* The debug output of **Resolution Failure result panel** was extended ([PR](https://github.com/bndtools/bnd/pull/5866))
+* improved handling of versions which are added a bundle is added to `-runrequires` or `-runbundles` via drag&drop or added in the dialog. 
+* The debug output of **Resolution Failure result panel** was extended
 
 <img width="891" alt="image" src="https://github.com/bndtools/bnd/assets/188422/1778886f-c923-4e29-8e09-1ff5045b4a99">
 
 <img width="845" alt="image" src="https://github.com/bndtools/bnd/assets/188422/02015e41-f0c2-45a4-acee-222e83dd6db9">
 
 
-  * a shorter summary at the top trying to better explain what could not be resolved ([PR](https://github.com/bndtools/bnd/pull/5866))
-  * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution ([PR](https://github.com/bndtools/bnd/pull/5906))
+  * a shorter summary at the top trying to better explain what could not be resolved 
+  * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution 
 
 ### Repository Browser
 
-  * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering ([PR](https://github.com/bndtools/bnd/pull/5894))
-  * added Copy to Clipboard submenu for different kinds of information ([PR](https://github.com/bndtools/bnd/pull/5859))
+  * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering 
+  * added Copy to Clipboard submenu for different kinds of information 
 ![image](https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514)
 
 
