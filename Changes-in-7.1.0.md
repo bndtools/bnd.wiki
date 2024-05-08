@@ -61,6 +61,18 @@ This is a breaking release because we moved the code base to Java 17.
 ![image](https://github.com/bndtools/bnd/assets/188422/1af44468-5df3-4f4a-bf78-02f8ec3f3d8f)
 
 
+## BndEditor for cnf/build.bnd Plugin Management improved
+
+* Plugins are now displayed and editable via dialog if defined via merged properties (e.g. `-plugin.0.Main`, `-plugin.1.Testing` etc.)
+* added 2 Repository Plugins to the _Add-Plugin_ dialog (`POMRepository` and `P2Repository`)
+* See [PR](https://github.com/bndtools/bnd/pull/6069) for details
+
+![image](https://github.com/bndtools/bnd/assets/188422/95760b28-2d66-43c9-938f-5979fe19a8e3)
+
+![image](https://github.com/bndtools/bnd/assets/188422/f53fe95d-c774-4bed-9693-36279404ce65)
+
+![image](https://github.com/bndtools/bnd/assets/188422/2d0d883b-447a-40b2-8a3f-a1fe2b538744)
+
 
 ### Bugfixes
 
@@ -74,6 +86,7 @@ This is a breaking release because we moved the code base to Java 17.
 -includeresource: \
 	@${repo;commons-cli:commons-cli;latest},\
 ```
+
 
 
 ## Bndtools m2e
