@@ -77,6 +77,7 @@ This is a breaking release because we moved the code base to Java 17.
 ### Bugfixes
 
 * fixed bug in `Package browser / Right-click / Refactoring / Rename Package` which now works again
+* fixed some race conditions error related to the JAR Editor (`Error creating temp folder for JAREditor`)
 * fixed bug in [BndPomRepository](https://bnd.bndtools.org/plugins/pomrepo.html) which could not address an OSGi bundle by Maven GAV coodinates. This is now consistent with [MavenBndRepository](https://bnd.bndtools.org/plugins/maven.html) and fixes problems with `bnd.bnd` content like this, where a bundle is addressed by GAV instead of bsn:
 
 ```
