@@ -45,12 +45,21 @@ This is a breaking release because we moved the code base to Java 17.
 
   * a shorter summary at the top trying to better explain what could not be resolved 
   * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution 
+  * The _Unresolved Requirements_ list now has a search bar for filtering the list. This can help searching for clues based on the error message above.
+
+ ![image](https://github.com/bndtools/bnd/assets/188422/7ad070a4-3c62-45d2-8986-621c1275a01a)
+
+
 
 ### Repository Browser
 
   * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering 
-  * added Copy to Clipboard submenu for different kinds of information 
+  * added **Copy to Clipboard** submenu (Right-click on a Repository) for different kinds of information 
 ![image](https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514)
+  * add **Update Revisions** submenu (Right-click on a Repository), This allows to increase versions of a full `central.mvn` maven index file (in `cnf` folder). Similar functionality already exists if you right-click on a single RepoBundle-Revision entry, but this one here does it for the whole repository. This basically brings the [MbrCommand](https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd/src/aQute/bnd/main/MbrCommand.java) e.g. `bnd mbr update -s micro` to the bndtools UI. It also supports a _dry-run_ which copies the result to the clipboard without updating the `central.mvn` index file.
+
+![image](https://github.com/bndtools/bnd/assets/188422/1af44468-5df3-4f4a-bf78-02f8ec3f3d8f)
+
 
 
 ### Bugfixes
