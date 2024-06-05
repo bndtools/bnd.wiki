@@ -8,6 +8,12 @@ Content can be viewed inside Eclipse Oomph view `Repository Explorer`
 
 | version | url |
 |---------|-----|
+| 7.0.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/7.0.0/org.bndtools.p2-7.0.0.jar!/ |
+| 6.4.1  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.4.1/org.bndtools.p2-6.4.1.jar!/ |
+| 6.4.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.4.0/org.bndtools.p2-6.4.0.jar!/ |
+| 6.3.1  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.3.1/org.bndtools.p2-6.3.1.jar!/ |
+| 6.3.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.3.0/org.bndtools.p2-6.3.0.jar!/ |
+| 6.2.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.2.0/org.bndtools.p2-6.2.0.jar!/ |
 | 6.1.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.1.0/org.bndtools.p2-6.1.0.jar!/ |
 | 6.0.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.0.0/org.bndtools.p2-6.0.0.jar!/ |
 | 5.3.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/5.3.0/org.bndtools.p2-5.3.0.jar!/ |
