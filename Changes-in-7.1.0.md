@@ -76,6 +76,9 @@ This is a breaking release because we moved the code base to Java 17.
 
 ![image](https://github.com/bndtools/bnd/assets/188422/2d0d883b-447a-40b2-8a3f-a1fe2b538744)
 
+## Tagging of repositories
+
+* a new tagging mechanism for repositories in `build.bnd` has been [added](https://github.com/bndtools/bnd/pull/6116) which allows to assign a list of tags to a repository. This can be used for filtering repositories. One use case was to exclude the baseline repostory from resolution.
 
 ### Bugfixes
 
