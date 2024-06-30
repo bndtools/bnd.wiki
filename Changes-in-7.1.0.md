@@ -16,7 +16,7 @@ This is a breaking release because we moved the code base to Java 17.
 * new [Template Fragments](https://bnd.bndtools.org/chapters/620-template-fragments.html) mechanism which allows more fine grained assembly of workspaces. This new mechanism is the successor of the existing Workspace templates.
 * updated ([bndtools.workspace.min](https://github.com/bndtools/bndtools.workspace.min/)) to OSGi R8. The project templates in [org.bndtools.templates.osgi](https://github.com/bndtools/bnd/tree/master/org.bndtools.templates.osgi) now expect this Workspace template.
 * removed workspace template https://github.com/bndtools/workspace from the list of suggested templates during the **Create Workspace** dialog (If you wish to continue to use this template (for OSGi R7) you could add it to the list of `Raw Git clone Urls` manually under `Eclipse / Settings / Bndtools`)
-* new Wizard for creating a [Java OSGi Service (api, impl, consumer)](/manual/templates-osgi-service.html) on the new [Project Templates](https://bndtools.org/manual/templates.html) section on the bndtools website. 
+* new Wizard for creating a [Java OSGi Service (api, impl, consumer)](https://bndtools.org/manual/templates-osgi-service.html) on the new [Project Templates](https://bndtools.org/manual/templates.html) section on the bndtools website. 
 
 
 
