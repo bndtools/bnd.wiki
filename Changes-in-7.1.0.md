@@ -70,7 +70,7 @@ This is a breaking release because we moved the code base to Java 17.
 * added 2 Repository Plugins to the _Add-Plugin_ dialog (`POMRepository` and `P2Repository`)
 * See [PR](https://github.com/bndtools/bnd/pull/6069) for details
 
-![image](https://github.com/bndtools/bnd/assets/188422/95760b28-2d66-43c9-938f-5979fe19a8e3)
+<img width="2808" alt="image" src="https://github.com/bndtools/bnd/assets/188422/98b9d69d-6be0-4e26-aa33-10171f5c7a3a">
 
 ![image](https://github.com/bndtools/bnd/assets/188422/f53fe95d-c774-4bed-9693-36279404ce65)
 
