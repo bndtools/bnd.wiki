@@ -22,7 +22,7 @@ This is a breaking release because we moved the code base to Java 17.
 
 ### Resolution View enhancements
 
-<img width="1312" alt="image" src="https://github.com/bndtools/bnd/assets/188422/18f1615f-ab2b-4e6c-8791-05319c541a3a">
+<img width="75%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/18f1615f-ab2b-4e6c-8791-05319c541a3a">
 
   * new search filter for Requirements and Capabilities
   * new filter to hide optional requirements
@@ -41,16 +41,16 @@ This is a breaking release because we moved the code base to Java 17.
 * improved handling of versions which are added a bundle is added to `-runrequires` or `-runbundles` via drag&drop or added in the dialog. 
 * The debug output of **Resolution Failure result panel** was extended
 
-<img width="891" alt="image" src="https://github.com/bndtools/bnd/assets/188422/1778886f-c923-4e29-8e09-1ff5045b4a99">
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/1778886f-c923-4e29-8e09-1ff5045b4a99">
 
-<img width="845" alt="image" src="https://github.com/bndtools/bnd/assets/188422/02015e41-f0c2-45a4-acee-222e83dd6db9">
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/02015e41-f0c2-45a4-acee-222e83dd6db9">
 
 
   * a shorter summary at the top trying to better explain what could not be resolved 
   * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution 
   * The _Unresolved Requirements_ list now has a search bar for filtering the list. This can help searching for clues based on the error message above.
 
- ![image](https://github.com/bndtools/bnd/assets/188422/7ad070a4-3c62-45d2-8986-621c1275a01a)
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/7ad070a4-3c62-45d2-8986-621c1275a01a" />
 
 
 
@@ -58,10 +58,13 @@ This is a breaking release because we moved the code base to Java 17.
 
   * double clicking on a result entry of an Advanced search (e.g. filter by package name) now opens the jar-file of the bundle. this is now same behavior as double clicking on a bundle-version in the repository browser without advanced search filtering 
   * added **Copy to Clipboard** submenu (Right-click on a Repository) for different kinds of information 
-![image](https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514)
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/3a4cbcd5-9716-4d8a-a960-b38848acf514" />
+
   * add **Update Revisions** submenu (Right-click on a Repository), This allows to increase versions of a full `central.mvn` maven index file (in `cnf` folder). Similar functionality already exists if you right-click on a single RepoBundle-Revision entry, but this one here does it for the whole repository. This basically brings the [MbrCommand](https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd/src/aQute/bnd/main/MbrCommand.java) e.g. `bnd mbr update -s micro` to the bndtools UI. It also supports a _dry-run_ which copies the result to the clipboard without updating the `central.mvn` index file.
 
-![image](https://github.com/bndtools/bnd/assets/188422/1af44468-5df3-4f4a-bf78-02f8ec3f3d8f)
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/1af44468-5df3-4f4a-bf78-02f8ec3f3d8f" />
+
+
 
 
 ## BndEditor for cnf/build.bnd Plugin Management improved
@@ -70,11 +73,11 @@ This is a breaking release because we moved the code base to Java 17.
 * added 2 Repository Plugins to the _Add-Plugin_ dialog (`POMRepository` and `P2Repository`)
 * See [PR](https://github.com/bndtools/bnd/pull/6069) for details
 
-<img width="2808" alt="image" src="https://github.com/bndtools/bnd/assets/188422/98b9d69d-6be0-4e26-aa33-10171f5c7a3a">
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/98b9d69d-6be0-4e26-aa33-10171f5c7a3a">
 
-![image](https://github.com/bndtools/bnd/assets/188422/f53fe95d-c774-4bed-9693-36279404ce65)
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/f53fe95d-c774-4bed-9693-36279404ce65" />
 
-![image](https://github.com/bndtools/bnd/assets/188422/2d0d883b-447a-40b2-8a3f-a1fe2b538744)
+<img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/2d0d883b-447a-40b2-8a3f-a1fe2b538744" />
 
 ## Tagging of repositories
 
@@ -114,6 +117,7 @@ This is a breaking release because we moved the code base to Java 17.
 ## Bnd Maven Plugins
 
 * [bnd-maven-plugin](https://github.com/bndtools/bnd/blob/master/maven-plugins/bnd-maven-plugin/README.md#configuration-parameters-1): new option `deleteExistingManifest` to delete existing MANIFEST.MF (e.g. from previous build) which could have lead to surprising results when `process-classes` is executed multiple times.
+* maven resolver plugin now prints more helpful output in verification-mode to help identifying problems. It shows the diff between current `-runbundles` and calculated bundles (Example: `Diff [org.osgi.service.cm;version='[1.6.1,1.6.2)'] exist in existing runbundles but missing in calculated runbundles`)
 
 ##  Bnd Gradle Plugins
 
