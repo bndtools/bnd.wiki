@@ -94,6 +94,9 @@ This is a breaking release because we moved the code base to Java 17.
 	@${repo;commons-cli:commons-cli;latest},\
 ```
 
+* fixed a problem, that newly created Project Template projects required a Eclipse restart to show up in the New Bnd Project wizard. Now they show up immediately after creation
+* fixed Source lookup during debugging for (usually non-OSGi) .jar files included via in bundle classpath (`-includeresource: ${repo;foo.bar;latest}; lib:=true`) (see #6165)
+
 
 
 ## Bndtools m2e
@@ -109,6 +112,8 @@ This is a breaking release because we moved the code base to Java 17.
 * TBD
 
 ## Bnd Maven Plugins
+
+* [bnd-maven-plugin](https://github.com/bndtools/bnd/blob/master/maven-plugins/bnd-maven-plugin/README.md#configuration-parameters-1): new option `deleteExistingManifest` to delete existing MANIFEST.MF (e.g. from previous build) which could have lead to surprising results when `process-classes` is executed multiple times.
 
 ##  Bnd Gradle Plugins
 
