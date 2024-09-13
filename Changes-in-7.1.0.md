@@ -48,6 +48,7 @@ This is a breaking release because we moved the code base to Java 17.
 
   * a shorter summary at the top trying to better explain what could not be resolved 
   * a section explaining when some bundles were blacklisted on the `-runblacklist` and prevented resolution 
+  * `Uses constraint violation` are now logged which have been igored incorrectly before, allowing better debugging of resolver wiring (see [example](https://github.com/bndtools/bnd/pull/6117#issuecomment-2106394591))
   * The _Unresolved Requirements_ list now has a search bar for filtering the list. This can help searching for clues based on the error message above.
 
 <img width="50%" alt="image" src="https://github.com/bndtools/bnd/assets/188422/7ad070a4-3c62-45d2-8986-621c1275a01a" />
