@@ -113,6 +113,8 @@ This is a breaking release because we moved the code base to Java 17.
 
 * New processing of files in `META-INF/services` [via textual annotations or automatic registration of services](https://bnd.bndtools.org/chapters/230-manifest-annotations.html#meta-infservices-annotations). The strategy can be controlled with the new [-metainf-services](https://bnd.bndtools.org/instructions/metainf-services.html) instruction.
 
+* Added [handling of duplicates](https://bnd.bndtools.org/instructions/includeresource.html#handling-duplicates) in `-includeresource` instruction, via the `-onduplicate` directive (`OVERWRITE`, `MERGE`, `SKIP`, `WARN`, `ERROR`). 
+
 * Improvement / Fix: `Import-Package` (coming from `Export-Package`) are not automatically added to generated Manifest anymore, if the export does not specify a version. This now conforms better to the [specification](https://docs.osgi.org/specification/osgi.core/8.0.0/framework.module.html#i3238802) which requires a version on exports. Notice that this results in different generated Manifests if exports do not specify a version. (PR #6270)
 
 ## Bnd Command Line
