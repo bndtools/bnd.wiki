@@ -152,6 +152,7 @@ This is a breaking release because we moved the code base to Java 17.
 
 # Git log on RC1
 
+```
 Arnoud Glimmerveen (1):
       Adapted the sameExactVersion function to also check if the extension of two Maven artifacts are equal. This ensures that in case a dependency has two artifacts, both are retained in the repository.
 
@@ -859,7 +860,7 @@ dependabot[bot] (222):
 neeshy (1):
       [libg] Implement new JDK21 SortedSet and List methods for SortedList
 
-
+```
 
 
 
