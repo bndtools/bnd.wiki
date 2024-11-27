@@ -222,7 +222,17 @@ We need to create a branch in the <https://github.com/bndtools/workspace> repo w
 
 ### Update JFROG P2 repository
 
-The [update-latest](https://bndtools.jfrog.io/bndtools/update-latest/) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. Make sure not to remove any of the previous releases.
+The [update-latest](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-latest/edit) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. 
+
+Brain damaged UI:
+
+![image](https://github.com/user-attachments/assets/34e7d28e-5952-441f-a9f8-e520915a5a8e)
+
+* Under `Local Repository`, select libs-release-local
+* Add the `/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!` as Path Suffix
+* Verify it is added to the list below. Make sure not to remove any of the previous releases.
+* DO NOT USE `P2 Repository URL`!
+* [Save] the page. Save button is at right-bottom of page!
 
 ### Publish to Gradle Plugin portal
 
