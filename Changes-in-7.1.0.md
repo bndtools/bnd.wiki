@@ -16,6 +16,7 @@ This is a breaking release because we moved the code base to Java 17.
 * This is a new type of template including the Java infrastructure classes and a 
 first new Wizard/UI for creating a [Java OSGi Service (consisting of 3 bundles for api, impl, consumer)](https://bndtools.org/manual/templates-osgi-service.html) on the new [Project Templates](https://bndtools.org/manual/templates.html) section on the bndtools website. The intention is to introduce more templates based on this new approach such as a number of OSGi Remote Service templates.
 
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/1251a1d7-40b8-4244-a57c-f261bd63606b">
 
 ### Templates 
 
