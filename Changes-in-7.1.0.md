@@ -4,7 +4,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 
 This is a breaking release because we moved the code base to Java 17.
 
-- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3E2023-10-30+-label%3Adependencies) 
+- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Aclosed+updated%3A2023-10-30..2024-11-29+-label%3Adependencies+) 
 
 ## Bndtools
 
