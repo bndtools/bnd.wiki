@@ -3,8 +3,8 @@ This wiki is for general Bnd/Bndtools developer information. The Bnd user manual
 
 ## Release notes
 
-* Current snapshot – [7.1.0](Changes-in-7.1.0)
-* Current release – [7.0.0](Changes-in-7.0.0)
+* Current release – [7.1.0](Changes-in-7.1.0)
+* Last release – [7.0.0](Changes-in-7.0.0)
 * Current Java 8 release – [6.4.0](Changes-in-6.4.0) 
   * classic (Maven Central only) – [6.4.1](Changes-in-6.4.1-classic)
 
