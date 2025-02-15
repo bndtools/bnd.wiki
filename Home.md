@@ -1,5 +1,5 @@
 # Welcome to the Bnd/Bndtools wiki!
-This wiki is for general Bnd/Bndtools developer information. The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org> for information on Bndtools. Also see the [read me](https://github.com/bndtools/bnd/README.md).
+This wiki is for general Bnd/Bndtools developer information. The Bnd user manual is at <https://bnd.bndtools.org>. See <https://bndtools.org> for information on Bndtools. Also see the [read me](https://github.com/bndtools/bnd/blob/master/README.md).
 
 ## Release notes
 
@@ -13,7 +13,7 @@ We are following a documented release process [Bnd Release Process](Release-Proc
 
 ## For users
 
-* [Questions](Questions)
+* [Questions / Forum](Questions)
 * [Ant Tasks](AntTasks)
 * [Buildpath Versions](Buildpath-Versions)
 * [Windows Locked Files](Windows-Locked-Files)
