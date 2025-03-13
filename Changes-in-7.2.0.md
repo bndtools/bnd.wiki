@@ -12,6 +12,8 @@ Code base requieres Java 17 (_breaking if you are coming from bnd <=6.4.x_)
 ## Bndtools
 
 * TBD
+* TODO Describe new Warning when using `-include`. See [-include: Show warning on counter-intuitive overwriting of properties ](https://github.com/bndtools/bnd/pull/6493#issuecomment-2708356861)
+* TODO mention [new pedantic warning on duplicate properties in same .bnd file](https://github.com/bndtools/bnd/pull/6501)
 
 ### Bugfixes
 
