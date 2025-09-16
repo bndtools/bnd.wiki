@@ -6,7 +6,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 
 Code base requieres Java 17 (_breaking if you are coming from bnd <=6.4.x_)
 
-- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+sort%3Aupdated-desc) 
+- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+sort%3Aupdated-desc) (Breaking changes [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+label%3Abreakingchange+sort%3Aupdated-desc+))
   - TBD update the URL date range
 
 ## Bndtools
