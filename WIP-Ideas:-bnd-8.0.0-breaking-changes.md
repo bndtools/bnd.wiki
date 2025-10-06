@@ -1,6 +1,9 @@
 This document collects ideas for things we would like to remove or change in a way that they will cause breaking changes.
 The reasons for doing so vary and include things like "deprecating and cutting off outdated features" or "revert sins from the past to make bnd easier to use"
 
+## Deprecation collector issue
+
+Also consider https://github.com/bndtools/bnd/issues/6756
 
 ## Make package substitution opt-in (instead of the default)
 
