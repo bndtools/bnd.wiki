@@ -1,0 +1,10 @@
+This document collects ideas for things we would like to remove or change in a way that they will cause breaking changes.
+The reasons for doing so vary and include things like "deprecating and cutting off outdated features" or "revert sins from the past to make bnd easier to use"
+
+
+## Make package substitution opt-in (instead of the default)
+
+- see https://github.com/bndtools/bnd/pull/6847 and make the behaviour of `-nosubstitution: true` the default
+- also make behaviour of `-noimport:=true` directive for `Export-Package` and `-exportcontents` the default, so that you have to explicitly enable substitution if you need that behaviour. 
+- Why: recent discussions turned out that substitution requires deep OSGi knowledge and "know what you do". So this should be rather opt-in. It would make life for non-OSGi library authors out there easier. 
+
