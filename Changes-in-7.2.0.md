@@ -7,19 +7,19 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 - [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies ) (Without Github Actions PRs [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+-author%3Aapp%2Fgithub-actions), only breaking changes [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+label%3Abreakingchange))
   - TBD update the URL date range
 
-## Bnd
+## Bnd / bndlib core
 
-* TBD
-* TODO Describe new Warning when using `-include`. See [-include: Show warning on counter-intuitive overwriting of properties ](https://github.com/bndtools/bnd/pull/6493#issuecomment-2708356861)
-* TODO mention [new pedantic warning on duplicate properties in same .bnd file](https://github.com/bndtools/bnd/pull/6501)
+* new Warning when using `-include`. See [-include: Show warning on counter-intuitive overwriting of properties ](https://github.com/bndtools/bnd/pull/6493#issuecomment-2708356861)
+* new pedantic warning on duplicate properties in same .bnd file (https://github.com/bndtools/bnd/pull/6501)
 * Java 24 & 25: Added support for JDK 24 and JDK 25. That means that bnd knows about packages of those newer JDKs and will consider them when calculating Import and Export versions.
 * less pedantic warnings "Imports that lack version ranges" for JDK packages (https://github.com/bndtools/bnd/pull/6508)
 * less pedantic "Duplicate name" warnings for Require-Capability, Provide-Capability and Export-Package (https://github.com/bndtools/bnd/pull/6502)
 * P2Exporter: Major improvements on the [P2Exporter](https://bnd.bndtools.org/plugins/p2export.html) for exporting P2 repositories. Support for SHA-256 checksums and P2 Signing (pgp.signatures) was added. We even use this now to create the P2 repository for bndtools itself (eating our own dogfood) (https://github.com/bndtools/bnd/pull/6808)
 * new -nosubstitution instruction to disable package substitution globally (comparable to -noimport:=true) (see https://bnd.bndtools.org/instructions/nosubstitution.html) (https://github.com/bndtools/bnd/pull/6847)
 * [Deprecation] Deprecate Search/Query feature in BndPomRepository: (https://github.com/bndtools/bnd/pull/6760)
+* Release: Reworked the releaser to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) for releasing to Maven Central
 
-## Bndtools
+## Bndtools Eclipse Plugin
 
 * **New Effective tab in Bnd Editors for .bnd and .bndrun files** which shows you what bnd "sees". This new editor is comparable to the "Effective POM" view known from Eclipse Maven and it shows the actual resolved values of the current files. It also shows you where a certain value is coming from (so called provenance). It contains a table and source code viewer for easy copy pasting.
 * Repo Browser: Performance improvements and fix of memory leak (https://github.com/bndtools/bnd/pull/6554)
