@@ -22,9 +22,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 ## Bndtools Eclipse Plugin
 
 * **New Effective tab in Bnd Editors** for .bnd and .bndrun files** which shows you what bnd "sees". This new editor is comparable to the "Effective POM" view known from Eclipse Maven. It shows can show actual resolved values of the current files, show merged properties and also errors you might have in macros. It also shows you where a certain value is coming from (provenance). It contains a table and source code view for easy copy pasting.
-
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/68639ce0-b72e-4d97-9c09-83d862c7cfc4" />
-
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/f2061bfc-c438-4236-a1a3-3e24698e585f" />
 
 * Repo Browser: Performance improvements and fix of memory leak (https://github.com/bndtools/bnd/pull/6554)
 * Repo Browser: new Refresh Cache (with re-download) action  (https://github.com/bndtools/bnd/pull/6435)
