@@ -38,6 +38,8 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
   *  Also improved the bnd manual which is now partly auto-generated for Header / Instructions / Commands. That way the docs are more up-to-date as some details and options are generated from meta-data in source code (https://github.com/bndtools/bnd/pull/6659) 
 * Bndtools Explorer: Add decorator for Undeclared package(s) on the project indicating that the project contains at least one package that is non-empty but is neither in -privatepackage or Export-Package. This is in addition to the existing decorator icons on package level, but with the advantage that you know see it afftected projects right away at the highest level (https://github.com/bndtools/bnd/pull/6781, https://github.com/bndtools/bnd/pull/6787)
 
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/9d259adf-7a70-490f-b783-1bdd41472ad4" />
+
 
 
 ### Bugfixes
