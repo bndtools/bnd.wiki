@@ -17,7 +17,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 * P2Exporter: Major improvements on the [P2Exporter](https://bnd.bndtools.org/plugins/p2export.html) for exporting P2 repositories. Support for SHA-256 checksums and P2 Signing (pgp.signatures) was added. We even use this now to create the P2 repository for bndtools itself (eating our own dogfood) (https://github.com/bndtools/bnd/pull/6808)
 * new -nosubstitution instruction to disable package substitution globally (comparable to -noimport:=true) (see https://bnd.bndtools.org/instructions/nosubstitution.html) (https://github.com/bndtools/bnd/pull/6847)
 * [Deprecation] Deprecate Search/Query feature in BndPomRepository: (https://github.com/bndtools/bnd/pull/6760)
-* Release: Reworked the releaser to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) for releasing to Maven Central
+* Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#releasing) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/)
 
 ## Bndtools Eclipse Plugin
 
@@ -35,7 +35,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 * Tooltips for instructions / headers in bnd editors (mainly source view) now contain help link to the bnd-manual. This makes it easier to get more help for an instruction. (https://github.com/bndtools/bnd/pull/6657)
   *  Also improved the bnd manual which is now partly auto-generated for Header / Instructions / Commands. That way the docs are more up-to-date as some details and options are generated from meta-data in source code (https://github.com/bndtools/bnd/pull/6659) 
 * Bndtools Explorer: Add decorator for Undeclared package(s) on the project indicating that the project contains at least one package that is non-empty but is neither in -privatepackage or Export-Package. This is in addition to the existing decorator icons on package level, but with the advantage that you know see it afftected projects right away at the highest level (https://github.com/bndtools/bnd/pull/6781, https://github.com/bndtools/bnd/pull/6787)
-* 
+
 
 
 ### Bugfixes
