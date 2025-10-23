@@ -17,6 +17,7 @@ This is a breaking release because we moved the code base to Java 17.
 ## Bnd
 
 * Removes Require-Capability for osgi.service AnyService
+* Imports-Package for `java.*` packages are now always automatically added except when the used OSGi framework is < 1.9 (before R7). The EE version is now ignored (https://github.com/bndtools/bnd/commit/b3eed2b2241f39ce2c628dcf4e2a4667e0a456e9).
 * Updated to require Java 17 or later.
 * Supports Multi release JARs
 * MavenBndRepository
