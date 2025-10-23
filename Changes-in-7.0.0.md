@@ -1,5 +1,7 @@
 # Bnd/Bndtools 7.0.0
 
+Release Date: 2023-10-06
+
 See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-snapshot-build-of-bndbndtools) section of the README for where to find Bnd/Bndtools.
 
 This is a breaking release because we moved the code base to Java 17.
