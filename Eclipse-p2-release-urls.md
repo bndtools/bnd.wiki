@@ -8,6 +8,7 @@ Content can be viewed inside Eclipse Oomph view `Repository Explorer`
 
 | version | url |
 |---------|-----|
+| 7.1.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/7.1.0/org.bndtools.p2-7.1.0.jar!/ |
 | 7.0.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/7.0.0/org.bndtools.p2-7.0.0.jar!/ |
 | 6.4.1  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.4.1/org.bndtools.p2-6.4.1.jar!/ |
 | 6.4.0  | jar:https://bndtools.jfrog.io/artifactory/update-latest/org/bndtools/org.bndtools.p2/6.4.0/org.bndtools.p2-6.4.0.jar!/ |
