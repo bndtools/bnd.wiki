@@ -11,3 +11,8 @@ Also consider https://github.com/bndtools/bnd/issues/6756
 - also make behaviour of `-noimport:=true` directive for `Export-Package` and `-exportcontents` the default, so that you have to explicitly enable substitution if you need that behaviour. 
 - Why: recent discussions turned out that substitution requires deep OSGi knowledge and "know what you do". So this should be rather opt-in. It would make life for non-OSGi library authors out there easier. 
 
+## Rework Tagging
+
+The way repository tags were added in 7.1 have the problem, that makes it hard to add new type of tags. 
+See https://github.com/bndtools/bnd/pull/6612#issuecomment-2898763421 
+So this might be a topic for a breaking change in 8.x where we rework how tagging works.
