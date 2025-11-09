@@ -17,3 +17,7 @@ We are following a documented release process [Bnd Release Process](Release-Proc
 * [Ant Tasks](AntTasks)
 * [Buildpath Versions](Buildpath-Versions)
 * [Windows Locked Files](Windows-Locked-Files)
+
+## Miscellaneous
+
+* [Ideas: Breaking changes for 8.0](https://github.com/bndtools/bnd/wiki/WIP-Ideas:-bnd-8.0.0-breaking-changes)
