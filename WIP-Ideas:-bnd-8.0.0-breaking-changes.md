@@ -20,4 +20,4 @@ So this might be a topic for a breaking change in 8.x where we rework how taggin
 
 ## Miscellaneous
 
-- Do no longer consider distribution management repos by default (https://github.com/bndtools/bnd/pull/6946)
+- BndMavenPlugin: Do no longer consider distribution management repos by default (https://github.com/bndtools/bnd/pull/6946)
