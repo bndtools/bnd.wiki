@@ -16,3 +16,8 @@ Also consider https://github.com/bndtools/bnd/issues/6756
 The way repository tags were added in 7.1 have the problem, that makes it hard to add new type of tags. 
 See https://github.com/bndtools/bnd/pull/6612#issuecomment-2898763421 
 So this might be a topic for a breaking change in 8.x where we rework how tagging works.
+
+
+## Miscellaneous
+
+- Do no longer consider distribution management repos by default (https://github.com/bndtools/bnd/pull/6946)
