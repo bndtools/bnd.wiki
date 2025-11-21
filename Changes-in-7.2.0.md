@@ -20,7 +20,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 * new -nosubstitution instruction to disable package substitution globally (comparable to -noimport:=true) (see https://bnd.bndtools.org/instructions/nosubstitution.html) (https://github.com/bndtools/bnd/pull/6847)
 * Added detection for `Proxy.newProxyInstance` calls to automatically include packages referenced by proxy interface methods. This works similarly to the existing `Class.forName` detection. There is a new [`-noproxyinterfaces`](https://bnd.bndtools.org/instructions/noproxyinterfaces.html) instruction to disable this behavior. (see https://github.com/bndtools/bnd/pull/6921)
 * [Deprecation] Deprecate Search/Query feature in BndPomRepository: (https://github.com/bndtools/bnd/pull/6760)
-* Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#releasing) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/)
+* Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#release-to-maven-central-via-sonatype-central-portal) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) (see also https://github.com/bndtools/bnd/pull/6952)
 * MavenBndRepository Release Signing: For [`-maven-release`](https://bnd.bndtools.org/instructions/maven_release.html) a `keyname` can now be specified along with the `passphrase`. This allows for more flexibility on systems which have multiple keys in the `gpg` keystore. Example: `-maven-release: pom,sign;keyname=${env;GNUPG_KEYNAME}, passphrase=${env;GNUPG_PASSPHRASE}` (See https://github.com/bndtools/bnd/pull/6932)
 
 ## Bndtools Eclipse Plugin
