@@ -102,6 +102,18 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 
 ## Known Issues
 
+* **biz.aQute.tester.junit-platform**: Upper bound for Junit Platform version 1.12 (JUnit Bom 5.12.2): There is an outstanding issue [[junit-platform] Tester incompatible with JUnit Platform 1.13.x](https://github.com/bndtools/bnd/issues/6651) (see also https://github.com/bndtools/bnd/pull/6655)
+
+So you have to use something like this to make it work. 
+
+```
+<groupId>org.junit</groupId>
+<artifactId>junit-bom</artifactId>
+<version>5.12.2</version>
+```
+
+With version 5.13.x it would fail. See related issue https://github.com/bndtools/bnd/issues/6971
+
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
     Note: This is not just an Eclipse issue on Windows 10. 
