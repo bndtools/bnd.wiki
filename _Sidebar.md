@@ -23,7 +23,7 @@
 * [Non-Workspace builds](Gradle-Plugin-for-non-Workspace-builds)
 * [PluginManagement](Gradle-PluginManagement-for-Bnd-Gradle-Plugins)
 * [Using Kotlin](Using-Kotlin-with-the-Bnd-Gradle-Plugin-for-Workspace-Builds)
-* [Kotlin DSL jar config](Configuring-the-jar-task-with-additional-bnd-instructions-using-Kotlin-DSL)
+* [Kotlin DSL jar config](Gradle-Configuring-the-jar-task-with-additional-bnd-instructions-using-Kotlin-DSL)
 
 ---
 

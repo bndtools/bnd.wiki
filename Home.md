@@ -12,13 +12,17 @@ This wiki is for general Bnd/Bndtools developer information. The Bnd user manual
 
 We are following a documented release process [Bnd Release Process](Release-Process)
 
-## For users
+## For users / communication
 
-* [Questions / Forum](Questions)
-* [Ant Tasks](AntTasks)
-* [Buildpath Versions](Buildpath-Versions)
-* [Windows Locked Files](Windows-Locked-Files)
+* [bnd doc](https://bnd.bndtools.org/)
+* [bndtools doc - Eclipse Plugin for bnd](https://bndtools.org/)
+* [Questions / Forum](https://bnd.discourse.group/)
+* (Until 2021 there was a google groups [mailing list](http://groups.google.com/group/bndtools-users/topics) which now inactive, but still might contain useful information.)
+
 
 ## Miscellaneous
 
+* [Ant Tasks](AntTasks)
+* [Buildpath Versions](Buildpath-Versions)
+* [Windows Locked Files](Windows-Locked-Files)
 * [Ideas: Breaking changes for 8.0](https://github.com/bndtools/bnd/wiki/WIP-Ideas:-bnd-8.0.0-breaking-changes)
