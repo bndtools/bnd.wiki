@@ -95,10 +95,10 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 ## Backward compatibility
 
 * All Bnd artifacts are built to run on Java 17 or later.
-* Bndtools is built to run on Eclipse 4.25 (2022-09) or later. So Bndtools may not run on older versions of Eclipse.
+* Bndtools is built to run on Eclipse 4.30 (2023-12) or later. So Bndtools may not run on older versions of Eclipse.
 * Bndtools m2e is built to run on Eclipse m2e 2.0.5 or later. So Bndtools m2e  may not run on older versions of Eclipse m2e.
 * The Bnd Maven plugins require a minimum of Maven 3.3.9. The `bnd-generate-maven-plugin`'s poorly named goal `bnd-generate` has been renamed `generate`
-* The Bnd Gradle plugins require a minimum of Gradle 8.0.
+* The Bnd Gradle plugins require a minimum of Gradle 8.0 and support Gradle 9.
 
 ## Known Issues
 
