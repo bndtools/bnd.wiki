@@ -4,48 +4,26 @@
 
 ---
 
-### Releases
-
-* [Changes in 7.3.0](Changes-in-7.3.0)
-* [Changes in 7.2.0](Changes-in-7.2.0)
-* [Changes in 7.1.0](Changes-in-7.1.0)
-* [Changes in 7.0.0](Changes-in-7.0.0)
-* [Changes in 6.4.1 classic](Changes-in-6.4.1-classic)
-* [Changes in 6.4.0](Changes-in-6.4.0)
-* [Changes in 6.3.1](Changes-in-6.3.1)
-* [Changes in 6.3.0](Changes-in-6.3.0)
-* [Changes in 6.2.0](Changes-in-6.2.0)
-* [Changes in 6.1.0](Changes-in-6.1.0)
-* [Changes in 6.0.0](Changes-in-6.0.0)
-* [Changes in 5.3.0](Changes-in-5.3.0)
-* [Changes in 5.2.0](Changes-in-5.2.0)
-* [Changes in 5.1.2](Changes-in-5.1.2)
-* [Changes in 5.1.1](Changes-in-5.1.1)
-* [Changes in 5.1.0](Changes-in-5.1.0)
-* [Changes in 5.0.1](Changes-in-5.0.1)
-* [Changes in 5.0.0](Changes-in-5.0.0)
-* [Changes in 4.3.1](Changes-in-4.3.1)
-* [Changes in 4.3.0](Changes-in-4.3.0)
-* [Changes in 4.2.1](Changes-in-4.2.1)
-* [Changes in 4.2.0](Changes-in-4.2.0)
-* [Changes in 4.1.0](Changes-in-4.1.0)
-* [Changes in 4.0.0](Changes-in-4.0.0)
-* [Changes in 3.5.0](Changes-in-3.5.0)
-* [Changes in 3.4.0](Changes-in-3.4.0)
-* [Changes in 3.3.0](Changes-in-3.3.0)
-* [Changes in 3.2.0](Changes-in-3.2.0)
+**Releases** (latest first)
+* [7.3.0](Changes-in-7.3.0) | [7.2.0](Changes-in-7.2.0) | [7.1.0](Changes-in-7.1.0) | [7.0.0](Changes-in-7.0.0)
+* [6.4.1](Changes-in-6.4.1-classic) | [6.4.0](Changes-in-6.4.0) | [6.3.1](Changes-in-6.3.1) | [6.3.0](Changes-in-6.3.0)
+* [6.2.0](Changes-in-6.2.0) | [6.1.0](Changes-in-6.1.0) | [6.0.0](Changes-in-6.0.0)
+* [5.3.0](Changes-in-5.3.0) | [5.2.0](Changes-in-5.2.0) | [5.1.2](Changes-in-5.1.2) | [5.1.1](Changes-in-5.1.1)
+* [5.1.0](Changes-in-5.1.0) | [5.0.1](Changes-in-5.0.1) | [5.0.0](Changes-in-5.0.0)
+* [4.3.1](Changes-in-4.3.1) | [4.3.0](Changes-in-4.3.0) | [4.2.1](Changes-in-4.2.1) | [4.2.0](Changes-in-4.2.0)
+* [4.1.0](Changes-in-4.1.0) | [4.0.0](Changes-in-4.0.0)
+* [3.5.0](Changes-in-3.5.0) | [3.4.0](Changes-in-3.4.0) | [3.3.0](Changes-in-3.3.0) | [3.2.0](Changes-in-3.2.0)
 
 ---
 
-### Gradle
-
-* [Gradle Plugin](Gradle-Plugin)
-* [Gradle Build Customizations](Gradle-Build-Customizations)
-* [Gradle Builder and java-library plugin](Gradle-Builder-and-java-library-plugin)
-* [Gradle Plugin for non-Workspace builds](Gradle-Plugin-for-non-Workspace-builds)
-* [Gradle PluginManagement for Bnd Gradle Plugins](Gradle-PluginManagement-for-Bnd-Gradle-Plugins)
-* [Using Kotlin with the Bnd Gradle Plugin for Workspace Builds](Using-Kotlin-with-the-Bnd-Gradle-Plugin-for-Workspace-Builds)
-* [Configuring the jar task with additional bnd instructions using Kotlin DSL](Configuring-the-jar-task-with-additional-bnd-instructions-using-Kotlin-DSL)
+**Gradle**
+* [Plugin](Gradle-Plugin)
+* [Build Customizations](Gradle-Build-Customizations)
+* [Builder & java-library](Gradle-Builder-and-java-library-plugin)
+* [Non-Workspace builds](Gradle-Plugin-for-non-Workspace-builds)
+* [PluginManagement](Gradle-PluginManagement-for-Bnd-Gradle-Plugins)
+* [Using Kotlin](Using-Kotlin-with-the-Bnd-Gradle-Plugin-for-Workspace-Builds)
+* [Kotlin DSL jar config](Configuring-the-jar-task-with-additional-bnd-instructions-using-Kotlin-DSL)
 
 ---
 
