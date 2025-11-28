@@ -5,7 +5,8 @@
 ---
 
 **Releases** (latest first)
-* [WIP 7.3.0](Changes-in-7.3.0) | [7.2.0](Changes-in-7.2.0) | [**latest Release 7.1.0**](Changes-in-7.1.0) | [7.0.0](Changes-in-7.0.0)
+* [WIP 7.3.0](Changes-in-7.3.0) | [7.2.0](Changes-in-7.2.0)
+* [**latest Release 7.1.0**](Changes-in-7.1.0) | [7.0.0](Changes-in-7.0.0)
 * [6.4.1](Changes-in-6.4.1-classic) | [6.4.0](Changes-in-6.4.0) | [6.3.1](Changes-in-6.3.1) | [6.3.0](Changes-in-6.3.0)
 * [6.2.0](Changes-in-6.2.0) | [6.1.0](Changes-in-6.1.0) | [6.0.0](Changes-in-6.0.0)
 * [5.3.0](Changes-in-5.3.0) | [5.2.0](Changes-in-5.2.0) | [5.1.2](Changes-in-5.1.2) | [5.1.1](Changes-in-5.1.1)
