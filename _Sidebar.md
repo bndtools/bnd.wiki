@@ -13,6 +13,7 @@
 * [4.3.1](Changes-in-4.3.1) | [4.3.0](Changes-in-4.3.0) | [4.2.1](Changes-in-4.2.1) | [4.2.0](Changes-in-4.2.0)
 * [4.1.0](Changes-in-4.1.0) | [4.0.0](Changes-in-4.0.0)
 * [3.5.0](Changes-in-3.5.0) | [3.4.0](Changes-in-3.4.0) | [3.3.0](Changes-in-3.3.0) | [3.2.0](Changes-in-3.2.0)
+* [2.2.0](Changes-in-2.2.0)
 
 ---
 
@@ -32,7 +33,6 @@
 * [AntTasks](AntTasks)
 * [Baselining [beta]](Baselining-[beta])
 * [Blurry Form Text on High-Resolution Displays](Blurry-Form-Text-on-High-Resolution-Displays)
-* [bnd 2.2.0.REL](bnd-2.2.0.REL)
 * [Bnd toolchain parity table](Bnd-toolchain-parity-table)
 * [bnddistribute](bnddistribute)
 * [Buildpath Versions](Buildpath-Versions)
