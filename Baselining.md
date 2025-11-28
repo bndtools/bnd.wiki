@@ -19,6 +19,3 @@ If no `file` nor `version` is specified then the last version from the repositor
 The target jar is searched in the _release repo_. The default release repo is the first writable repo. This can be overridden with the -releaserepo macro. Since the release repo might be different than the baseline repo, if is possible to use another repo for the baseline with the `-baselinerepo` macro. For example, the following sets the baseline repo explicitly to the JPM repo.
 
      -baselinerepo: JPM
-
-# Issues
-Currently the GUI does not specifically report any issues with the baselining, the only information is the text from the error message. However, it is planned to provide markers for baselining. Both the packageinfo and the violating source change should be marked.
