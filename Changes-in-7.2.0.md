@@ -28,6 +28,10 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 * [Deprecation] Deprecate Search/Query feature in BndPomRepository: (https://github.com/bndtools/bnd/pull/6760)
 * Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#release-to-maven-central-via-sonatype-central-portal) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) (see also https://github.com/bndtools/bnd/pull/6952)
 * MavenBndRepository Release Signing: For [`-maven-release`](https://bnd.bndtools.org/instructions/maven_release.html) a `keyname` can now be specified along with the `passphrase`. This allows for more flexibility on systems which have multiple keys in the `gpg` keystore. Example: `-maven-release: pom,sign;keyname=${env;GNUPG_KEYNAME}, passphrase=${env;GNUPG_PASSPHRASE}` (See https://github.com/bndtools/bnd/pull/6932)
+* **ProjectLauncher#getCommand()** - Externalizes command-line creation for easier launcher extension
+* **Exploded bundle manifest support** - Reads manifests from folder-based bundles, not just JARs
+* **BuildListener moved to API** - No longer requires direct `bndtools.core` reference for build notifications
+* **aQute.bnd.maven.lib.configuration.BndConfiguration refactor** - Extracts maven-project configuration logic from `AbstractBndMavenPlugin` for better reuse
 
 ## Bndtools Eclipse Plugin
 
@@ -63,6 +67,10 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 * fix "Missing system library" error in Eclipse > 2024-12 (https://github.com/bndtools/bnd/pull/6577)
 * Add dependencies in [sub-bundle](https://bnd.bndtools.org/instructions/sub.html) pom.xml when using `-pom:true` in combination with `-sub` (https://github.com/bndtools/bnd/pull/6726)
 * MavenBndRepo: Fix for Already closed error (https://github.com/bndtools/bnd/pull/6763)
+* **MessageReporter#details NPE** - Returns `this` instead of `null` for method chaining
+* **Off-by-one in AbstractBndMavenPlugin** - Corrects line number indexing (bnd 0-based → BuildContext 1-based)
+* **DS annotation error reporting** - Associates errors with source files instead of pom.xml
+* **Eclipse filter expression** - Fixes missing dot in `.BndtoolsJAREditorTempFiles` filter
 
 
 ## Bndtools m2e
@@ -85,7 +93,7 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 
 ## Bnd Maven Plugins
 
-* TBD
+* **Explicit biz.aQute.bnd.maven dependency** - Prevents invoker-test from pulling stale artifacts
 
 ##  Bnd Gradle Plugins
 
@@ -113,6 +121,8 @@ So you have to use something like this to make it work.
 ```
 
 With version 5.13.x it would fail. See related issue https://github.com/bndtools/bnd/issues/6971
+
+* Notice: Gradle Configuration Cache is [not supported for bnd workspace builds](https://github.com/bndtools/bnd/tree/master/gradle-plugins#gradle-configuration-cache-not-supported) (this problem exists for long, we just mention it again)
 
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
