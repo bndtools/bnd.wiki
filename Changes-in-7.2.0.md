@@ -34,9 +34,12 @@ Note: RC2 was not announced as it was just an intermediate build required to bui
 * **Exploded bundle manifest support** - Reads manifests from folder-based bundles, not just JARs
 * **BuildListener moved to API** - No longer requires direct `bndtools.core` reference for build notifications
 * **aQute.bnd.maven.lib.configuration.BndConfiguration refactor** - Extracts maven-project configuration logic from `AbstractBndMavenPlugin` for better reuse
+* New Bnd Cheatsheet: https://github.com/bndtools/workspace-templates/blob/master/cheatsheet/org.bndtools.cheatsheet/bnd.bnd This file demonstrates the usage of bnd macros and other instructions. You can use it standalone as is or [install it as a Template Fragment](https://bnd.bndtools.org/chapters/620-template-fragments.html#template-fragments) into your bnd workspace e.g. in Eclipse bndtools.
+
 
 ## Bndtools Eclipse Plugin
 
+* Eclipse Installation via P2 Repo shows two Category entries. See [here for details](https://github.com/bndtools/bnd/issues/6974#issuecomment-3606336768). You at least have to select the first "Bndtools" entry. (See https://github.com/bndtools/bnd/pull/6985)
 * **New Effective tab in Bnd Editors** for .bnd and .bndrun files** which shows you what bnd "sees". This new editor is comparable to the "Effective POM" view known from Eclipse Maven. It shows can show actual resolved values of the current files, show merged properties and also errors you might have in macros. It also shows you where a certain value is coming from (provenance). It contains a table and source code view for easy copy pasting.
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/f2061bfc-c438-4236-a1a3-3e24698e585f" />
 
