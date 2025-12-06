@@ -1,4 +1,4 @@
-# Bnd/Bndtools 7.2.0 (RC3 in progress, not released yet)
+# Bnd/Bndtools 7.2.0 (RC9 in progress, not released yet)
 
 Release date: TBD
 
@@ -7,12 +7,12 @@ See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-s
 - [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies ) (Without Github Actions PRs [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+-author%3Aapp%2Fgithub-actions), only breaking changes [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+label%3Abreakingchange))
   - TBD update the URL date range
 
-## Testing the latest release candidate 7.2.0-RC3
+## Testing the latest release candidate 7.2.0-RC9
 
-Note: RC2 was not announced as it was just an intermediate build required to build RC3. 
+Note: RC2 was not announced as it was just an intermediate build required to build RC9. 
 
 - Eclipse P2 Update Site – https://bndtools.jfrog.io/bndtools/update-rc
-- Libs: https://bndtools.jfrog.io/bndtools/libs-release/ (e.g. https://bndtools.jfrog.io/ui/native/libs-release/biz/aQute/bnd/ and search the 7.2.0-RC3 folder the lib you are interested in e.g. [biz.aQute.bnd](https://bndtools.jfrog.io/artifactory/libs-release/biz/aQute/bnd/biz.aQute.bnd/7.2.0-RC3/))
+- Libs: https://bndtools.jfrog.io/bndtools/libs-release/ (e.g. https://bndtools.jfrog.io/ui/native/libs-release/biz/aQute/bnd/ and search the 7.2.0-RC9 folder the lib you are interested in e.g. [biz.aQute.bnd](https://bndtools.jfrog.io/artifactory/libs-release/biz/aQute/bnd/biz.aQute.bnd/7.2.0-RC9/))
 - Gradle - using Release Candidates: https://github.com/bndtools/bnd/tree/master/gradle-plugins#using-the-latest-milestonerelease-candidate-build-of-the-bnd-gradle-plugins
 - Maven - using Release Candidates: https://github.com/bndtools/bnd/tree/master/maven-plugins#using-the-latest-milestonerelease-candidate-build-of-the-bnd-maven-plugins
 
