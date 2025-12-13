@@ -22,3 +22,4 @@ So this might be a topic for a breaking change in 8.x where we rework how taggin
 
 - BndMavenPlugin: Do no longer consider distribution management repos by default (https://github.com/bndtools/bnd/pull/6946)
 - Remove experimental OpenAI stuff: Since so many AI coding Agents exists now, I don't think anybody will continue maintaining the one in bndtools. See package `org.bndtools.refactor.ai`
+- Make `-reproducible: true` and `-noextraheaders: true` the default, because reproducible builds are a good thing
