@@ -1,20 +1,10 @@
-# Bnd/Bndtools 7.2.0 (RC9 in progress, not released yet)
+# Bnd/Bndtools 7.2.0
 
-Release date: TBD
+Release date: 2025/12/26
 
 See the [Release](https://github.com/bndtools/bnd#using-the-latest-development-snapshot-build-of-bndbndtools) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
 
-- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies ) (Without Github Actions PRs [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+-author%3Aapp%2Fgithub-actions), only breaking changes [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-29+-label%3Adependencies+label%3Abreakingchange))
-  - TBD update the URL date range
-
-## Testing the latest release candidate 7.2.0-RC9
-
-Note: RC2 was not announced as it was just an intermediate build required to build RC9. 
-
-- Eclipse P2 Update Site – https://bndtools.jfrog.io/bndtools/update-rc
-- Libs: https://bndtools.jfrog.io/bndtools/libs-release/ (e.g. https://bndtools.jfrog.io/ui/native/libs-release/biz/aQute/bnd/ and search the 7.2.0-RC9 folder the lib you are interested in e.g. [biz.aQute.bnd](https://bndtools.jfrog.io/artifactory/libs-release/biz/aQute/bnd/biz.aQute.bnd/7.2.0-RC9/))
-- Gradle - using Release Candidates: https://github.com/bndtools/bnd/tree/master/gradle-plugins#using-the-latest-milestonerelease-candidate-build-of-the-bnd-gradle-plugins
-- Maven - using Release Candidates: https://github.com/bndtools/bnd/tree/master/maven-plugins#using-the-latest-milestonerelease-candidate-build-of-the-bnd-maven-plugins
+- [See Pull Requests](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-26+-label%3Adependencies ) (Without Github Actions PRs [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-26+-label%3Adependencies+-author%3Aapp%2Fgithub-actions), only breaking changes [here](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+updated%3A2024-11-13..2025-12-26+-label%3Adependencies+label%3Abreakingchange))
 
 
 ## Bnd / bndlib core
@@ -81,7 +71,7 @@ Note: RC2 was not announced as it was just an intermediate build required to bui
 
 ## Bndtools m2e
 
-* TBD
+- Nothing
 
 ## Bnd CLI / Command Line 
 
@@ -91,7 +81,7 @@ Note: RC2 was not announced as it was just an intermediate build required to bui
  * new `--fragment` option for `bnd add workspace` (e.g. `bnd add workspace --fragment osgi --fragment gradle myworkspace`) (see https://bnd.bndtools.org/commands/add.html#workspace)
  * When installing templates from 3rd party developers a confirmation dialog is displayed for security purposes
  * Experimental: new Commands: `bnd dev` & `bnd build -watch` for continuous build run workflow (see https://bnd.bndtools.org/commands/dev.html). This allows IDE-independent live coding workflow known from the javascript / npm world e.g. "vue-cli serve" (see) which starts a dev-webserver and allows for hot code reloading when changes are detected. It is an attempt to make the Eclipse experience of "Build automatically" available, but without Eclipse - so theoretically you can use any text editor VSCode, vim / neovim etc. (https://github.com/bndtools/bnd/pull/6768)
- * 
+
 
 ## Documentation
 
@@ -129,6 +119,8 @@ So you have to use something like this to make it work.
 With version 5.13.x it would fail. See related issue https://github.com/bndtools/bnd/issues/6971
 
 * Notice: Gradle Configuration Cache is [not supported for bnd workspace builds](https://github.com/bndtools/bnd/tree/master/gradle-plugins#gradle-configuration-cache-not-supported) (this problem exists for long, we just mention it again)
+
+* The Release feature of bndtools Eclipse Plugin does not yet support the new Sonatype Central Publishing Portal (This was left out, because the new sonatype publishing is still subject to change, and was mainly focused to deploy bnd itself. Maybe it will come in 7.2.x patch release or 7.3.0)
 
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
