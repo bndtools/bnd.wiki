@@ -6,6 +6,8 @@ This is a description of the release process. This process can currently be exec
 * BJ Hargrave @bjhargrave 
 * Neil Bartlett @njbartlett 
 * Raymond Auge @rotty3000
+* Peter Kirschner @peterkir
+* Christoph Rüger @chrisrueger
 
 ## Credentials
 
@@ -50,7 +52,13 @@ All code is stored on Github in https://github.com/bndtools/bnd (BNDREPO). The n
 
 <img width="504" alt="image" src="https://user-images.githubusercontent.com/200494/73195185-b7ba6000-412d-11ea-879c-bbf8d89361da.png">
 
-This process describes the steps to go from V1 to V2, where V1 and V2 are valid OSGi versions with a MAJOR.MINOR.MICRO for (no qualifier). For example, V1 could be `5.1.0`. This release process is not an atomic process, it can take a few weeks. During these weeks, a number of _release candidates_ (RCx) are provided for the users to test against. 
+This process describes the steps to go from V1 to V2, where V1 and V2 are valid OSGi versions with a MAJOR.MINOR.MICRO for (no qualifier). 
+
+For example, let's say you want to release `7.3.0`: 
+- V1 would be `7.3.0`
+- V2 would be `7.4.0`. 
+
+This release process is not an atomic process, it can take a few weeks. During these weeks, a number of _release candidates_ (RCx) are provided for the users to test against. 
 
 First, the `master` and `next` branch are prepared for a release cycle. The `master` branch is moved from V1-SNAPSHOT to V2-SNAPSHOT while the `next` branch still uses the version V1-SNAPSHOT. The branches are properly tagged and build, this is detailed later in a checklist. Their build output will go to `libs-snapshot-local` but `master` will now build a new snapshot version `V2-SNAPSHOT` and `next` will build the `V1-SNAPSHOT`. 
 
@@ -82,6 +90,15 @@ Set `next` branch to state of `master` branch.
 git branch --force next master
 ```
 
+Execute the `release.sh` script for the next steps:
+
+```script
+# Step 1: On master, prepare for V2 development stream
+.github/scripts/release.sh --mode first-rc --release-version V1 --next-version V2 --rc 1
+```
+
+This should do the following:
+
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml`, in the `<properties>` element from `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
@@ -89,21 +106,51 @@ git branch --force next master
 * Update `gradle-plugins/gradle.properties`from `bnd_version: V1-SNAPSHOT` to `bnd_version: V2-SNAPSHOT`.
 * Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__` property in it to V2. Make sure to copy the previous content!
 
-Build master and push:
+The `release.sh` script will output the following with instructions what to do next:
 
-```script
-git add .
-git commit -m "build: Start V2 stream"
-git tag -s V2.DEV
-./gradlew clean :gradle-plugins:clean
-./mvnw --file=maven-plugins clean
-./gradlew :build
-./gradlew :gradle-plugins:build
-./mvnw --file=maven-plugins install
-git push origin master V2.DEV
+```
+--rc 1
+[INFO] ==========================================
+[INFO] Mode: First Release Candidate
+[INFO] Release Version (V1): V1
+[INFO] Next Version (V2): V2
+[INFO] RC Number: 1
+[INFO] ==========================================
+
+[INFO] Step 1: Preparing master branch for V2 (V2)
+[INFO] ------------------------------------------
+[INFO] Updating cnf/build.bnd
+[INFO] Updating biz.aQute.bndlib/src/aQute/bnd/osgi/About.java
+[INFO] Updating biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java
+[INFO] Updating maven-plugins/bnd-plugin-parent/pom.xml
+[INFO] Updating gradle-plugins/gradle.properties
+[INFO] Updating gradle-plugins/README.md
+[INFO] Creating biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd
+
+[INFO] Master branch changes complete.
+[INFO] 
+[INFO] Next steps for master branch:
+[INFO]   1. Review changes with: git diff
+[INFO]   2. Commit: git add . && git commit -m 'build: Start V2 stream'
+[INFO]   3. Tag: git tag -s V2.DEV
+[INFO]   4. Build and verify:
+[INFO]        ./gradlew clean :gradle-plugins:clean
+[INFO]        ./mvnw --file=maven-plugins clean
+[INFO]        ./gradlew :build
+[INFO]        ./gradlew :gradle-plugins:build
+[INFO]        ./mvnw --file=maven-plugins install
+[INFO]   5. Push: git push origin master V2.DEV
+[INFO] 
+[INFO] After pushing master, prepare the 'next' branch:
+[INFO]   git checkout next
+[INFO]   release.sh --mode prepare-next --release-version V1 --next-version V2 --rc 1
+
+[INFO] Script completed. Please review the changes before committing.
 ```
 
-You can look at a sample [PR](https://github.com/bndtools/bnd/pull/5772/files)
+Note: Depending on your git setup `git push origin` could also mean `git push upstream`.
+
+You can look at a past sample [PR](https://github.com/bndtools/bnd/pull/5772/files)
 
 * Create a new V2 wiki `Changes in V2` page, e.g. https://github.com/bndtools/bnd/wiki/Changes-in-V2. Don't forget to add this to the wiki home page.
 
@@ -118,18 +165,54 @@ Prepare the `next` branch.
 git checkout next
 ```
 
-In the paragraphs below, `RC1` can be any desired Maven version qualifier.
+Execute the `release.sh` script again:
+
+```script
+# Step 2: On next, prepare for V1-RC1 release
+.github/scripts/release.sh --mode prepare-next --release-version 7.2.0 --next-version 7.3.0 --rc 1
+```
+
+This will do the following:
+
+Note: In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
 * Update `gradle.properties`:  Set `bnd_version=[V1-RC,V2)`. For example, `bnd_version=[6.1.0-RC,6.2)`. This locks down to the current version of the Gradle plugin used to build. `RC` is used without a following number.
 * Update `cnf/build.bnd` to uncomment `#-snapshot:` and change to `-snapshot: RC1`.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-SNAPSHOT` with `-RC1` in the `<properties>` element,  `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
-```script
-git add .
-git commit -m "build: Build Release V1.RC1"
-git tag -s V1.RC1
-git push --force origin next V1.RC1
+
+The `release.sh` script will output the following with instructions what to do next:
+
+```
+[INFO] ==========================================
+[INFO] Mode: Prepare Next Branch for RC
+[INFO] Release Version (V1): V1
+[INFO] Next Version (V2): V2
+[INFO] RC Number: 1
+[INFO] ==========================================
+
+[INFO] Preparing next branch for V1.RC1 (V1-RC1)
+[INFO] ------------------------------------------
+[INFO] Updating gradle.properties
+[INFO] Updating cnf/build.bnd
+[INFO] Updating maven-plugins/bnd-plugin-parent/pom.xml
+[INFO] Updating gradle-plugins/gradle.properties
+
+[INFO] Changes complete.
+[INFO] 
+[INFO] Next steps:
+[INFO]   1. Review changes with: git diff
+[INFO]   2. Commit: git add . && git commit -m 'build: Build Release V1.RC1'
+[INFO]   3. Tag: git tag -s V1.RC1
+[INFO]   4. Push: git push --force origin next V1.RC1
+[INFO] 
+[INFO] After pushing, update JFROG manually (see release process documentation).
+[INFO] 
+[INFO] To see changes since last release:
+[INFO]   git shortlog V1.DEV..next --no-merges
+
+[INFO] Script completed. Please review the changes before committing.
 ```
 
 * Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-rc/edit) P2 repository must be changed to point to the RC P2 artifact.
@@ -151,15 +234,48 @@ git checkout next
 git cherry-pick ...
 ```
 
+Execute the `release.sh` script again:
+
+```script
+# Subsequent RC: Update to V1-RC2
+.github/scripts/release.sh --mode next-rc --release-version V1 --rc 2
+```
+
+The script will do the following:
+
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
 
-```script
-git add .
-git commit -m "build: Build Release V1.RC2"
-git tag -s V1.RC2
-git push origin next V1.RC2
+And will output:
+
+```
+[INFO] ==========================================
+[INFO] Mode: Next Release Candidate
+[INFO] Release Version: V1
+[INFO] New RC Number: 2
+[INFO] ==========================================
+
+[INFO] Updating next branch from RC1 to RC2
+[INFO] ------------------------------------------
+[INFO] Updating cnf/build.bnd
+[INFO] Updating maven-plugins/bnd-plugin-parent/pom.xml
+[INFO] Updating gradle-plugins/gradle.properties
+
+[INFO] Changes complete.
+[INFO] 
+[INFO] Next steps:
+[INFO]   1. Review changes with: git diff
+[INFO]   2. Commit: git add . && git commit -m 'build: Build Release V1.RC2'
+[INFO]   3. Tag: git tag -s V1.RC2
+[INFO]   4. Push: git push origin next V1.RC2
+[INFO] 
+[INFO] After pushing, update JFROG manually (see release process documentation).
+[INFO] 
+[INFO] To see changes since last release:
+[INFO]   git shortlog V1.DEV..next --no-merges
+
+[INFO] Script completed. Please review the changes before committing.
 ```
 
 * Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`. Make sure not to remove any of the previous V1 RC releases.
@@ -171,38 +287,60 @@ git shortlog V1.DEV..next --no-merges
 
 ## Release
 
+Execute the `release.sh` script again:
+
+```script
+# Final release of 7.2.0
+.github/scripts/release.sh --mode release --release-version V1
+```
+
+The script will do the following:
+
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
 * Update `gradle-plugins/gradle.properties` to remove `-RCx` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
-```script
-git add .
-git commit -m "build: Build Release V1"
-git tag -s V1
-git push origin next V1
+and will output:
+
+```
+[INFO] ==========================================
+[INFO] Mode: Final Release
+[INFO] Release Version: V1
+[INFO] ==========================================
+
+[INFO] Updating next branch for final release
+[INFO] ------------------------------------------
+[INFO] Updating cnf/build.bnd
+[INFO] Updating maven-plugins/bnd-plugin-parent/pom.xml
+[INFO] Updating gradle-plugins/gradle.properties
+
+[INFO] Changes complete.
+[INFO] 
+[INFO] Next steps:
+[INFO]   1. Review changes with: git diff
+[INFO]   2. Commit: git add . && git commit -m 'build: Build Release V1'
+[INFO]   3. Tag: git tag -s V1
+[INFO]   4. Push: git push origin next V1
+[INFO] 
+[INFO] After the push, the release will be built and released into libs-release-local.
+
+[INFO] Script completed. Please review the changes before committing.
 ```
 
 After the push, the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
+
+Also all artifacts will be signed and automatically uploaded to Sonatype Maven Central Publisher Portal in a pending state. 
+But the final release to Maven Central must happen manually in Sonatype.
 
 ## Post Release
 
 ### Maven Central
 
-The next step is to sign and publish the release on Maven Central.
+In Sonatype there are 2 namespaces:
+- biz.aQute
+- org.bndtools
 
-```script
-bnd nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ sign --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include "/V1/?" --xclude "/biz.aQute.remote.test."
-```
-
-The `--include` option must use the version being released. If you want to use a gpg key other than the default key, add a `--key` option after `sign` to specify the key ID to use. You can also specify the  [connections settings](https://bnd.bndtools.org/instructions/connection-settings.html) to use with the `--settings` option after `nexus`. For example, assuming the environment variables `REPOSITORY_USERNAME` and `REPOSITORY_PASSWORD` are set to your OSS Nexus Sonatype credentials,:
-
-```script
-bnd --trace nexus --url https://oss.sonatype.org/service/local/staging/deploy/maven2/ --settings "server;id=https://oss.sonatype.org;username=${REPOSITORY_USERNAME};password=${REPOSITORY_PASSWORD}" sign --key 59CF9EAC --from https://bndtools.jfrog.io/bndtools/libs-release-local/ --include "/6.0.0/?" --xclude "/biz.aQute.remote.test."
-```
-
-* Verify the Maven Nexus repos on https://oss.sonatype.org in the staging repositories. There will be a staging repository for `bizaqute` and for `orgbndtools` since we use two group ids.
-* Close each repository.
-* Release each repository.
+TODO: Describe the new Sonatype process
 
 ### GitHub Release
 
@@ -236,17 +374,24 @@ Brain damaged UI:
 
 ### Publish to Gradle Plugin portal
 
-After the release is available in Maven Central, checkout the `next` branch at the `V1` tag. Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. Then clean, build and run the `publishPlugins` task to publish the plugins. Make sure to use Java 17 as the build JDK.
+After the release is available in Maven Central, we publish the Gradle Plugins to https://plugins.gradle.org/search?term=biz.aQute
 
-```script
-git checkout next
-cd gradle-plugins/biz.aQute.bnd.gradle
-../gradlew clean
-../gradlew build
-../gradlew publishPlugins
-```
+We use a Github Actions Workflow: https://github.com/bndtools/bnd/actions/workflows/gradle_plugin_release.yml
 
-### Master branch baselining
+This action will work on the `next` branch at the `V1` tag.
+Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. 
+
+
+### Master branch baselining and Release documentation
+
+We use a Github Action: https://github.com/bndtools/bnd/actions/workflows/postrelease.yml for 
+
+- Updating baselining in the master branch
+- Adding bnd Release Documentation
+
+This `postrelease.yml` does the following (which you NOT have to do manually. We just write it here to document the manual steps)
+
+#### Updating baselining in the master branch
 
 After the release is available from Maven Central, we must update the baselining in the master branch. 
 
@@ -254,6 +399,27 @@ After the release is available from Maven Central, we must update the baselining
 * If the V1 release added new artifacts which weren't in the previous release and that should be baselined, edit `cnf/ext/baseline.mvn` to add references to the new artifacts and edit the artifact's project's `bnd.bnd` file to add `-baseline: *` so that the project will now baseline.
 
 Any baselining problems which show up in the master branch after updating the baselining information must be addressed.
+
+#### Adding bnd Release Documentation
+
+* Checkout the `next` branch.
+* `cd docs`
+* Edit `_config.yml` setting the properties:
+  ```
+  releasename: V1
+  baseurl: /releases/V1
+  ```
+  replacing `V1` for the actual version
+  
+  **Note:** Make sure to leave `baseurl` unset in the `master` branch.
+* Build the site using `bundle exec jekyll build`. If you don't have the Ruby Gems installed, run `./build.sh` to install them and build the site.
+* Checkout the `master` branch. This will leave the generated contents in `_site` in place.
+* Make a new folder `releases/V1`.
+* Copy the generated contents in `_site` into the new `releases/V1` folder. Make sure to remove all non-`.html` files that are in the `releases/V1` folder. Also remove the `releases/V1/releases` folder.
+* `git add releases/V1`
+* `git restore _config.yml`
+* Commit and make a pull request.
+
 
 ### Website
 
@@ -284,22 +450,15 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
 * Verify the supported platforms and Eclipse releases.
 * Update the version number to V1
 
-### Adding bnd Release Documentation
 
-* Checkout the `next` branch.
-* `cd docs`
-* Edit `_config.yml` setting the properties:
-  ```
-  releasename: V1
-  baseurl: /releases/V1
-  ```
-  replacing `V1` for the actual version
-  
-  **Note:** Make sure to leave `baseurl` unset in the `master` branch.
-* Build the site using `bundle exec jekyll build`. If you don't have the Ruby Gems installed, run `./build.sh` to install them and build the site.
-* Checkout the `master` branch. This will leave the generated contents in `_site` in place.
-* Make a new folder `releases/V1`.
-* Copy the generated contents in `_site` into the new `releases/V1` folder. Make sure to remove all non-`.html` files that are in the `releases/V1` folder. Also remove the `releases/V1/releases` folder.
-* `git add releases/V1`
-* `git restore _config.yml`
-* Commit and make a pull request.
+### Update Oomph Setups
+
+Update the oomph setup scripts and P2 Repos for the org.bndtools.p2 bundle:
+
+- https://bndtools.org/bndtools.p2.repo/V1/
+- and make sure that it is also available under - https://bndtools.org/bndtools.p2.repo/latest/
+
+Check and update oomph Setups, which are referenced on the bndtools https://bndtools.org/installation.html page.
+- https://bndtools.org/bndtools.p2.repo
+
+TODO Document the process
