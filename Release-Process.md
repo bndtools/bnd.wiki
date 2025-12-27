@@ -169,7 +169,7 @@ Execute the `release.sh` script again:
 
 ```script
 # Step 2: On next, prepare for V1-RC1 release
-.github/scripts/release.sh --mode prepare-next --release-version 7.2.0 --next-version 7.3.0 --rc 1
+.github/scripts/release.sh --mode prepare-next --release-version V1 --next-version V2 --rc 1
 ```
 
 This will do the following:
@@ -290,7 +290,7 @@ git shortlog V1.DEV..next --no-merges
 Execute the `release.sh` script again:
 
 ```script
-# Final release of 7.2.0
+# Final release of V1
 .github/scripts/release.sh --mode release --release-version V1
 ```
 
