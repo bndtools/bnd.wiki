@@ -11,20 +11,13 @@ This is a description of the release process. This process can currently be exec
 
 ## Credentials
 
-* [OSS Nexus Sonatype](https://oss.sonatype.org/) – You need to ask for an account [via JIRA](https://issues.sonatype.org/browse/OSSRH-54717). Use a user token created via `Profile`. These credentials are expected to be in `~/.bnd/connection-settings.xml`
+* [Maven Central Repository Sonatype](https://central.sonatype.com/) – You need to signup for an account.
+[Create an API token](https://central.sonatype.com/usertoken#:~:text=Tokens-,Generate,-User%20Token). 
+These credentials are expected to be in `~/.bnd/connection-settings.xml`
 
-```xml
-<server>
-   <id>https://oss.sonatype.org</id>
-   <username>USERNAMETOKEN</username>
-   <password>USERPASSWORDTOKEN</password>
-   <verify>false</verify>
-   <trust></trust>
-</server>
-```
-* JFrog – BJ or Peter can create you an account. Both are admins on the JFrog repo.
-* Github – You need an account n Github
-* Eclipse – You need an account on Eclipse Marketplace
+* JFrog – BJ, both Peter's and Chris can create you an account. All are admins on the JFrog repo.
+* Github – You need an Github account
+* Eclipse – You need an account on [Eclipse Marketplace](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool) / [edit entry](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit)
 
 ## Binary Repos
 
