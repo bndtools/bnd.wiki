@@ -90,7 +90,8 @@ Execute the `release.sh` script for the next steps:
 .github/scripts/release.sh --mode first-rc --release-version V1 --next-version V2 --rc 1
 ```
 
-This should do the following:
+<details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
+
 
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
@@ -99,7 +100,7 @@ This should do the following:
 * Update `gradle-plugins/gradle.properties`from `bnd_version: V1-SNAPSHOT` to `bnd_version: V2-SNAPSHOT`.
 * Create `biz.aQute.bndlib/src/aQute/bnd/build/V2.bnd` file for the V2 version and set the `__versiondefaults__` property in it to V2. Make sure to copy the previous content!
 
-The `release.sh` script will output the following with instructions what to do next:
+Output example:
 
 ```
 --rc 1
@@ -140,6 +141,7 @@ The `release.sh` script will output the following with instructions what to do n
 
 [INFO] Script completed. Please review the changes before committing.
 ```
+</details>
 
 Note: Depending on your git setup `git push origin` could also mean `git push upstream`.
 
@@ -151,6 +153,7 @@ You can look at a past sample [PR](https://github.com/bndtools/bnd/pull/5772/fil
   * The [update-snapshot](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-snapshot/edit) P2 repository must be changed to point to the new SNAPSHOT P2 artifact. 
    * Make sure the **Local Repository** is `libs-snapshot-local` and the **Path Suffix** is `org/bndtools/org.bndtools.p2/V2-SNAPSHOT/org.bndtools.p2-V2-SNAPSHOT.jar!`.
    * The **P2 Repository* does not have to be set
+
 
 Prepare the `next` branch.
 
@@ -165,7 +168,7 @@ Execute the `release.sh` script again:
 .github/scripts/release.sh --mode prepare-next --release-version V1 --next-version V2 --rc 1
 ```
 
-This will do the following:
+<details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
 
 Note: In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 
@@ -175,7 +178,7 @@ Note: In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
 
-The `release.sh` script will output the following with instructions what to do next:
+Output example:
 
 ```
 [INFO] ==========================================
@@ -208,6 +211,9 @@ The `release.sh` script will output the following with instructions what to do n
 [INFO] Script completed. Please review the changes before committing.
 ```
 
+</details>
+
+
 * Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-rc/edit) P2 repository must be changed to point to the RC P2 artifact.
   * Make sure to remove all of the previous releases.
   * Add **Local Repository** to `libs-release-local` and **Path Suffix** to `org/bndtools/org.bndtools.p2/V1-RC1/org.bndtools.p2-V1-RC1.jar!`. 
@@ -234,13 +240,14 @@ Execute the `release.sh` script again:
 .github/scripts/release.sh --mode next-rc --release-version V1 --rc 2
 ```
 
-The script will do the following:
+<details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
+
 
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-RC1` with `-RC2` in `bnd_version: V1-RC1`: `bnd_version: V1-RC2`.
 
-And will output:
+Output example:
 
 ```
 [INFO] ==========================================
@@ -271,7 +278,10 @@ And will output:
 [INFO] Script completed. Please review the changes before committing.
 ```
 
-* Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`. Make sure not to remove any of the previous V1 RC releases.
+</details>
+
+
+* Update JFROG again for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`. Make sure not to remove any of the previous V1 RC releases.
 * Verify that that the Wiki changes are updated
 
 ```script
@@ -287,13 +297,14 @@ Execute the `release.sh` script again:
 .github/scripts/release.sh --mode release --release-version V1
 ```
 
-The script will do the following:
+<details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
+
 
 * Update `cnf/build.bnd` to change `-snapshot: RCx` to `-snapshot:` (empty value).
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to remove `-RCx` in `<revision>V1-RCx</revision>`: `<revision>V1</revision>`.
 * Update `gradle-plugins/gradle.properties` to remove `-RCx` in `bnd_version: V1-RCx`: `bnd_version: V1`.
 
-and will output:
+Output example:
 
 ```
 [INFO] ==========================================
@@ -319,6 +330,8 @@ and will output:
 
 [INFO] Script completed. Please review the changes before committing.
 ```
+
+</details>
 
 After the push, the release will be built and released into the [libs-release-local](https://bndtools.jfrog.io/bndtools/libs-release-local/) repository. 
 
@@ -355,7 +368,7 @@ We need to create a branch in the <https://github.com/bndtools/workspace> repo w
 
 The [update-latest](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-latest/edit) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. 
 
-Brain damaged UI:
+Example UI:
 
 ![image](https://github.com/user-attachments/assets/34e7d28e-5952-441f-a9f8-e520915a5a8e)
 
@@ -384,6 +397,8 @@ We use a Github Action: https://github.com/bndtools/bnd/actions/workflows/postre
 
 This `postrelease.yml` does the following (which you NOT have to do manually. We just write it here to document the manual steps)
 
+<details><summary>Details of the postrelease.yml workflow</summary>
+
 #### Updating baselining in the master branch
 
 After the release is available from Maven Central, we must update the baselining in the master branch. 
@@ -405,6 +420,7 @@ Any baselining problems which show up in the master branch after updating the ba
   replacing `V1` for the actual version
   
   **Note:** Make sure to leave `baseurl` unset in the `master` branch.
+
 * Build the site using `bundle exec jekyll build`. If you don't have the Ruby Gems installed, run `./build.sh` to install them and build the site.
 * Checkout the `master` branch. This will leave the generated contents in `_site` in place.
 * Make a new folder `releases/V1`.
@@ -412,6 +428,8 @@ Any baselining problems which show up in the master branch after updating the ba
 * `git add releases/V1`
 * `git restore _config.yml`
 * Commit and make a pull request.
+
+</details>
 
 
 ### Website
@@ -428,11 +446,16 @@ Brew is automatically handled, it updates the formula when a new version in publ
 
 For changes to the recipe, you need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
 
+<details><summary>Script</summary>
+
 ```script
 export HOMEBREW_GITHUB_API_TOKEN=<personal access token>
 export RELEASE=V1
 brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/aQute/bnd/biz.aQute.bnd/${RELEASE}/biz.aQute.bnd-${RELEASE}.jar" bnd
 ```
+
+</details>
+
 
 ### Eclipse Market Place
 
