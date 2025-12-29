@@ -5,6 +5,11 @@ The reasons for doing so vary and include things like "deprecating and cutting o
 
 Also consider https://github.com/bndtools/bnd/issues/6756
 
+## Separate / Extract maven-plugins and gradle-plugins
+
+* e.g. there are discussions to either move them to Eclipse, Tycho (@laeubi) or OSGi 
+* idea: bndlib stays where it is as the core. the plugins go separate ways / maintainers. bnd focuses on bnd itself and maven / gradle knowledge goes to where a larger community is. 
+
 ## Make package substitution opt-in (instead of the default)
 
 - see https://github.com/bndtools/bnd/pull/6847 and make the behaviour of `-nosubstitution: true` the default
