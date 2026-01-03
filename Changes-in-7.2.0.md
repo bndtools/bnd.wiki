@@ -128,6 +128,9 @@ With version 5.13.x it would fail. See related issue https://github.com/bndtools
 
     See also [Bnd Tips for Windows users](https://bnd.bndtools.org/chapters/650-windows.html).
 
+## Deprecation 
+
+- Deprecate `biz.aQute.tester` and `biz.aQute.junit` for removal in 8.0.0. Please use `biz.aQute.tester.junit-platform` (see https://github.com/bndtools/bnd/issues/6645)
 
 # Git log
 
