@@ -1,7 +1,7 @@
 This is a patch release for [7.2.0](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.0)
 
-Status: Release-Candidate 7.2.1-RC1
-Release date: TBD 
+- Status: Release-Candidate 7.2.1-RC1
+- Release date: TBD 
 
 
 
