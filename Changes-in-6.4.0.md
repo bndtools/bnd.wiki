@@ -1,6 +1,6 @@
 # Bnd/Bndtools 6.4.0
 
-See the [Release](https://github.com/bndtools/bnd#release) section of the README for where to find Bnd/Bndtools.
+See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README for where to find Bnd/Bndtools.
 
 ## Bndtools
 
