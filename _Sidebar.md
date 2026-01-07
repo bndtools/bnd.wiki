@@ -5,10 +5,11 @@
 ---
 
 **Latest Releases** 
-* [**latest Release 7.1.0**](Changes-in-7.1.0)
-* [wip 7.3.0](Changes-in-7.3.0) | [wip 7.2.0](Changes-in-7.2.0)
+* [**latest Release 7.2.0**](Changes-in-7.2.0)
+* [wip 7.3.0](Changes-in-7.3.0) 
 
 **all versions**
+* [7.2.1](Changes-in-7.2.1) | [7.2.0](Changes-in-7.2.0)
 * [7.1.0](Changes-in-7.1.0) | [7.0.0](Changes-in-7.0.0)
 * [6.4.1](Changes-in-6.4.1-classic) | [6.4.0](Changes-in-6.4.0) | [6.3.1](Changes-in-6.3.1) | [6.3.0](Changes-in-6.3.0)
 * [6.2.0](Changes-in-6.2.0) | [6.1.0](Changes-in-6.1.0) | [6.0.0](Changes-in-6.0.0)
