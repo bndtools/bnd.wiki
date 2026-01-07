@@ -5,6 +5,7 @@ This is a patch release for [7.2.0](https://github.com/bndtools/bnd/wiki/Changes
 
 ## Git log
 
+```
 Christoph Rueger (8):
       Remove test-bnd module from in-build pom.xml
       Remove unused jspecify and errorprone dependencies
@@ -27,3 +28,4 @@ copilot-swe-agent[bot] (1):
 
 dependabot[bot] (1):
       build(deps-dev): bump uri from 1.0.3 to 1.0.4 in /docs
+```
