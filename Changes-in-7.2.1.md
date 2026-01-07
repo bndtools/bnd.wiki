@@ -8,6 +8,12 @@ This is a patch release for [7.2.0](https://github.com/bndtools/bnd/wiki/Changes
 - contains changes in https://github.com/bndtools/bnd/issues/7026
 - Git Diff: https://github.com/bndtools/bnd/compare/7.2.0...7.2.1.RC1
 
+Most significant fix is added [Junit Platform 1.13+ Support](https://github.com/bndtools/bnd/pull/7000) (JUnit Jupiter and Platform to 5.14.2/1.14.2) which was a [Known Issue in 7.2.0](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.0#known-issues). 
+We hope this reduces some pain in the build scripts of projects who depend on bnd's JUnit integration (`biz.aQute.tester.junit-platform`).
+Similar some dependencies where made optional in [‎org.bndtools.templating](https://github.com/bndtools/bnd/pull/7024/changes#diff-bc8072269f1f6593c3d60db5c4b659fdfd39fe71a0d3c9d5007a85b69809f2b7) which has been a problem for the Eclipse IDE project (since bnd is also used by Eclipse IDE).
+
+
+
 ## Testing instructions
 
 
