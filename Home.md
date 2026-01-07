@@ -5,7 +5,7 @@ This wiki is for general Bnd/Bndtools developer information. The Bnd user manual
 
 * Next release (WIP) - [7.3.0](Changes-in-7.3.0)
 * Current release - [7.2.0](Changes-in-7.2.0) (Release 2025/12/26)
-  * [7.2.1](Changes-in-7.2.1)
+  * [7.2.1-RC1](Changes-in-7.2.1) (Release Candidate)
 * Previous release – [7.1.0](Changes-in-7.1.0)
 * Current Java 8 release – [6.4.0](Changes-in-6.4.0) 
   * classic (Maven Central only) – [6.4.1](Changes-in-6.4.1-classic)
