@@ -18,7 +18,7 @@ See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) 
 * new -nosubstitution instruction to disable package substitution globally (comparable to -noimport:=true) (see https://bnd.bndtools.org/instructions/nosubstitution.html) (https://github.com/bndtools/bnd/pull/6847)
 * Added detection for `Proxy.newProxyInstance` calls to automatically include packages referenced by proxy interface methods. This works similarly to the existing `Class.forName` detection. There is a new [`-noproxyinterfaces`](https://bnd.bndtools.org/instructions/noproxyinterfaces.html) instruction to disable this behavior. (see https://github.com/bndtools/bnd/pull/6921)
 * [Deprecation] Deprecate Search/Query feature in BndPomRepository: (https://github.com/bndtools/bnd/pull/6760)
-* Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#release-to-maven-central-via-sonatype-central-portal) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) (see also https://github.com/bndtools/bnd/pull/6952)
+* (Please don't use this feature: Already deprecated to be removed in 7.3.0 - was a mistake. See [#7027](https://github.com/bndtools/bnd/issues/7027) ) Releasing to Maven Central: Reworked the [releaser](https://bnd.bndtools.org/plugins/maven.html#release-to-maven-central-via-sonatype-central-portal) to work with [new Sonatype Central Publisher Portal](https://central.sonatype.org/pages/ossrh-eol/) (see also https://github.com/bndtools/bnd/pull/6952)
 * MavenBndRepository Release Signing: For [`-maven-release`](https://bnd.bndtools.org/instructions/maven_release.html) a `keyname` can now be specified along with the `passphrase`. This allows for more flexibility on systems which have multiple keys in the `gpg` keystore. Example: `-maven-release: pom,sign;keyname=${env;GNUPG_KEYNAME}, passphrase=${env;GNUPG_PASSPHRASE}` (See https://github.com/bndtools/bnd/pull/6932)
 * **ProjectLauncher#getCommand()** - Externalizes command-line creation for easier launcher extension
 * **Exploded bundle manifest support** - Reads manifests from folder-based bundles, not just JARs
@@ -120,7 +120,7 @@ With version 5.13.x it would fail. See related issue https://github.com/bndtools
 
 * Notice: Gradle Configuration Cache is [not supported for bnd workspace builds](https://github.com/bndtools/bnd/tree/master/gradle-plugins#gradle-configuration-cache-not-supported) (this problem exists for long, we just mention it again)
 
-* The Release feature of bndtools Eclipse Plugin does not yet support the new Sonatype Central Publishing Portal (This was left out, because the new sonatype publishing is still subject to change, and was mainly focused to deploy bnd itself. Maybe it will come in 7.2.x patch release or 7.3.0)
+
 
 * Windows 10 users: [Windows 10 Defender significantly slows down Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443), reason being Windows 10 Defender scanning the JAR files. The problem has been reported to Microsoft [here](https://aka.ms/AA67uk5). Until then, a workaround to this problem is to add Eclipse root directory to Windows 10 Defender’s exclusion list, detailed steps are shared [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28). 
 
