@@ -5,7 +5,7 @@
 ---
 
 **Latest Releases** 
-* [**latest Release 7.2.0**](Changes-in-7.2.0)
+* [**latest Release 7.2.0**](Changes-in-7.2.1)
 * [wip 7.3.0](Changes-in-7.3.0) 
 
 **all versions**
