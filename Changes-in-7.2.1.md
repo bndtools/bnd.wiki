@@ -7,7 +7,7 @@
 
 ## Installation
 
-See the [Release](https://github.com/bndtools/bnd?tab=readme-ov-file#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
+See the [Installation (Stable Releases)](https://github.com/bndtools/bnd?tab=readme-ov-file#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
 
 ## Changes
 
