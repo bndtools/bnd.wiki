@@ -27,6 +27,12 @@ The way repository tags were added in 7.1 have the problem, that makes it hard t
 See https://github.com/bndtools/bnd/pull/6612#issuecomment-2898763421 
 So this might be a topic for a breaking change in 8.x where we rework how tagging works.
 
+## Make use of interfaces in the parsing of class files
+
+bnd contains some code to read / create java class files
+https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/osgi/Clazz.java
+
+I have at least one case where I want to get some customizations here in Tycho and also the JDK is preparing for providing an clazz file support API so it would be good to make the whole thing interface based also for related types like PackageRef.
 
 ## Miscellaneous
 
