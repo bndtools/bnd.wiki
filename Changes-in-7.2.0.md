@@ -118,6 +118,10 @@ So you have to use something like this to make it work.
 
 With version 5.13.x it would fail. See related issue https://github.com/bndtools/bnd/issues/6971
 
+**Update**: This problem is solved in [bnd 7.2.1](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.1)
+
+* JUnit 6 is not supported for `biz.aQute.tester.junit-platform`.
+
 * Notice: Gradle Configuration Cache is [not supported for bnd workspace builds](https://github.com/bndtools/bnd/tree/master/gradle-plugins#gradle-configuration-cache-not-supported) (this problem exists for long, we just mention it again)
 
 
