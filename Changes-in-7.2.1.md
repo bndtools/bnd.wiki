@@ -20,6 +20,9 @@ Similar some dependencies where made optional in [‎org.bndtools.templating](ht
 
 Also the sonatype release support just added in 7.2.0 has been immediately deprecated again. Please don't use [the code](https://github.com/bndtools/bnd/commit/6f91fb62881e185f4c932f526d2c95ed01c6aedb) it in custom code.
 
+## Known issues
+
+See [Known Issues of bnd 7.2.0](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.0#known-issues)
 
 ## Git log
 
