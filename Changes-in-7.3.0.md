@@ -8,3 +8,9 @@ TODO....
 - Stricter DS validation of no-arg constructors
   - https://github.com/bndtools/bnd/pull/7082
   - Docs: https://github.com/bndtools/bnd/pull/7086
+- Bnd-ScheduledExecutor spawns unlimited RemoteWorkspaceServer threads
+  - https://github.com/bndtools/bnd/pull/7062
+- Add --nested flag to xref for Bundle-ClassPath analysis
+  - https://github.com/bndtools/bnd/pull/7068
+- CLI: Fix win32 CLI build due to line length limitation in javac compilation 
+  - https://github.com/bndtools/bnd/pull/7074
