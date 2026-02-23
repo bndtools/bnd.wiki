@@ -42,7 +42,7 @@ see CI builds - attached artifacts
 multiple dimensions to consider
 
 * different tools JUnit, OSGi JUnit, Launchpad
-* differnt tool version JUnit 3, 4, 5, 6
+* different tool version JUnit 3, 4, 5, 6 - focus on >5
 * Eclipse bndtools, bnd cli, gradle, maven based executions
 * efficient, maintainable dependency handling for the scenarios
 
@@ -51,6 +51,7 @@ current documentation is confusing e.g.
 * https://bnd.discourse.group/t/osgi-service-testing/459/10
 * https://bnd.bndtools.org/chapters/310-testing.html
 * https://bnd.bndtools.org/chapters/315-launchpad-testing.html
+* https://github.com/bndtools/bnd/issues/6645
 
 ## Brief documentation on following concepts
 
