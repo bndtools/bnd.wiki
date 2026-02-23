@@ -34,9 +34,26 @@
 * Eclipse Pref -> Bndtools -> Explorer ? Purpose? Text field not visible
 * Github Project Budget?
 
-# AI supported documentation
+# Documentation improvements (maybe AI supported generation)
 
-Brief documentation on following concepts
+## Testing
+
+
+multiple dimensions to consider
+
+* different tools JUnit, OSGi JUnit, Launchpad
+* differnt tool version JUnit 3, 4, 5, 6
+* Eclipse bndtools, bnd cli, gradle, maven based executions
+* efficient, maintainable dependency handling for the scenarios
+
+current documentation is confusing e.g.
+
+* https://bnd.discourse.group/t/osgi-service-testing/459/10
+* https://bnd.bndtools.org/chapters/310-testing.html
+* https://bnd.bndtools.org/chapters/315-launchpad-testing.html
+
+## Brief documentation on following concepts
+
 * Bnd workspace vs standalone usage
 * Workpspace templates
 * Template Repositories
