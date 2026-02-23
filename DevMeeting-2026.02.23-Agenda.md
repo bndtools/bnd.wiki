@@ -1,0 +1,38 @@
+# PullRequests
+
+## BUGFIX exported bundle version in upload to maven repo
+https://github.com/bndtools/bnd/pull/7102
+
+## FEATURE support Eclipse Feature support for P2 repos
+https://github.com/bndtools/bnd/pull/7096
+
+# development improvements
+
+##  SNAPSHOT deployments
+
+* Info: GH action for clean-up of closed PRs p2 repos
+* Discussion: Docu for ´How to test a snapshot?´ (manual or via oomph)
+* Discussion: Should contributed PRs be deployed on artifactory
+
+# Potential ENHANCEMENTS
+
+* [ ] OSGi/Eclipse preference persistence for added fragment URLs
+* [ ] caching for expensive resolutions e.g. whole repository
+* [ ] Resolution view enhancements
+  * enable multiple resolution views (with scoped selections)
+  * allow detailed visible selection, like in bndrun editor `Run requirements` section
+    * section `Browse Repos` -> `Capability Selection` on top instead of the one liner (may be expandable one liner)
+    * Add / Add All / Remove / Remove All buttons
+
+# Questions/Open issues
+
+* Eclipse Pref -> Bndtools -> Explorer ? Purpose? Text field not visible
+* Github Project Budget?
+
+# AI supported documentation
+
+Brief documentation on following concepts
+* Bnd workspace vs standalone usage
+* Workpspace templates
+* Template Repositories
+* Augmenting (development/resolvement time only)?
