@@ -1,10 +1,14 @@
-# PullRequests
+# PullRequests reviews
 
-## BUGFIX exported bundle version in upload to maven repo
-https://github.com/bndtools/bnd/pull/7102
+## BUGFIXES
 
-## FEATURE support Eclipse Feature support for P2 repos
-https://github.com/bndtools/bnd/pull/7096
+* exported bundle version in upload to maven repo
+  https://github.com/bndtools/bnd/pull/7102
+
+## FEATUREs/ENHANCEMENTS 
+
+* support Eclipse Feature support for P2 repos
+  https://github.com/bndtools/bnd/pull/7096
 
 # development improvements
 
