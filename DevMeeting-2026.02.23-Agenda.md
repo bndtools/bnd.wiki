@@ -9,6 +9,7 @@
 
 * support Eclipse Feature support for P2 repos
   https://github.com/bndtools/bnd/pull/7096
+* new Bundle Graph View https://github.com/bndtools/bnd/pull/7106#issuecomment-3941771481
 
 # development improvements
 
