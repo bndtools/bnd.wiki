@@ -4,6 +4,11 @@
 
 ---
 
+**Dev Meetings Agenda/Protocol**
+* [2026.02.23](https://github.com/bndtools/bnd/wiki/DevMeeting-2026.02.23-Agenda)
+
+---
+
 **Latest Releases** 
 * [**latest Release 7.2.1**](Changes-in-7.2.1)
 * [wip 7.3.0](Changes-in-7.3.0) 
