@@ -18,6 +18,7 @@
 * Info: GH action for clean-up of closed PRs p2 repos
 * Discussion: Docu for ´How to test a snapshot?´ (manual or via oomph)
 * Discussion: Should contributed PRs be deployed on artifactory
+see CI builds - attached artifacts
 
 # Potential ENHANCEMENTS
 
@@ -31,13 +32,12 @@
 
 # Questions/Open issues
 
-* Eclipse Pref -> Bndtools -> Explorer ? Purpose? Text field not visible
-* Github Project Budget?
+* Eclipse Pref -> Bndtools -> Explorer ? Purpose? Text field not visible -> Eclipse workspace name
+* Github Project Budget -> Co-Pilot Agents are provided on user-based billings
 
 # Documentation improvements (maybe AI supported generation)
 
 ## Testing
-
 
 multiple dimensions to consider
 
