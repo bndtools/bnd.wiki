@@ -14,3 +14,5 @@ TODO....
   - https://github.com/bndtools/bnd/pull/7068
 - CLI: Fix win32 CLI build due to line length limitation in javac compilation 
   - https://github.com/bndtools/bnd/pull/7074
+- New: Bundle Graph view
+  - https://github.com/bndtools/bnd/pull/7106
