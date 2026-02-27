@@ -1,5 +1,7 @@
 # PullRequests reviews
 
+Participants: amitjoy, chrisrueger, juergen-albert, peterkir
+
 ## BUGFIXES
 
 * exported bundle version in upload to maven repo
