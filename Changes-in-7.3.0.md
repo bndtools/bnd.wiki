@@ -1,8 +1,14 @@
-WIP for next release
+# bndtools release 7.3.0
+
+## Important changes
+
+* moving Sonatype deployments to external skripts (due to compatibility with bnd cli, gradle and maven suppport.
+
+## detailed changes 
 
 TODO....
 
-## Declarative Service (DS) changes
+### Declarative Service (DS) changes
 - Ignore "Activate" annotations on super constructors 
   - https://github.com/bndtools/bnd/pull/7077
 - Stricter DS validation of no-arg constructors
