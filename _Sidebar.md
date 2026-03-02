@@ -11,7 +11,7 @@
 
 **Latest Releases** 
 * [**latest Release 7.2.1**](Changes-in-7.2.1)
-* [wip upcoming Release 7.3.0](Changes-in-7.3.0) 
+* [WIP - upcoming Release 7.3.0](Changes-in-7.3.0) 
 
 **all versions**
 * [7.2.1](Changes-in-7.2.1) | [7.2.0](Changes-in-7.2.0)
