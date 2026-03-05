@@ -22,3 +22,5 @@ TODO....
   - https://github.com/bndtools/bnd/pull/7074
 - New: Bundle Graph view
   - https://github.com/bndtools/bnd/pull/7106
+- Fix `VersionRange.isRange()`
+  - https://github.com/bndtools/bnd/pull/7126
