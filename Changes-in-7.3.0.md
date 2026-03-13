@@ -24,3 +24,5 @@ TODO....
   - https://github.com/bndtools/bnd/pull/7106
 - Fix `VersionRange.isRange()`
   - https://github.com/bndtools/bnd/pull/7126
+- MavenBndRepository: Add support for `pom.xml` as index file in addition to the 1-GAV-per-line text file
+  - https://github.com/bndtools/bnd/pull/7137
