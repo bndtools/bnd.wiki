@@ -34,6 +34,16 @@ https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/osgi/
 
 I have at least one case where I want to get some customizations here in Tycho and also the JDK is preparing for providing an clazz file support API so it would be good to make the whole thing interface based also for related types like PackageRef.
 
+## Make Jar an interface and possibly introduce an inheritance
+
+[Jar](https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/osgi/Jar.java) is currently a monolithic object that's hard to change and even allows access to internal data-structures indirectly. It has multiple constructors with varying arguments and one can easily get things wrong.
+
+Also there is no way to pass a jar to a function in a "read only" mode everyone can always modify it everywhere.
+
+Because of this it would be good if a Jar becomes an interface what would make it possible to use delegation models or supply alternative implementations, possibly also we should distinguish between a Jar and a ModifiableJar.
+This then could maybe even handle cases that currently use [PseudoJar}(https://github.com/bndtools/bnd/blob/master/bndtools.utils/src/org/bndtools/utils/jar/PseudoJar.java)
+
+
 ## Miscellaneous
 
 - BndMavenPlugin: Do no longer consider distribution management repos by default (https://github.com/bndtools/bnd/pull/6946)
