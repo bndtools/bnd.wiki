@@ -29,3 +29,5 @@ TODO....
   - https://github.com/bndtools/bnd/pull/7126
 - MavenBndRepository: Add support for `pom.xml` as index file as an alternative to the 1-GAV-per-line text file
   - https://github.com/bndtools/bnd/pull/7137
+- Analyzer: Add AnalysisPlugin interface, allowing plugins to receive callbacks about analysis decisions—especially the reasoning behind version range choices for package imports. 
+  - https://github.com/bndtools/bnd/pull/7095
