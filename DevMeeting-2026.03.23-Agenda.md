@@ -4,6 +4,7 @@ Participants:
 
 ## Topics
 
-[ ] Review issues
-[ ] Review PRs
+* [ ] Review issues
+* [ ] Review PRs
+* Status of new doc
 
