@@ -9,6 +9,6 @@ Here we have reverted the Sonatype Publishing Code removal of 7.2.2 which turned
 
 To continue using the Sonatype Publishing feature if you really need to, you can use `-fixupmessages.sonatype: "*Deprecated Sonatype Publishing*"` to suppress the error.
 
-**WARNING:** The Sonatype Publishing feature will really go away. Please switch to alternative ways of publishing to Sonatype Central Publishing Portal, e.g. [using a script](https://bnd.bndtools.org/plugins/maven.html#release-upload). 
+**WARNING:** The Sonatype Publishing feature will really go away in the future. Please stop using it and switch to alternative ways of publishing to Sonatype Central Publishing Portal, e.g. [using a script](https://bnd.bndtools.org/plugins/maven.html#release-upload). 
 
 Sorry for the trouble to everybody who was affected by this.
