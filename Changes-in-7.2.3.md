@@ -1,7 +1,7 @@
 This is a hotfix for [7.2.2](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.2). 
 Here we have reverted the Sonatype Publishing Code removal of 7.2.2 which turned out was not a good idea.
 
-7.2.3 is basically a 7.2.1 but with a slight difference:
+7.2.3 is basically a [7.2.1](https://github.com/bndtools/bnd/wiki/Changes-in-7.2.1) but with a slight difference:
 
 - The Sonatype Release feature (`sonatypeMode = manual` or `sonatypeMode = autopublish`) will fail with an error by default `Deprecated Sonatype Publishing. This feature will be removed.`
 - which will fail your build (if you using bnd workspace builds)
