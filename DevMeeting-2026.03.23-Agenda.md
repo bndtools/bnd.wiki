@@ -1,6 +1,6 @@
 # Agenda
 
-Participants:
+Participants: Christop Rüger, Peter Kirschner
 
 ## Topics
 * [x] Sonatype Deployment rework via Script
