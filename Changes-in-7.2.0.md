@@ -30,7 +30,7 @@ See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) 
 ## Bndtools Eclipse Plugin
 
 * Eclipse Installation via P2 Repo shows two Category entries. See [here for details](https://github.com/bndtools/bnd/issues/6974#issuecomment-3606336768). You at least have to select the first "Bndtools" entry. (See https://github.com/bndtools/bnd/pull/6985)
-* Eclipse P2 Update Repo no includes the `errorprone.annotation` dependency directly. This fixes a problem which can appear with new upcoming Eclipse 2025-12, because this dependency has been removed from this new Eclipse. (See https://github.com/bndtools/bnd/pull/6984)
+* Eclipse P2 Update Repo now includes the `errorprone.annotation` dependency directly. This fixes a problem which can appear with new upcoming Eclipse 2025-12, because this dependency has been removed from this new Eclipse. (See https://github.com/bndtools/bnd/pull/6984)
 * **New Effective tab in Bnd Editors** for .bnd and .bndrun files** which shows you what bnd "sees". This new editor is comparable to the "Effective POM" view known from Eclipse Maven. It shows can show actual resolved values of the current files, show merged properties and also errors you might have in macros. It also shows you where a certain value is coming from (provenance). It contains a table and source code view for easy copy pasting.
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/f2061bfc-c438-4236-a1a3-3e24698e585f" />
 
