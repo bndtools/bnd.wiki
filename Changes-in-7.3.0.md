@@ -36,6 +36,7 @@ TODO....
 
 created via `git shortlog 7.2.3..next --no-merges` without copilot and dependabot
 
+```
 Christoph Rueger (73):
       use the version in project.versionsMap
       reuse doSnapshot method in P2Export + test
@@ -176,4 +177,4 @@ Scott Lewis (5):
       Fix for issue #7188
       Fix for issue #7190
       Fix for issue #7190
-
+```
