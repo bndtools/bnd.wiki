@@ -349,11 +349,25 @@ But the final release to Maven Central must happen manually in Sonatype.
 
 ### Maven Central
 
-In Sonatype there are 2 namespaces:
+In Sonatype there are 2 deployments with the same timestampe for the 2 namespaces:
 - biz.aQute
 - org.bndtools
 
-TODO: Describe the new Sonatype process
+<img width="1280" height="1024" alt="image" src="https://github.com/user-attachments/assets/b6467d4f-a9fe-4396-9d5b-9773c07e6f1a" />
+
+After the upload there is a validation process and if successful displaying the VALIDATED label in the deployments list.
+You can also validate the deployments via shell by calling the `sonatype-status.sh` script with the deployment id (from the log file).
+```bash
+$ .github/scripts/sonatype-status.sh --deployment-id d8893caf-e811-4879-a670-83083133d1f9
+Checking release deployment status ...
+  Deployment ID: d8893caf-e811-4879-a670-83083133d1f9
+  Status URL: https://central.sonatype.com/api/v1/publisher/status
+Deployment state: VALIDATED
+Deployment validated (awaiting manual publishing).
+```
+
+1. select namespace `biz.aQute` and press `Publish`
+2. select namespace `org.bndtools` and press `Publish`
 
 ### GitHub Release
 
