@@ -290,6 +290,13 @@ git shortlog V1.DEV..next --no-merges
 
 ## Release
 
+Switch to next branch and cherry pick commits as needed.
+
+```script
+git checkout next
+git cherry-pick ...
+```
+
 Execute the `release.sh` script again:
 
 ```script
