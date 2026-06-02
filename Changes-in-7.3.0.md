@@ -32,6 +32,7 @@ TODO....
 - Analyzer: Add AnalysisPlugin interface, allowing plugins to receive callbacks about analysis decisions—especially the reasoning behind version range choices for package imports. 
   - https://github.com/bndtools/bnd/pull/7095
 - Make HTTP Request headers like User-Agent configurable for HTTPClient (e.g. Maven downloads) (https://github.com/bndtools/bnd/issues/7228) 
+  - docs: https://bnd.bndtools.org/instructions/connection_settings.html#overriding-http-request-headers 
 
 ## Git Log
 
