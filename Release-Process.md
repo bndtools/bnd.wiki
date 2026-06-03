@@ -378,10 +378,15 @@ Running --diff artifact existence check against Maven Central (using deployment 
     Unrecognized filename pattern: 0
 ```
 
-If you are satisfied with the diff, publish the uploaded namespaces in the following order
+If you are satisfied with the diff, publish the uploaded namespaces in the following order (Mind that publishing can take a while)
 
-1. select namespace `biz.aQute` and press `Publish`
-2. select namespace `org.bndtools` and press `Publish`
+1. select namespace `biz.aQute` and accept the 'Publish Confirmation' dialog and press `Publish`
+    Dialog is mentioning that published artifacts are not modifieable or removeable.
+    When issues appear in release versions as fix a newer/higher version has to be published
+
+2. select namespace `org.bndtools`  and accept the 'Publish Confirmation' dialog and press `Publish`
+
+Before continuing to the next step - wait for successful publish completion.
 
 ### GitHub Release
 
