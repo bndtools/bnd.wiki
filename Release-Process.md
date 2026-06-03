@@ -1,5 +1,3 @@
-# Release Process
-
 This is a description of the release process. This process can currently be executed by:
 
 * Peter Kriens (primary) @pkriens 
@@ -9,12 +7,14 @@ This is a description of the release process. This process can currently be exec
 * Peter Kirschner @peterkir
 * Christoph Rüger @chrisrueger
 
-## TOC
+# TOC
 
 * [Credentials Requirements](#credential-requirements)
+* [Binary Repos](#binary-repos)
+
 * [Update Oomph Setups](#update-oomph-setups)
 
-## Credentials Requirements
+# Credentials Requirements
 
 * [Maven Central Repository Sonatype](https://central.sonatype.com/) – You need to signup for an account.
 [Create an API token](https://central.sonatype.com/usertoken). 
@@ -24,7 +24,7 @@ These credentials are expected to be in `~/.bnd/connection-settings.xml`
 * Github – account and bndtools/bnd organization rights are required
 * Eclipse Marketplace – You need an account on [Eclipse Marketplace](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool) / [edit entry](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit)
 
-## Binary Repos
+# Binary Repos
 
 The binary repositories are hosted on JFrog Artifactory https://bndtools.jfrog.io/bndtools (JFROG). We use the following repos:
 
@@ -42,11 +42,11 @@ The `update-*` virtual P2 repository configurations must be updated for each rel
 
 On OSS Sonatype there is a staging repository (STAGING) created to get the artifacts on Maven Central after a successful release process is done on JFROG. This is a partly manual process.
 
-## Github Repository
+# Github Repository
 
 All code is stored on Github in https://github.com/bndtools/bnd (BNDREPO). The normal development takes place on the `master` branch. Changes are merged via _PRs_. PRs are automatically built with [Github Actions](https://github.com/bndtools/bnd/tree/master/.github/workflows) for verification but do not release binaries. A commit on `master` is automatically released to `libs-snapshot-local` for any successful build. A commit on the `next` branch is also released to the `libs-snapshot-local` repository for a release candidate (RC) but to `libs-release-local` for a final release.
 
-## Summary
+# Summary
 
 <img width="504" alt="image" src="https://user-images.githubusercontent.com/200494/73195185-b7ba6000-412d-11ea-879c-bbf8d89361da.png">
 
@@ -68,13 +68,13 @@ Every new RC is properly tagged in BNDREPO from the `next` branch with V1.RC1, V
 
 At the big day when the last RCx has been approved, the `next` branch is adjusted to not generate a snapshot but an actual _release_ without the SNAPSHOT modified. The branch is adjusted to generate V1, tagged and pushed. With the Github actions workflow, this will build the `next` branch in `libs-release-local`. After this release is approved, the releaser will copy the V1 release artifacts from `libs-release-local` to STAGING, while properly signing the files. STAGING is then closed and, if no errors are detected, released to Maven Central via the Sonatype Nexus.
 
-## Classic branch
+# Classic branch
 
 We're maintaining a classic branch that is similar to master. Its purpose is to provide the runtime libraries on Java 1.8; it does not support the plugins. It will only be updated on special request and/or if we find very security issues.
 
 The release cycle is identical as described in the next section where the function of the master branch is replaced by the classic branch and the steps to update plugins and other artifacts except the bundles are skipped.
 
-## Preparation First Release Candidate
+# Preparation First Release Candidate
 
 Make sure `master` is fully committed and it builds properly.
 
@@ -96,7 +96,6 @@ Execute the `release.sh` script for the next steps:
 ```
 
 <details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
-
 
 * In `cnf/build.bnd` change `base.version` to V2.
 * Update `biz.aQute.bndlib/src/aQute/bnd/osgi/About.java` to add V2 and change `CURRENT` to point to the new version. The package version in `biz.aQute.bndlib/src/aQute/bnd/osgi/package-info.java` will need bumping as a result.
@@ -182,7 +181,6 @@ Note: In the paragraphs below, `RC1` can be any desired Maven version qualifier.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-SNAPSHOT` with `-RC1` in the `<properties>` element,  `<revision>V1-SNAPSHOT</revision>`: `<revision>V1-RC1</revision>`.
 * Update `gradle-plugins/gradle.properties` to replace `-SNAPSHOT` with `-RC1` in `bnd_version: V1-SNAPSHOT`: `bnd_version: V1-RC1`.
 
-
 Output example:
 
 ```
@@ -215,9 +213,7 @@ Output example:
 
 [INFO] Script completed. Please review the changes before committing.
 ```
-
 </details>
-
 
 * Update JFROG for the build. The [update-rc](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-rc/edit) P2 repository must be changed to point to the RC P2 artifact.
   * Make sure to remove all of the previous releases.
@@ -229,7 +225,7 @@ Output example:
 git shortlog V1.DEV..next --no-merges
 ```
 
-## RC2...
+# RC2...
 
 When there are changes on `master` that should be incorporated on the next release candidate they should be cherry picked on `next`. 
 
@@ -246,7 +242,6 @@ Execute the `release.sh` script again:
 ```
 
 <details><summary>Result: The `release.sh` script will do the following and output instructions what to do next:</summary>
-
 
 * Update `cnf/build.bnd` to change `-snapshot: RC1` to `-snapshot: RC2`.
 * Update `maven-plugins/bnd-plugin-parent/pom.xml` to replace `-RC1` with `-RC2` in `<revision>V1-RC1</revision>`: `<revision>V1-RC2</revision>`.
@@ -285,7 +280,6 @@ Output example:
 
 </details>
 
-
 * Update JFROG again for the build. The [update-rc](https://bndtools.jfrog.io/bndtools/update-rc/) P2 repository must be changed to point to the RC P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1-RC2/org.bndtools.p2-V1-RC2.jar!`. Make sure not to remove any of the previous V1 RC releases.
 * Verify that that the Wiki changes are updated
 
@@ -293,7 +287,7 @@ Output example:
 git shortlog V1.DEV..next --no-merges
 ```
 
-## Release
+# Release
 
 Switch to next branch and cherry pick commits as needed.
 
@@ -350,9 +344,9 @@ After the push, the release will be built and released into the [libs-release-lo
 Also all artifacts will be signed and automatically uploaded to Sonatype Maven Central Publisher Portal in a pending state. 
 But the final release to Maven Central must happen manually in Sonatype.
 
-## Post Release
+# Post Release
 
-### Maven Central
+## Maven Central
 
 In Sonatype there are 2 deployments with the same timestampe for the 2 namespaces:
 - biz.aQute
@@ -395,7 +389,7 @@ If you are satisfied with the diff, publish the uploaded namespaces in the follo
 
 Before continuing to the next step - wait for successful publish completion.
 
-### GitHub Release
+## GitHub Release
 
 _Do this after the release is published to Maven Central so dependabot does not send out PRs against the new version before it is available from Maven Central._
 
@@ -407,11 +401,11 @@ and set the description to include a link the the release wiki page
 
 `See [Release Notes](https://github.com/bndtools/bnd/wiki/Changes-in-V1).`
 
-### Workspace repo
+## Workspace repo
 
 We need to create a branch in the <https://github.com/bndtools/workspace> repo which holds the workspace template for the just released version of Bndtools. The name of the branch is the major.minor version of the release.
 
-### Update JFROG P2 repository
+## Update JFrog P2 repository
 
 The [update-latest](https://bndtools.jfrog.io/ui/admin/repositories/virtual/update-latest/edit) P2 repository must be updated to add the new release P2 artifact. `local://libs-release-local/org/bndtools/org.bndtools.p2/V1/org.bndtools.p2-V1.jar!`. 
 
@@ -434,8 +428,7 @@ We use a Github Actions Workflow: https://github.com/bndtools/bnd/actions/workfl
 This action will work on the `next` branch at the `V1` tag.
 Make sure the `gradle.publish.key` and `gradle.publish.secret` Gradle properties (from the Gradle Plugin Portal) are set in `~/.gradle/gradle.properties`. 
 
-
-### Master branch baselining and Release documentation
+## Master branch baselining and Release documentation
 
 We use a Github Action: https://github.com/bndtools/bnd/actions/workflows/postrelease.yml for 
 
@@ -446,7 +439,7 @@ This `postrelease.yml` does the following (which you NOT have to do manually. We
 
 <details><summary>Details of the postrelease.yml workflow</summary>
 
-#### Updating baselining in the master branch
+### Updating baselining in the master branch
 
 After the release is available from Maven Central, we must update the baselining in the master branch. 
 
@@ -455,7 +448,7 @@ After the release is available from Maven Central, we must update the baselining
 
 Any baselining problems which show up in the master branch after updating the baselining information must be addressed.
 
-#### Adding bnd Release Documentation
+### Adding bnd Release Documentation
 
 * Checkout the `next` branch.
 * `cd docs`
@@ -478,16 +471,15 @@ Any baselining problems which show up in the master branch after updating the ba
 
 </details>
 
-
-### Website
+## Website
 
 Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. That is, update the enhancements, known issues, and the link to the page with the changes.
 
-### Intellij OSMORC Plugin
+## Intellij OSMORC Plugin
 
 Create a YouTrack bug report to update the version. See https://youtrack.jetbrains.com/issue/IDEA-232978
 
-### Brew
+## Brew
 
 Brew is automatically handled, it updates the formula when a new version in published to Maven Central!
 
@@ -503,8 +495,7 @@ brew bump-formula-pr --url="https://search.maven.org/remotecontent?filepath=biz/
 
 </details>
 
-
-### Eclipse Market Place
+## Eclipse Market Place
 
 You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit) here:
 
@@ -514,7 +505,7 @@ You can edit the [Eclipse Marketplace entry for Bndtools](https://marketplace.ec
 * Update the version number to V1
 
 
-### Update Oomph Setups
+## Update Oomph Setups
 
 Update the oomph setup scripts and P2 Repos for the org.bndtools.p2 bundle:
 
