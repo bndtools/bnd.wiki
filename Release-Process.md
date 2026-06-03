@@ -11,7 +11,11 @@ This is a description of the release process. This process can currently be exec
 
 * [Credentials Requirements](#credential-requirements)
 * [Binary Repos](#binary-repos)
-
+https://github.com/bndtools/bnd/wiki/Release-Process#github-repository
+https://github.com/bndtools/bnd/wiki/Release-Process#classic-branch
+https://github.com/bndtools/bnd/wiki/Release-Process#preparation-first-release-candidate
+https://github.com/bndtools/bnd/wiki/Release-Process#rc2
+https://github.com/bndtools/bnd/wiki/Release-Process#release
 * [Update Oomph Setups](#update-oomph-setups)
 
 # Credentials Requirements
@@ -74,7 +78,7 @@ We're maintaining a classic branch that is similar to master. Its purpose is to 
 
 The release cycle is identical as described in the next section where the function of the master branch is replaced by the classic branch and the steps to update plugins and other artifacts except the bundles are skipped.
 
-# Preparation First Release Candidate
+# building RC1
 
 Make sure `master` is fully committed and it builds properly.
 
@@ -225,7 +229,7 @@ Output example:
 git shortlog V1.DEV..next --no-merges
 ```
 
-# RC2...
+# building RC2 or RCx
 
 When there are changes on `master` that should be incorporated on the next release candidate they should be cherry picked on `next`. 
 
@@ -287,7 +291,7 @@ Output example:
 git shortlog V1.DEV..next --no-merges
 ```
 
-# Release
+# building final Release
 
 Switch to next branch and cherry pick commits as needed.
 
@@ -344,7 +348,7 @@ After the push, the release will be built and released into the [libs-release-lo
 Also all artifacts will be signed and automatically uploaded to Sonatype Maven Central Publisher Portal in a pending state. 
 But the final release to Maven Central must happen manually in Sonatype.
 
-# Post Release
+# Post Release build
 
 ## Maven Central
 
