@@ -499,7 +499,7 @@ Create a YouTrack bug report to update the version. See https://youtrack.jetbrai
 
 ## Brew
 
-Brew is automatically handled, it updates the formula when a new version in published to Maven Central!
+**Brew is automatically handled**, it updates the formula when a new version in published to Maven Central after max 3 hours!
 
 For changes to the recipe, you need a personal access token to update brew. A personal access token can be created with: `https://github.com/settings/tokens/new?scopes=gist,public_repo&description=Homebrew`
 
