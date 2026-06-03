@@ -9,7 +9,12 @@ This is a description of the release process. This process can currently be exec
 * Peter Kirschner @peterkir
 * Christoph Rüger @chrisrueger
 
-## Credentials
+## TOC
+
+* [Credentials Requirements](#credential-requirements)
+* [Update Oomph Setups](#update-oomph-setups)
+
+## Credentials Requirements
 
 * [Maven Central Repository Sonatype](https://central.sonatype.com/) – You need to signup for an account.
 [Create an API token](https://central.sonatype.com/usertoken#:~:text=Tokens-,Generate,-User%20Token). 
