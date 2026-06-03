@@ -11,12 +11,22 @@ This is a description of the release process. This process can currently be exec
 
 * [Credentials Requirements](#credential-requirements)
 * [Binary Repos](#binary-repos)
-https://github.com/bndtools/bnd/wiki/Release-Process#github-repository
-https://github.com/bndtools/bnd/wiki/Release-Process#classic-branch
-https://github.com/bndtools/bnd/wiki/Release-Process#preparation-first-release-candidate
-https://github.com/bndtools/bnd/wiki/Release-Process#rc2
-https://github.com/bndtools/bnd/wiki/Release-Process#release
-* [Update Oomph Setups](#update-oomph-setups)
+* [Github Repository](#github-repository)
+* [Classic branch](#classic-branch)
+* [Building RC1](#building-rc1)
+* [Building RC2 or RCx](#building-rc2-or-rcx)
+* [Building final Release](#building-final-release)
+* [Post Release build](#post-release-build)
+  1. [Maven Central](#maven-central)
+  2. [Github Release](#github-release)
+  3. [Workspace repo](#workspace-repo)
+  4. [Update JFrog P2 Repository](#update-jfrog-p2-repository)
+  5. [Publish to Gradle Plugin Portal](#publish-to-gradle-plugin-portal)
+  6. [Website](#website)
+  7. [IntelliJ OSMORC Plugin](#intellij-osmorc-plugin)
+  8. [Brew](#brew)
+  9. [Eclipse Market Place](#eclipse-market-place)
+  10. [Update Oomph Setups](#update-oomph-setups)
 
 # Credentials Requirements
 
