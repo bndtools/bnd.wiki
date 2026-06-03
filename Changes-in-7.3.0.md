@@ -24,6 +24,7 @@ Release date: 2026/06/03 (see [Release page](https://github.com/bndtools/bnd/rel
   - https://github.com/bndtools/bnd/pull/7074
 - New: Bundle Graph view
   - https://github.com/bndtools/bnd/pull/7106
+  - https://bndtools.org/manual/bundlegraph.html
 - Fix `VersionRange.isRange()`
   - https://github.com/bndtools/bnd/pull/7126
 - MavenBndRepository: Add support for `pom.xml` as index file as an alternative to the 1-GAV-per-line text file
