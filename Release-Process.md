@@ -353,7 +353,7 @@ In Sonatype there are 2 deployments with the same timestampe for the 2 namespace
 - biz.aQute
 - org.bndtools
 
-<img width="1280" height="1024" alt="image" src="https://github.com/user-attachments/assets/b6467d4f-a9fe-4396-9d5b-9773c07e6f1a" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6467d4f-a9fe-4396-9d5b-9773c07e6f1a" />
 
 After the upload there is a validation process and if successful displaying the VALIDATED label in the deployments list.
 You can also validate the deployments via shell by calling the `sonatype-status.sh` script with the deployment id (from the log file).
@@ -365,6 +365,30 @@ Checking release deployment status ...
 Deployment state: VALIDATED
 Deployment validated (awaiting manual publishing).
 ```
+
+Diff Sonatype deployment with previous versions for additional or removed artifacts.
+
+```bash
+$ .github/scripts/sonatype-status.sh --deployment-id d8893caf-e811-4879-a670-83083133d1f9 --diff
+Checking release deployment status ...
+  Deployment ID: d8893caf-e811-4879-a670-83083133d1f9
+  Status URL: https://central.sonatype.com/api/v1/publisher/status
+Deployment state: VALIDATED
+Deployment validated (awaiting manual publishing).
+Running --diff artifact existence check against Maven Central (using deployment files) ...
+
+--diff summary
+  Total deployment jars: 120
+  Checked existence: 120
+  Exists: 120
+  Missing: 0
+  Skipped: 0
+    No previous version: 0
+    Missing in previous version: 0
+    Unrecognized filename pattern: 0
+```
+
+Publish uploaded namespaces
 
 1. select namespace `biz.aQute` and press `Publish`
 2. select namespace `org.bndtools` and press `Publish`
