@@ -17,12 +17,12 @@ This is a description of the release process. This process can currently be exec
 ## Credentials Requirements
 
 * [Maven Central Repository Sonatype](https://central.sonatype.com/) – You need to signup for an account.
-[Create an API token](https://central.sonatype.com/usertoken#:~:text=Tokens-,Generate,-User%20Token). 
+[Create an API token](https://central.sonatype.com/usertoken). 
 These credentials are expected to be in `~/.bnd/connection-settings.xml`
 
 * JFrog – BJ, both Peter's and Chris can create you an account. All are admins on the JFrog repo.
-* Github – You need an Github account
-* Eclipse – You need an account on [Eclipse Marketplace](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool) / [edit entry](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit)
+* Github – account and bndtools/bnd organization rights are required
+* Eclipse Marketplace – You need an account on [Eclipse Marketplace](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool) / [edit entry](https://marketplace.eclipse.org/content/bndtools-osgi-development-tool/edit)
 
 ## Binary Repos
 
@@ -383,7 +383,9 @@ Running --diff artifact existence check against Maven Central (using deployment 
     Unrecognized filename pattern: 0
 ```
 
-If you are satisfied with the diff, publish the uploaded namespaces in the following order (Mind that publishing can take a while)
+If you are satisfied with the diff, publish the uploaded namespaces in the following order 
+
+(Mind that Sonatype Maven Central publishing can take up to several hours)
 
 1. select namespace `biz.aQute` and accept the 'Publish Confirmation' dialog and press `Publish`
     Dialog is mentioning that published artifacts are not modifieable or removeable.
