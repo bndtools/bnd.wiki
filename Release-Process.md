@@ -489,6 +489,11 @@ Any baselining problems which show up in the master branch after updating the ba
 
 </details>
 
+## Update version in README.md
+
+- Update any versions to V1 in https://github.com/bndtools/bnd/edit/master/README.md
+- if not already done do the same for docs (and any other places which mention the previous version, e.g. using a full text search and replace)
+
 ## Website
 
 Edit [the installation page](https://github.com/bndtools/bndtools.github.io/blob/master/installation.md) to reflect the new release. That is, update the enhancements, known issues, and the link to the page with the changes.
