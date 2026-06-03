@@ -1,12 +1,11 @@
 # bndtools release 7.3.0
 
-## Important changes
+Release date: 2026/06/03 (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.3.0) for changes)
 
-* moving Sonatype deployments to external skripts (due to compatibility with bnd cli, gradle and maven suppport.
+- Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
 
-## detailed changes 
 
-TODO....
+## Changes
 
 ### Declarative Service (DS) changes
 - Ignore "Activate" annotations on super constructors 
@@ -112,6 +111,8 @@ Christoph Rueger (73):
       Clarify 3rd-party template fragment warnings
       link bnd cheatsheet
       Clarify pom.xml index format
+      Docs: Add HTTP headers override section
+      Set explicit headers before defaults and refine logging
 
 Konrad Windszus (4):
       Clarify plugin repository configuration in README
