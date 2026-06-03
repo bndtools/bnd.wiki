@@ -393,15 +393,19 @@ Running --diff artifact existence check against Maven Central (using deployment 
 
 If you are satisfied with the diff, publish the uploaded namespaces in the following order 
 
-(Mind that Sonatype Maven Central publishing can take up to several hours)
+(Mind that Sonatype Maven Central publishing can take up to several hours - blue PUBLISHING label)
 
 1. select namespace `biz.aQute` and accept the 'Publish Confirmation' dialog and press `Publish`
     Dialog is mentioning that published artifacts are not modifieable or removeable.
     When issues appear in release versions as fix a newer/higher version has to be published
 
+    <img width="395" alt="image" src="https://github.com/user-attachments/assets/f75c0fb4-58c1-4228-b1a9-196c29ea2a0f" />
+
 2. select namespace `org.bndtools`  and accept the 'Publish Confirmation' dialog and press `Publish`
 
-Before continuing to the next step - wait for successful publish completion.
+    <img width="393" alt="image" src="https://github.com/user-attachments/assets/a2937af9-31b3-48ac-8146-720e3ffffab9" />
+
+Before continuing to the next step - wait for successful publish completion - visible on green PUBLISHED label
 
 ## GitHub Release
 
