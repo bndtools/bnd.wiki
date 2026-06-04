@@ -13,11 +13,11 @@
 ---
 
 **Latest Releases** 
-* [**latest Release 7.2.1**](Changes-in-7.2.1)
-* [WIP - under Release 7.3.0](Changes-in-7.3.0) 
+* [7.3.0](Changes-in-7.3.0) 
 * [WIP - upcoming Release 7.4.0](Changes-in-7.4.0) 
 
 **all versions**
+* [7.2.3](Changes-in-7.2.3) | [7.2.2](Changes-in-7.2.2)
 * [7.2.1](Changes-in-7.2.1) | [7.2.0](Changes-in-7.2.0)
 * [7.1.0](Changes-in-7.1.0) | [7.0.0](Changes-in-7.0.0)
 * [6.4.1](Changes-in-6.4.1-classic) | [6.4.0](Changes-in-6.4.0) | [6.3.1](Changes-in-6.3.1) | [6.3.0](Changes-in-6.3.0)
