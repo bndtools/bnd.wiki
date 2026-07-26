@@ -17,5 +17,5 @@ Release date: tba (see [Release page](https://github.com/bndtools/bnd/releases/t
 
 - [CLI] Add `repo deps` command to export Maven GAVs for dash-licenses (https://github.com/bndtools/bnd/pull/7275)
 - [bndtools] Persist and manage workspace template fragment indexes (https://github.com/bndtools/bnd/pull/7284)
-
+- Various bugfixes
 
