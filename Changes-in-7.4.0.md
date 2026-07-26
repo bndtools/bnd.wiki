@@ -1,5 +1,7 @@
 # bndtools release 7.4.0
 
+WIP
+
 Release date: tba (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.4.0) for changes)
 
 - Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
