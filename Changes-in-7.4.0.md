@@ -12,6 +12,15 @@ Release date: tba (see [Release page](https://github.com/bndtools/bnd/releases/t
 ## [Security] Maven Repositories: Add Trusted Checksum Verification
 
 - Introduces optional support for trusted checksum verification in the Maven repository providers (MavenBndRepository and BndPomRepository). The main goal is to ensure that downloaded artifacts can be validated against a trusted checksum file, to improve supply-chain security for bnd-based builds using Maven artifacts. Trusted Checksum are a consumer-controlled expected value which answers: "Are these exactly the bytes of a dependency we previously approved?"
+
+| Scenario | GPG | Trusted Checksums |
+|---|---|---|
+| MITM / artifact replaced during transport | ✅ | ✅ |
+| Compromised publisher account (legitimate key abused) | ❌  | ✅ |
+| Artifact without GPG signature (e.g. private/internal repos) | ❌  | ✅ |
+| Offline / air-gapped environments (no keyserver) | ❌  | ✅  |
+| Reproducible builds / exact lock-state guarantee | ❌ | ✅ |
+
 (https://github.com/bndtools/bnd/pull/7269)
 
 
