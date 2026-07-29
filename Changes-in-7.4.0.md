@@ -30,8 +30,9 @@ Docs: https://bnd.bndtools.org/plugins/maven.html#trusted-checksum-verification
 
 ## Misc
 
-- [CLI] Add `repo deps` command to export Maven GAVs for dash-licenses (https://github.com/bndtools/bnd/pull/7275)
-- [bndtools] Persist and manage workspace template fragment indexes (https://github.com/bndtools/bnd/pull/7284)
+- [CLI] Add `repo deps` command to export the Maven GAVs of all artifacts in the Maven repositories for license/IP analysis (dash-licenses) (https://github.com/bndtools/bnd/pull/7275)
+  - Docs: https://bnd.bndtools.org/commands/repo.html#available-sub-commands
+- [bndtools] Persist and manage workspace template fragment indexes (https://github.com/bndtools/bnd/pull/7284). This allows to store other template index URLs permanently and have them ready in the dialog when you import a Template Fragment next time. 
 - Various bugfixes
 
 ## Git log
