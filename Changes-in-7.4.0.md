@@ -11,7 +11,7 @@ Release date: tba (see [Release page](https://github.com/bndtools/bnd/releases/t
 
 ## [Security] Maven Repositories: Add Trusted Checksum Verification
 
-- Introduces optional support for trusted checksum verification in the Maven repository providers (MavenBndRepository and BndPomRepository). The main goal is to ensure that downloaded artifacts can validated against a trusted checksum file, improving the integrity and security of repository operations. (https://github.com/bndtools/bnd/pull/7269)
+- Introduces optional support for trusted checksum verification in the Maven repository providers (MavenBndRepository and BndPomRepository). The main goal is to ensure that downloaded artifacts can be validated against a trusted checksum file, improving the integrity and security of repository operations. (https://github.com/bndtools/bnd/pull/7269)
 
 ## Misc
 
