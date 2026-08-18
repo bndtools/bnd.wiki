@@ -31,6 +31,11 @@
 
 ---
 
+**Release**
+* [Release Process](Release-Process)
+
+---
+
 **Gradle**
 * [Plugin](Gradle-Plugin)
 * [Build Customizations](Gradle-Build-Customizations)
@@ -60,7 +65,6 @@
 * [Multi-release JAR support design discussion](Multi-release-JAR-support-design-discussion)
 * [Plans wrt to enRoute](Plans-wrt-to-enRoute)
 * [Reading Eclipse project preferences in bnd](Reading-Eclipse-project-preferences-in-bnd)
-* [Release Process](Release-Process)
 * [Requirements for New Repository API](Requirements-for-New-Repository-API)
 * [Windows Locked Files](Windows-Locked-Files)
 * [WIP ideas ‐ bnd 8.0.0 breaking changes](WIP-ideas-‐-bnd-8.0.0-breaking-changes)
