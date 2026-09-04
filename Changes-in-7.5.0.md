@@ -2,6 +2,17 @@ WIP
 
 # Allow explicit index filenames for P2 repositories
 
+**Behavioral impact by setup**
+
+| Existing setup | Before branch | After branch |
+|---|---|---|
+| No `location` configured | Creates `cnf/cache/p2-<name>/index.xml.gz` | Same, because new default ends in `/` |
+| Explicit path ending in `/` or `\` | Directory mode | Same |
+| Explicit path without separator, directory already exists | Directory mode | Same |
+| Explicit path without separator, directory does not exist yet | Directory mode | Explicit index-file mode; behavior changes |
+| Explicit path pointing to an existing file | Fails because it was treated as a directory | Works as explicit index file |
+| Explicit custom index filename in a new parent directory | Not supported | Supported; bundles go beside the index |
+
 ```
 # reference a p2 repository with a given index file name
 eclipse.p2.repository.4.40: \
