@@ -1,5 +1,13 @@
 WIP
 
+Release date: tbd (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.5.0) for changes)
+
+- Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
+- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...master)
+
+## Changes
+
+
 # Allow explicit index filenames for P2 repositories
 
 **Behavioral impact by setup**
