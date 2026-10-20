@@ -3,7 +3,7 @@ WIP
 Release date: tbd (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.5.0) for changes)
 
 - Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
-- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...master)
+- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...master) ([PRs](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-08-18..2026-12-31+-label%3Adependencies+-author%3Aapp%2Fgithub-actions))
 
 ## Changes
 
