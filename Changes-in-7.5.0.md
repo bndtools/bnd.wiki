@@ -3,7 +3,13 @@ WIP
 Release date: tbd (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.5.0) for changes)
 
 - Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
-- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...master) ([PRs](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-08-18..2026-12-31+-label%3Adependencies+-author%3Aapp%2Fgithub-actions))
+- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...next) ([PRs](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-08-18..2026-12-31+-label%3Adependencies+-author%3Aapp%2Fgithub-actions))
+
+## Release Candidates
+
+- [7.5.0 RC1](https://github.com/bndtools/bnd/releases/tag/7.5.0.RC1), prepared on 2026-10-25 from master commit `a2d77cf313fb50eb801f5e2e52379dc8424898a1`.
+- [RC1 build and publication](https://github.com/bndtools/bnd/actions/runs/40199579776).
+- Release fixes are maintained on [next](https://github.com/bndtools/bnd/tree/next); new development continues as 7.6.0 on master.
 
 ## Changes
 
