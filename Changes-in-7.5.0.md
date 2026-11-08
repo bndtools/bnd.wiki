@@ -7,6 +7,8 @@ Release date: tbd (see [Release page](https://github.com/bndtools/bnd/releases/t
 
 ## Release Candidates
 
+- [7.5.0 RC2](https://github.com/bndtools/bnd/tree/7.5.0.RC2), prepared on 2026-11-08 with all master changes through `39db5b597dc50acdf294f3c465dc0f6d44953bb3`.
+- [RC2 build and publication](https://github.com/bndtools/bnd/actions/runs/42514018539); [changes since RC1](https://github.com/bndtools/bnd/compare/7.5.0.RC1...7.5.0.RC2).
 - [7.5.0 RC1](https://github.com/bndtools/bnd/releases/tag/7.5.0.RC1), prepared on 2026-10-25 from master commit `a2d77cf313fb50eb801f5e2e52379dc8424898a1`.
 - [RC1 build and publication](https://github.com/bndtools/bnd/actions/runs/40199579776).
 - Release fixes are maintained on [next](https://github.com/bndtools/bnd/tree/next); new development continues as 7.6.0 on master.
