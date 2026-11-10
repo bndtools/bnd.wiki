@@ -60,16 +60,17 @@ This release introduces significant improvements to Eclipse feature support on b
 
 ## Improvements
 
-### JAR Lifecycle Listeners
-- New `JarLifecycleListener` plugin interface
-- `beforeWrite()` phase for pre-write metadata computation (digests, signatures)
-- `afterWrite()` phase for post-write actions (sidecar files, validation)
-- Shared context map between phases for data exchange
-- Useful for artifact signing, metadata generation, and validation
+## Trusted Checksums: new strict-jar-only policy
+
+In addition to `checksumPolicy=strict` introduced [strict-only-jar](https://bnd.bndtools.org/plugins/maven.html#strict-jar-only-mode) which focuses just on the actual .jar file of the dependency without other classifiers (like sources, javadoc). 
+
+**Note:** This was done because the `strict` policy feature set is currently incomplete in this regard. The `strict`-policy currently can causes errors in Eclipse when bndtools tries to lookup the `.sources` for a dependency which also runs through the TrustedChecksum machinery. But the generator for the `.checksums` file, does not generate the checksums for such artifacts if they exist and also the lookup cannot handle classifiers for artifacts. This is a feature we plan to deliver in 7.6.0 and it was the main reason we introduced a "less" strict mode `strict-jar-only` which focuses only on the jar. 
+
+Rule of thumb: `strict-jar-only` is a good middle-ground between `strict` and `lenient`. `strict` is currently incomplete. 
 
 ### bndtools: faster Rebuilds in Eclipse with the new Rebuild Trigger Policy
 
-Prevents unnecessary cascading rebuilds in Bndtools Eclipse by preserving JAR timestamps when a rebuild produces an identical artifact or an unchanged exported API. This reduces build times by avoiding redundant rebuilds of downstream projects after changes that do not affect them. It is implemented via the JAR Lifecycle Listeners above.
+Prevents unnecessary cascading rebuilds in Bndtools Eclipse by preserving JAR timestamps when a rebuild produces an identical artifact or an unchanged exported API. This reduces build times by avoiding redundant rebuilds of downstream projects after changes that do not affect them. It is implemented via the JAR Lifecycle Listeners below.
 
 <img width="2010"  alt="image" src="https://github.com/user-attachments/assets/1f59ae7a-5292-4010-ad20-f84d536c1c25" />
 
@@ -77,6 +78,14 @@ Prevents unnecessary cascading rebuilds in Bndtools Eclipse by preserving JAR ti
 
 
 See https://bnd.bndtools.org/plugins/bndtools-rebuild-policy-plugin.html#rebuild-trigger-policy-bndtools-eclipse-plugin for more details.
+
+### JAR Lifecycle Listeners
+- New `JarLifecycleListener` plugin interface
+- `beforeWrite()` phase for pre-write metadata computation (digests, signatures)
+- `afterWrite()` phase for post-write actions (sidecar files, validation)
+- Shared context map between phases for data exchange
+- Useful for artifact signing, metadata generation, and validation
+
 
 ### P2 Repository Enhancements
 
