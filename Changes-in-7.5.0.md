@@ -70,9 +70,9 @@ Rule of thumb: `strict-jar-only` is a good middle-ground between `strict` and `l
 
 ### bndtools: faster Rebuilds in Eclipse with the new Rebuild Trigger Policy
 
-Prevents unnecessary cascading rebuilds in Bndtools Eclipse by preserving JAR timestamps when a rebuild produces an identical artifact or an unchanged exported API. This reduces build times by avoiding redundant rebuilds of downstream projects after changes that do not affect them. It is implemented via the JAR Lifecycle Listeners below.
+The new Rebuild Trigger Policy with its option **Optimized** can make bndtools build faster. It prevents unnecessary cascading rebuilds in Bndtools Eclipse by preserving JAR timestamps when a rebuild produces an identical artifact or an unchanged exported API. This reduces build times by avoiding redundant rebuilds of downstream projects after changes that do not affect them. It is implemented via the JAR Lifecycle Listeners below.
 
-<img width="2010"  alt="image" src="https://github.com/user-attachments/assets/1f59ae7a-5292-4010-ad20-f84d536c1c25" />
+<img width="999" height="296" alt="image" src="https://github.com/user-attachments/assets/96aee2dc-ab06-4d66-b357-c10fb783b55b" />
 
 <img width="898"  alt="image" src="https://github.com/user-attachments/assets/c13dbdf8-5ba7-4c5c-a903-b36adee17e63" />
 
