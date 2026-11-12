@@ -1,9 +1,13 @@
-WIP
-
-Release date: tbd (see [Release page](https://github.com/bndtools/bnd/releases/tag/7.5.0) for changes)
+Release date: 2026-11-12 (see [GitHub Release](https://github.com/bndtools/bnd/releases/tag/7.5.0))
 
 - Installation: See the [Release](https://github.com/bndtools/bnd#installation-stable-releases) section of the README and the [Installation page](https://bndtools.org/installation.html) for where to find Bnd/Bndtools.
-- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...next) ([PRs](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-08-18..2026-12-31+-label%3Adependencies+-author%3Aapp%2Fgithub-actions))
+- [Preview of commits](https://github.com/bndtools/bnd/compare/7.4.0...7.5.0) ([PRs](https://github.com/bndtools/bnd/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-08-18..2026-12-31+-label%3Adependencies+-author%3Aapp%2Fgithub-actions))
+
+## Final Release
+
+- [Bnd/Bndtools 7.5.0](https://github.com/bndtools/bnd/releases/tag/7.5.0), built from the approved RC3 source.
+- [Final build and publication](https://github.com/bndtools/bnd/actions/runs/43198652771).
+- Available from [Maven Central](https://repo.maven.apache.org/maven2/biz/aQute/bnd/biz.aQute.bnd/7.5.0/) and the [stable P2 update site](https://bndtools.jfrog.io/artifactory/update-latest/).
 
 ## Release Candidates
 

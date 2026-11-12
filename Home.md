@@ -4,8 +4,8 @@ This wiki is for general Bnd/Bndtools developer information. The Bnd user manual
 ## Release notes
 
 * Next [7.6.0](Changes-in-7.6.0) (WIP)
-* Release candidate [7.5.0 RC3](Changes-in-7.5.0)
-* Current release [7.4.0](Changes-in-7.4.0) (Release 2026/08/18)
+* Current release [7.5.0](Changes-in-7.5.0) (Release 2026/11/12)
+* [7.4.0](Changes-in-7.4.0) (Release 2026/08/18)
 * [7.3.0](Changes-in-7.3.0) (Release 2026/06/03)
 * [7.2.3](Changes-in-7.2.3) (Release 2026/03/25)
 * [7.2.2](Changes-in-7.2.2) (Release 2026/03/24)
