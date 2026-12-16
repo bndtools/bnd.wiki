@@ -31,3 +31,4 @@ We are following a documented release process [Bnd Release Process](Release-Proc
 * [Buildpath Versions](Buildpath-Versions)
 * [Windows Locked Files](Windows-Locked-Files)
 * [Ideas: Breaking changes for 8.0](https://github.com/bndtools/bnd/wiki/WIP-ideas-%E2%80%90-bnd-8.0.0-breaking-changes)
+* [Brainstorming: Ideas for more bnd diagnose checks](https://github.com/bndtools/bnd/wiki/Brainstorming:-Ideas-for-more-bnd-diagnose-checks)
